@@ -785,6 +785,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
         <button class="sort-btn" data-sort="popularity" onclick="setSort(this)">👍 Votes</button>
         <button class="sort-btn" data-sort="playroom" onclick="setSort(this)">🧸 Playroom</button>
         <button class="sort-btn" data-sort="solar" onclick="setSort(this)">☀️ Solar/HP</button>
+        <button class="sort-btn" data-sort="neighbourhood" onclick="setSort(this)">🏘 Neighbourhood</button>
       </div>
       </div><!-- /sort-section -->
       <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px;margin-bottom:4px">
@@ -1391,6 +1392,15 @@ function sortProps(arr) {
       const sc = s => { const c=scorecards[s.ref]; if(!c)return -1; const pr=c.scores.find(s=>s.label==='Solar / Heat pump'); return pr?pr.score:-1; };
       return sc(y)-sc(x)||x.rank-y.rank;
     });
+    case 'neighbourhood': return a.sort((x,y) => {
+      const nbScore = s => {
+        const c = scorecards[s.ref]; if(!c) return -1;
+        const items = c.scores.filter(sc=>sc.cat==='Neighbourhood');
+        if(!items.length) return -1;
+        return items.reduce((t,sc)=>t+sc.score,0);
+      };
+      return nbScore(y)-nbScore(x)||x.rank-y.rank;
+    });
     default: return a;
   }
 }
@@ -1539,6 +1549,7 @@ function renderList() {
             ${net>0?'👍':''}${net<0?'👎':''}${Math.abs(net)>0?Math.abs(net):''}</span>`:'';})()}
           <span class="pill ${p.annexe}">${p.annexe==='confirmed'?'✓ Annexe':'~ Potential'}</span>
           ${(()=>{const sc=scorecards[p.ref];const pr=sc?.scores?.find(s=>s.label==='Play room');if(!pr||pr.score<0)return '';if(pr.score>=2)return '<span class="pill confirmed" style="font-size:9px">🧸</span>';if(pr.score===1)return '<span class="pill potential" style="font-size:9px">🧸?</span>';return '';})()}
+          ${(()=>{const sc=scorecards[p.ref];const nb=sc?.scores?.filter(s=>s.cat==='Neighbourhood');if(!nb||!nb.length)return '';const tot=nb.reduce((t,s)=>t+s.score,0);const max=nb.length*3;const pct=Math.round(tot/max*100);const col=pct>=67?'var(--color-success)':pct>=33?'var(--color-warning)':'var(--color-danger)';return `<span class="pill" style="font-size:9px;background:none;border-color:${col};color:${col}">🏘 ${pct}%</span>`;})()}
           ${p.caveat?`<span class="pill caveat">⚠ ${p.caveat}</span>`:''}
           ${(()=>{const cs=(notes.chainStatus||{})[p.ref]||'unknown';if(cs==='no_chain')return '<span class="pill no-chain" title="No onward chain">⛓️‍💥 No chain</span>';if(cs==='chain_breaker')return '<span class="pill chain-flex" title="Vendor can chain-break">⛓ Flexible chain</span>';if(cs==='park_home')return '<span class="pill chain-flex" title="Vendor buying park home">⛓ Park home</span>';return '';})()}
           ${isDup?'<span class="pill dup">duplicate</span>':''}
@@ -3051,7 +3062,7 @@ function renderScorecard(ref) {
             stroke-dashoffset="${dispOffset.toFixed(1)}"/>
         </svg>
         <div>
-          <div class="sc-pct"><span id="sc-pct-text-${ref}">${dispPct}% fit</span><span class="info-tip" onclick="toggleInfoTip(this, event)"><span class="tip-icon">ⓘ</span><span class="tip-bubble">Score across 14 criteria: annexe quality, independent entrance, shower access, smoke separation, ground floor mobility, heating type, drainage, broadband, flood risk, listed building status, chain, and budget headroom. Caveats (flood, ferry, PRC) reduce the score further.</span></span>${hasOverrides?' <span style="font-size:9px;color:var(--color-warning)">✎ edited</span>':''}</div>
+          <div class="sc-pct"><span id="sc-pct-text-${ref}">${dispPct}% fit</span><span class="info-tip" onclick="toggleInfoTip(this, event)"><span class="tip-icon">ⓘ</span><span class="tip-bubble">Score across criteria including annexe quality, mobility, heating, energy (solar viability, EPC, upgrade cost), drainage, broadband, flood risk, listed status, chain, and budget headroom. Where neighbourhood data has been collected (crime rate, deprivation, local amenities, GP access) it is also included. Caveats (flood, ferry, PRC) reduce the score further.</span></span>${hasOverrides?' <span style="font-size:9px;color:var(--color-warning)">✎ edited</span>':''}</div>
           <div style="font-size:11px;color:var(--color-muted)">${sc.scores.length} criteria · change dropdowns to update</div>
         </div>
       </div>
