@@ -36,7 +36,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 
 /* LAYOUT */
 #app{display:flex;flex-direction:row;height:calc(100vh - 46px);overflow:hidden;position:relative}
-#sidebar{overflow-y:auto;background:var(--card);border-right:1px solid var(--color-border);
+#sidebar{overflow-y:hidden;background:var(--card);border-right:1px solid var(--color-border);
   display:flex;flex-direction:column;flex-shrink:0;width:340px;transition:width .35s ease}
 #main{overflow:hidden;display:flex;flex-direction:column;
   flex:1;min-width:0;transition:flex .35s ease,opacity .35s ease}
@@ -3134,7 +3134,7 @@ function renderScorecard(ref) {
             <option value="3" ${effectiveScore===3?'selected':''}>✓ Good</option>
             <option value="2" ${effectiveScore===2?'selected':''}>${useGMP?'~ Medium':'~ Check'}</option>
             <option value="1" ${effectiveScore===1?'selected':''}>${useGMP?'~ Poor':'~ Partial'}</option>
-            <option value="0" ${effectiveScore===0?'selected':''}>✗ Unknown</option>
+            <option value="0" ${effectiveScore===0?'selected':''}>${useGMP?'✗ Very Poor':'✗ Unknown'}</option>
           </select>
         </div>`;
     }).join('');
@@ -3239,7 +3239,7 @@ function renderCatScorecard(ref, cat) {
           <option value="3" ${effectiveScore===3?'selected':''}>✓ Good</option>
           <option value="2" ${effectiveScore===2?'selected':''}>~ Medium</option>
           <option value="1" ${effectiveScore===1?'selected':''}>~ Poor</option>
-          <option value="0" ${effectiveScore===0?'selected':''}>✗ Unknown</option>
+          <option value="0" ${effectiveScore===0?'selected':''}>✗ Very Poor</option>
         </select>
       </div>`;
   }).join('');
