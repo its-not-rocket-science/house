@@ -8313,5 +8313,170 @@
       "Is the garage integral or detached — could it contribute to annexe conversion?",
       "Is there any reason for the recent price reduction?"
     ]
+  },
+  "170609783": {
+    "ref": "170609783",
+    "overall_pct": 33,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "Second kitchen on first floor suggests annexe potential — separate entrance not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "Shower in annexe/second unit not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 3,
+        "note": "Second kitchen on first floor confirmed in listing",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "Dual-unit use not confirmed; development potential subject to planning",
+        "resolved": false
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 0,
+        "note": "Separation between potential units not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "Ground floor bedroom not confirmed in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "Walk-in shower not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 0,
+        "note": "Heating type not confirmed — EPC F suggests oil or electric likely",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 0,
+        "note": "Rural location — septic tank likely; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 3,
+        "note": "Gigabit-capable confirmed at SA4 3TH (Ofcom Jan 2026) ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 0,
+        "note": "Flood risk not checked for SA4 3TH — confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not listed",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain status not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30,000 under budget at offers over £450k — some scope, but needs-work caveat",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "5-bed + 6th flexible room + barn — ample space ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 1,
+        "note": "EPC F — insulation works needed before ASHP viable; land offers GSHP option",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 1,
+        "note": "High (256/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 9/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Does either the first-floor kitchen or any part of the property have its own completely separate external entrance, enabling truly self-contained living?",
+      "What is the heating system — oil, LPG, electric, or other? What are approximate annual costs?",
+      "Is the drainage mains or private (septic tank / sewage treatment plant)?",
+      "Does the property have a ground floor bedroom and shower room?",
+      "What is the flood risk designation for SA4 3TH? Has the property or land ever flooded?",
+      "Is there an onward chain on the vendor's side?",
+      "What work does the property need — has the vendor had any surveys or obtained quotes?",
+      "What are the dimensions and condition of the barn and kennel structure? Has any planning enquiry been made for conversion?",
+      "We would like to arrange a viewing — what dates are available?"
+    ],
+    "red_flags": [
+      "EPC F — significant insulation and heating upgrade required; budget accordingly",
+      "Annexe potential only — second kitchen exists but truly self-contained separate-entrance unit not confirmed",
+      "Development potential (barn, kennel, fields) explicitly subject to planning — not guaranteed",
+      "Needs work — condition not fully detailed; survey essential",
+      "Rural location — drainage likely private (septic tank); confirm compliance",
+      "Very rural — 20 min from Swansea; limited local amenities"
+    ]
   }
 }
