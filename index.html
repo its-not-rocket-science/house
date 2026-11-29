@@ -38,7 +38,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 #app{display:flex;flex-direction:row;height:calc(100vh - 46px);overflow:hidden;position:relative}
 #sidebar{overflow-y:hidden;background:var(--card);border-right:1px solid var(--color-border);
   display:flex;flex-direction:column;flex-shrink:0;width:340px;transition:width .35s ease;height:100%}
-#main{overflow:hidden;display:flex;flex-direction:column;
+#main{overflow:hidden;display:flex;flex-direction:column;align-items:stretch;
   flex:1;min-width:0;height:100%;transition:flex .35s ease,opacity .35s ease}
 #app.map-hidden #main{flex:0;min-width:0;opacity:0;pointer-events:none}
 #app.map-hidden #sidebar{width:100%}
@@ -103,8 +103,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .status-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:5px}
 
 /* MAP */
-#map-container{position:relative;overflow:hidden;flex:1}
-#map{width:100%;height:100%}
+#map-container{position:relative;overflow:hidden;flex:1;min-height:0}
+#map{position:absolute;inset:0}
 #map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
   padding:10px 14px;background:var(--color-primary);border-top:none;
   cursor:pointer;user-select:none;flex-shrink:0;position:sticky;bottom:0;
@@ -1354,7 +1354,11 @@ function toggleMap() {
   lbl.textContent = hiding ? '🗺 Show map' : '🗺 Hide map';
   if (!hiding) {
     if (!map) { initMap(); }
-    else { setTimeout(()=>map.invalidateSize(), 370); }
+    else {
+      // Fire twice: once immediately, once after transition completes
+      map.invalidateSize();
+      setTimeout(()=>map.invalidateSize(), 400);
+    }
   }
 }
 
@@ -2001,11 +2005,11 @@ function renderDetail(p) {
   window._fImgs   = rmFloors;
   window._vPhotos = notes.photos[p.ref] || [];
 
-  // Check if tab overflow needed (after paint so widths are known)
-  requestAnimationFrame(()=>{
+  // Check tab overflow after panel animation completes (~280ms)
+  setTimeout(()=>{
     const nav = document.getElementById('detail-tabs-'+p.ref);
     updateTabOverflow(nav);
-  });
+  }, 300);
 }
 
 
