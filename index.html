@@ -100,8 +100,17 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .status-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:5px}
 
 /* MAP */
-#map-container{flex:1;position:relative}
+#map-container{position:relative;overflow:hidden;transition:height .3s ease}
+#map-container.map-open{height:420px}
+#map-container.map-closed{height:0}
 #map{width:100%;height:100%}
+#map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
+  padding:7px 14px;background:var(--color-surface);border-top:1px solid var(--color-border);
+  border-bottom:1px solid var(--color-border);cursor:pointer;user-select:none;
+  font-size:var(--text-sm);color:var(--color-primary);font-weight:600;transition:background .15s}
+#map-toggle-bar:hover{background:#e8f0ff}
+#map-toggle-bar .map-toggle-icon{font-size:14px;transition:transform .3s ease}
+#map-container.map-open ~ #map-toggle-bar .map-toggle-icon{transform:rotate(180deg)}
 
 /* DETAIL PANEL */
 #detail-panel{position:absolute;top:0;right:0;width:460px;height:100%;
@@ -128,6 +137,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .gallery-empty{height:80px;display:flex;align-items:center;justify-content:center;
   color:var(--color-muted);font-size:var(--text-sm);background:#111}
 .floor-img{width:100%;max-height:300px;object-fit:contain;background:#f5f5f5;display:block;cursor:pointer}
+
+/* DETAIL SECTION TABS */
+.detail-tabs{display:flex;gap:0;border-bottom:2px solid var(--color-border);
+  overflow-x:auto;scrollbar-width:none;background:var(--color-surface);
+  position:sticky;top:0;z-index:5}
+.detail-tabs::-webkit-scrollbar{display:none}
+.detail-tab{flex-shrink:0;padding:8px 14px;font-size:var(--text-sm);font-weight:600;
+  color:var(--color-muted);border:none;background:none;cursor:pointer;
+  border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .12s;white-space:nowrap}
+.detail-tab:hover{color:var(--color-text)}
+.detail-tab.active{color:var(--color-primary);border-bottom-color:var(--color-primary)}
+.detail-section{display:none}
+.detail-section.active{display:block}
 
 /* DETAIL BODY */
 .detail-body{padding:14px 16px}
@@ -769,10 +791,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
       <div id="sort-section" style="display:none">
       <button id="mobile-filters-toggle" class="filter-btn" onclick="toggleMobileFilters()" style="margin-bottom:6px">Filters ▼</button>
       <div class="filter-row sort-row mobile-collapsible-filter" id="sort-btns">
-        <button class="sort-btn active info-tip" data-sort="fit" onclick="setSort(this)">% Fit ⓘ
+        <button class="sort-btn info-tip" data-sort="fit" onclick="setSort(this)">% Fit ⓘ
           <span class="tip-bubble">Sorts by how well each property meets your confirmed criteria. Updates as agents reply to questions.</span>
         </button>
-        <button class="sort-btn" data-sort="rank" onclick="setSort(this)">Rank</button>
+        <button class="sort-btn active" data-sort="rank" onclick="setSort(this)">★ Priority</button>
         <button class="sort-btn" data-sort="price-asc" onclick="setSort(this)">Price ↑</button>
         <button class="sort-btn" data-sort="price-desc" onclick="setSort(this)">Price ↓</button>
         <button class="sort-btn" data-sort="name" onclick="setSort(this)">A–Z</button>
@@ -840,7 +862,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 
   <!-- MAP + DETAIL -->
   <div id="main">
-    <div id="map-container">
+    <div id="map-container" class="map-closed">
       <div id="map"></div>
       <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
       <div id="detail-panel">
@@ -848,6 +870,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
         <button id="detail-close" onclick="closeDetail()" aria-label="Close detail panel">✕</button>
         <div id="detail-content"></div>
       </div>
+    </div>
+    <div id="map-toggle-bar" onclick="toggleMap()" role="button" tabindex="0"
+      aria-label="Toggle map" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMap()}">
+      <span class="map-toggle-icon">▲</span>
+      <span id="map-toggle-label">🗺 Show map</span>
     </div>
   </div>
 </div>
@@ -1023,7 +1050,7 @@ const PHOTOS_DIR = 'data/photos';
 
 // ── STATE ─────────────────────────────────────────────────────────────────────
 let properties = [], notes = {notes:{},visits:{},photos:{}}, scorecards = {}, votes = {};
-let filtered = [], selected = null, currentSort = 'fit';
+let filtered = [], selected = null, currentSort = 'rank';
 let activeF = {cluster:'all',annexe:'all',status:'all',caveat:'all', playroom:'all', solar:'all' };
 let showAllStatuses = false;
 let map = null, markers = {}, clusterGroup = null;
@@ -1123,7 +1150,7 @@ async function init() {
   });
   buildClusterFilters();
   populateClusterDatalist();
-  initMap();
+  // Map initialises lazily on first open
   applyFilters();
   updateStats();
   updateTokenBtn();
@@ -1294,6 +1321,19 @@ function populateClusterDatalist() {
   [...new Set(properties.map(p=>p.cluster))].sort().forEach(cl=>{
     const o=document.createElement('option'); o.value=cl; dl.appendChild(o);
   });
+}
+
+function toggleMap() {
+  const mc = document.getElementById('map-container');
+  const lbl = document.getElementById('map-toggle-label');
+  const opening = mc.classList.contains('map-closed');
+  mc.classList.toggle('map-closed', !opening);
+  mc.classList.toggle('map-open', opening);
+  lbl.textContent = opening ? '🗺 Hide map' : '🗺 Show map';
+  if (opening) {
+    if (!map) { initMap(); }
+    else { setTimeout(()=>map.invalidateSize(), 310); }
+  }
 }
 
 function initMap() {
@@ -1586,10 +1626,12 @@ function selectProp(ref) {
     c.classList.toggle('selected',c.dataset.ref===ref));
   // Render detail and open panel FIRST — before any map animation
   renderDetail(p);
-  document.getElementById('detail-panel').classList.add('open');
+  const dp = document.getElementById('detail-panel');
+  dp.classList.add('open');
+  dp.scrollTop = 0;
   history.pushState({panel: ref}, '', '#' + ref);
   // Map pan/zoom after — in setTimeout so cluster animation cannot close the panel
-  if(markers[ref]) {
+  if(map && markers[ref]) {
     setTimeout(() => {
       if (selected !== ref) return;
       try {
@@ -1695,8 +1737,18 @@ function renderDetail(p) {
       </div>
     </div>
 
+    <!-- SECTION TABS -->
+    <nav class="detail-tabs" id="detail-tabs-${p.ref}">
+      <button class="detail-tab active" onclick="switchDetailTab(this,'dt-overview-${p.ref}')" data-tab="dt-overview-${p.ref}">Overview</button>
+      <button class="detail-tab" onclick="switchDetailTab(this,'dt-scorecard-${p.ref}')" data-tab="dt-scorecard-${p.ref}">Scorecard</button>
+      <button class="detail-tab" onclick="switchDetailTab(this,'dt-notes-${p.ref}')" data-tab="dt-notes-${p.ref}">Notes</button>
+      <button class="detail-tab" onclick="switchDetailTab(this,'dt-actions-${p.ref}')" data-tab="dt-actions-${p.ref}">Actions</button>
+      <button class="detail-tab" onclick="switchDetailTab(this,'dt-all-${p.ref}')" data-tab="dt-all-${p.ref}">All</button>
+    </nav>
+
     <!-- BODY -->
     <div class="detail-body">
+      <div id="dt-overview-${p.ref}" class="detail-section active">
       <div class="detail-rank-row">
         <div class="detail-rank" style="background:${col}">Rank #${p.rank}</div>
         ${renderVotes(p.ref)}
@@ -1733,6 +1785,15 @@ function renderDetail(p) {
         ${dupRefs.map(dr=>`<a class="dl d" href="https://www.rightmove.co.uk/properties/${dr}" target="_blank">
           Duplicate listing ${dr} ↗</a>`).join('')}
       </div>
+
+      </div><!-- /dt-overview -->
+      <div id="dt-scorecard-${p.ref}" class="detail-section" style="display:none">
+
+      <!-- SCORECARD (tab) -->
+      ${(()=>{try{return renderScorecard(p.ref);}catch(e){return '<div style="color:red;font-size:12px">Scorecard error: '+e.message+'</div>';}})()}
+
+      </div><!-- /dt-scorecard -->
+      <div id="dt-notes-${p.ref}" class="detail-section" style="display:none">
 
       <!-- PROPERTY STATUS -->
       <div class="ds"><h3>Property status</h3></div>
@@ -1797,9 +1858,6 @@ function renderDetail(p) {
         <button class="save-btn" onclick="saveAgentPhone('${p.ref}')">Save</button>
       </div>
 
-      <!-- SCORECARD -->
-      ${(()=>{try{return renderScorecard(p.ref);}catch(e){console.error('renderScorecard error for '+p.ref,e);return '<div style="color:red;font-size:12px">Scorecard error: '+e.message+'</div>';}})()}
-
       <!-- NOTES -->
       <div class="ds"><h3>Notes</h3></div>
       ${existingNote?`
@@ -1834,6 +1892,9 @@ function renderDetail(p) {
       <!-- VOTES -->
       ${renderVotes(p.ref)}
 
+      </div><!-- /dt-notes -->
+      <div id="dt-actions-${p.ref}" class="detail-section" style="display:none">
+
       <!-- JOURNEY TIMES -->
       ${renderJourneys(p)}
 
@@ -1856,6 +1917,46 @@ function renderDetail(p) {
       <div style="font-size:10px;color:var(--color-muted);margin-top:10px">
         Data last updated: ${(notes.agentStatusDate||{})[p.ref] || new Date().toLocaleDateString('en-GB')}
       </div>
+
+      </div><!-- /dt-actions -->
+      <div id="dt-all-${p.ref}" class="detail-section" style="display:none">
+
+      <!-- ALL: Overview -->
+      <div class="ds" style="margin-top:0"><h3>Overview</h3></div>
+      <div class="detail-rank-row">
+        <div class="detail-rank" style="background:${col}">Rank #${p.rank}</div>
+        ${renderVotes(p.ref)}
+      </div>
+      <div class="detail-name">${p.name}</div>
+      <div class="detail-location">📍 ${p.location}</div>
+      <div class="detail-price">${p.price_display}</div>
+      <div class="detail-pills">
+        <span class="dpill cluster">${p.cluster}</span>
+        <span class="dpill ${p.annexe==='confirmed'?'ac':'ap'}">${p.annexe==='confirmed'?'✓ Confirmed annexe':'~ Annexe potential'}</span>
+        ${p.caveat?`<span class="dpill cav">⚠ ${p.caveat}</span>`:''}
+      </div>
+      <div class="detail-links">
+        <a class="dl p" href="${p.rightmove_url}" target="_blank">Rightmove ↗</a>
+        <a class="dl s" href="${p.contact_url}" target="_blank">Contact agent ↗</a>
+      </div>
+
+      <!-- ALL: Scorecard -->
+      ${(()=>{try{return renderScorecard(p.ref);}catch(e){return '';}})()}
+
+      <!-- ALL: Notes -->
+      <div class="ds"><h3>Notes</h3></div>
+      ${existingNote?`<div class="note-meta">Last updated: ${existingNote.date}</div>
+        <div class="existing-note">${esc(existingNote.text)}</div>`:''}
+      <textarea id="notes-area-all" placeholder="Add notes…">${existingNote?existingNote.text:''}</textarea>
+      <div style="display:flex;align-items:center">
+        <button class="save-btn" onclick="saveNote('${p.ref}',true)">Save note</button>
+      </div>
+
+      <!-- ALL: Journeys + Home Ed -->
+      ${renderJourneys(p)}
+      ${renderHomeEd(p)}
+
+      </div><!-- /dt-all -->
     </div>`;
 
   // Store image sets as globals for lightbox access
@@ -1870,6 +1971,19 @@ function imgError(img) {
   img.style.display = 'none';
   const placeholder = img.parentElement?.querySelector('.img-placeholder');
   if (placeholder) placeholder.style.display = 'flex';
+}
+
+function switchDetailTab(btn, tabId) {
+  // Toggle active on tab buttons
+  btn.closest('.detail-tabs').querySelectorAll('.detail-tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  // Show matching section, hide others
+  const panel = document.getElementById('detail-panel');
+  panel.querySelectorAll('.detail-section').forEach(s=>{
+    s.style.display = s.id === tabId ? 'block' : 'none';
+  });
+  // Scroll panel to below the tab bar
+  document.getElementById('detail-panel').scrollTop = 0;
 }
 
 function switchGalleryTab(btn, tab) {
@@ -2710,8 +2824,9 @@ async function loadNotes() {
   checkUnsavedChanges();
 }
 
-async function saveNote(ref) {
-  const text=document.getElementById('notes-area').value.trim();
+async function saveNote(ref, fromAll) {
+  const el = fromAll ? document.getElementById('notes-area-all') : document.getElementById('notes-area');
+  const text=(el?.value||'').trim();
   if(!text) return;
   notes.notes[ref]={text,date:new Date().toLocaleDateString('en-GB')};
   localStorage.setItem('house_notes',JSON.stringify(notes));
