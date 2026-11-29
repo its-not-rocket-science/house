@@ -38,7 +38,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 #app{display:grid;grid-template-columns:340px 1fr;height:calc(100vh - 46px)}
 #sidebar{overflow-y:auto;background:var(--card);border-right:1px solid var(--color-border);
   display:flex;flex-direction:column}
-#main{overflow:hidden;display:flex;flex-direction:column;position:relative}
+#main{overflow:hidden;display:flex;flex-direction:column;position:relative;flex:1}
 
 /* FILTERS */
 #filters{padding:10px 12px;border-bottom:1px solid var(--color-border);background:var(--color-surface)}
@@ -100,9 +100,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .status-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0;margin-top:5px}
 
 /* MAP */
-#map-container{position:relative;overflow:hidden;transition:height .3s ease}
-#map-container.map-open{height:420px}
-#map-container.map-closed{height:0}
+#map-container{position:relative;overflow:hidden;transition:flex .3s ease,opacity .3s ease;flex-shrink:0}
+#map-container.map-open{flex:1;min-height:200px}
+#map-container.map-closed{flex:0;height:0;opacity:0;pointer-events:none}
 #map{width:100%;height:100%}
 #map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
   padding:7px 14px;background:var(--color-surface);border-top:1px solid var(--color-border);
@@ -110,7 +110,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   font-size:var(--text-sm);color:var(--color-primary);font-weight:600;transition:background .15s}
 #map-toggle-bar:hover{background:#e8f0ff}
 #map-toggle-bar .map-toggle-icon{font-size:14px;transition:transform .3s ease}
-#map-container.map-open ~ #map-toggle-bar .map-toggle-icon{transform:rotate(180deg)}
+#map-toggle-bar.map-is-open .map-toggle-icon{transform:rotate(180deg)}
 
 /* DETAIL PANEL */
 #detail-panel{position:absolute;top:0;right:0;width:460px;height:100%;
@@ -862,19 +862,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 
   <!-- MAP + DETAIL -->
   <div id="main">
-    <div id="map-container" class="map-closed">
-      <div id="map"></div>
-      <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
-      <div id="detail-panel">
-        <div id="detail-drag-handle"></div>
-        <button id="detail-close" onclick="closeDetail()" aria-label="Close detail panel">✕</button>
-        <div id="detail-content"></div>
-      </div>
-    </div>
     <div id="map-toggle-bar" onclick="toggleMap()" role="button" tabindex="0"
       aria-label="Toggle map" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleMap()}">
       <span class="map-toggle-icon">▲</span>
       <span id="map-toggle-label">🗺 Show map</span>
+    </div>
+    <div id="map-container" class="map-closed">
+      <div id="map"></div>
+      <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
+    </div>
+    <div id="detail-panel">
+      <div id="detail-drag-handle"></div>
+      <button id="detail-close" onclick="closeDetail()" aria-label="Close detail panel">✕</button>
+      <div id="detail-content"></div>
     </div>
   </div>
 </div>
@@ -1325,10 +1325,12 @@ function populateClusterDatalist() {
 
 function toggleMap() {
   const mc = document.getElementById('map-container');
+  const bar = document.getElementById('map-toggle-bar');
   const lbl = document.getElementById('map-toggle-label');
   const opening = mc.classList.contains('map-closed');
   mc.classList.toggle('map-closed', !opening);
   mc.classList.toggle('map-open', opening);
+  bar.classList.toggle('map-is-open', opening);
   lbl.textContent = opening ? '🗺 Hide map' : '🗺 Show map';
   if (opening) {
     if (!map) { initMap(); }
