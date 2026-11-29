@@ -39,7 +39,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 #sidebar{overflow-y:hidden;background:var(--card);border-right:1px solid var(--color-border);
   display:flex;flex-direction:column;flex-shrink:0;width:340px;transition:width .35s ease;height:100%}
 #main{overflow:hidden;display:flex;flex-direction:column;
-  flex:1;min-width:0;transition:flex .35s ease,opacity .35s ease}
+  flex:1;min-width:0;height:100%;transition:flex .35s ease,opacity .35s ease}
 #app.map-hidden #main{flex:0;min-width:0;opacity:0;pointer-events:none}
 #app.map-hidden #sidebar{width:100%}
 
@@ -106,11 +106,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 #map-container{position:relative;overflow:hidden;flex:1}
 #map{width:100%;height:100%}
 #map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
-  padding:7px 14px;background:var(--color-surface);border-top:2px solid var(--color-border);
+  padding:10px 14px;background:var(--color-primary);border-top:none;
   cursor:pointer;user-select:none;flex-shrink:0;position:sticky;bottom:0;
-  font-size:var(--text-sm);color:var(--color-primary);font-weight:600;transition:background .15s}
-#map-toggle-bar:hover{background:#e8f0ff}
-#map-toggle-bar .map-toggle-icon{font-size:14px;transition:transform .35s ease}
+  font-size:var(--text-sm);color:#fff;font-weight:700;transition:background .15s;
+  letter-spacing:.01em}
+#map-toggle-bar:hover{background:#1a3a8f}
+#map-toggle-bar .map-toggle-icon{font-size:13px;transition:transform .35s ease;opacity:.85}
+#app:not(.map-hidden) #map-toggle-bar{background:#374151}
+#app:not(.map-hidden) #map-toggle-bar:hover{background:#1f2937}
 #app:not(.map-hidden) #map-toggle-bar .map-toggle-icon{transform:rotate(180deg)}
 
 /* DETAIL PANEL */
@@ -140,15 +143,30 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .floor-img{width:100%;max-height:300px;object-fit:contain;background:#f5f5f5;display:block;cursor:pointer}
 
 /* DETAIL SECTION TABS */
-.detail-tabs{display:flex;gap:0;border-bottom:2px solid var(--color-border);
-  overflow-x:auto;scrollbar-width:none;background:var(--color-surface);
-  position:sticky;top:0;z-index:5}
-.detail-tabs::-webkit-scrollbar{display:none}
-.detail-tab{flex-shrink:0;padding:8px 14px;font-size:var(--text-sm);font-weight:600;
+.detail-tabs{display:flex;align-items:stretch;gap:0;border-bottom:2px solid var(--color-border);
+  background:var(--color-surface);position:sticky;top:0;z-index:5;overflow:visible}
+.detail-tab{flex-shrink:0;padding:7px 12px;font-size:var(--text-sm);font-weight:600;
   color:var(--color-muted);border:none;background:none;cursor:pointer;
-  border-bottom:2px solid transparent;margin-bottom:-2px;transition:all .12s;white-space:nowrap}
-.detail-tab:hover{color:var(--color-text)}
-.detail-tab.active{color:var(--color-primary);border-bottom-color:var(--color-primary)}
+  border-bottom:3px solid transparent;margin-bottom:-2px;transition:all .12s;white-space:nowrap}
+.detail-tab:hover{color:var(--color-text);background:var(--color-primary-bg)}
+.detail-tab.active{color:var(--color-primary);border-bottom-color:var(--color-primary);
+  background:var(--color-primary-bg)}
+/* Hamburger overflow menu */
+.detail-tabs-overflow{display:none;margin-left:auto;position:relative;flex-shrink:0}
+.detail-tabs-overflow.show{display:flex;align-items:center}
+.detail-tab-active-label{font-size:var(--text-sm);font-weight:700;color:var(--color-primary);
+  padding:7px 4px 7px 10px;white-space:nowrap;max-width:90px;overflow:hidden;text-overflow:ellipsis}
+.detail-tab-hamburger{padding:7px 10px;background:none;border:none;cursor:pointer;
+  font-size:16px;color:var(--color-muted);line-height:1}
+.detail-tab-hamburger:hover{color:var(--color-text)}
+.detail-tab-dropdown{position:absolute;top:100%;right:0;background:#fff;
+  border:1px solid var(--color-border);border-radius:6px;box-shadow:0 4px 16px rgba(0,0,0,.12);
+  min-width:160px;z-index:100;display:none;flex-direction:column;padding:4px 0}
+.detail-tab-dropdown.open{display:flex}
+.detail-tab-dropdown button{padding:9px 16px;font-size:var(--text-sm);font-weight:600;
+  color:var(--color-text);background:none;border:none;cursor:pointer;text-align:left;white-space:nowrap}
+.detail-tab-dropdown button:hover{background:var(--color-primary-bg);color:var(--color-primary)}
+.detail-tab-dropdown button.active{color:var(--color-primary);background:var(--color-primary-bg)}
 .detail-section{display:none}
 .detail-section.active{display:block}
 
@@ -1743,13 +1761,19 @@ function renderDetail(p) {
 
     <!-- SECTION TABS -->
     <nav class="detail-tabs" id="detail-tabs-${p.ref}">
-      <button class="detail-tab active" onclick="switchDetailTab(this,'dt-overview-${p.ref}')" data-tab="dt-overview-${p.ref}">Overview</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-scorecard-${p.ref}')" data-tab="dt-scorecard-${p.ref}">Scorecard</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-energy-${p.ref}')" data-tab="dt-energy-${p.ref}">⚡ Energy</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-neighbourhood-${p.ref}')" data-tab="dt-neighbourhood-${p.ref}">🏘 Neighbourhood</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-notes-${p.ref}')" data-tab="dt-notes-${p.ref}">Notes</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-actions-${p.ref}')" data-tab="dt-actions-${p.ref}">Actions</button>
-      <button class="detail-tab" onclick="switchDetailTab(this,'dt-all-${p.ref}')" data-tab="dt-all-${p.ref}">All</button>
+      <button class="detail-tab active" data-tab="dt-overview-${p.ref}" data-label="Overview" onclick="switchDetailTab(this,'dt-overview-${p.ref}')">Overview</button>
+      <button class="detail-tab" data-tab="dt-scorecard-${p.ref}" data-label="Scorecard" onclick="switchDetailTab(this,'dt-scorecard-${p.ref}')">Scorecard</button>
+      <button class="detail-tab" data-tab="dt-energy-${p.ref}" data-label="⚡ Energy" onclick="switchDetailTab(this,'dt-energy-${p.ref}')">⚡ Energy</button>
+      <button class="detail-tab" data-tab="dt-neighbourhood-${p.ref}" data-label="🏘 Area" onclick="switchDetailTab(this,'dt-neighbourhood-${p.ref}')">🏘 Area</button>
+      <button class="detail-tab" data-tab="dt-notes-${p.ref}" data-label="Notes" onclick="switchDetailTab(this,'dt-notes-${p.ref}')">Notes</button>
+      <button class="detail-tab" data-tab="dt-actions-${p.ref}" data-label="Actions" onclick="switchDetailTab(this,'dt-actions-${p.ref}')">Actions</button>
+      <button class="detail-tab" data-tab="dt-all-${p.ref}" data-label="All" onclick="switchDetailTab(this,'dt-all-${p.ref}')">All</button>
+      <!-- Overflow hamburger (shown by JS when tabs don't fit) -->
+      <div class="detail-tabs-overflow" id="dto-${p.ref}">
+        <span class="detail-tab-active-label" id="dto-label-${p.ref}">Overview</span>
+        <button class="detail-tab-hamburger" onclick="toggleTabDropdown('dto-dd-${p.ref}',event)" aria-label="More tabs">☰</button>
+        <div class="detail-tab-dropdown" id="dto-dd-${p.ref}"></div>
+      </div>
     </nav>
 
     <!-- BODY -->
@@ -1976,6 +2000,12 @@ function renderDetail(p) {
   window._currentProp = p;
   window._fImgs   = rmFloors;
   window._vPhotos = notes.photos[p.ref] || [];
+
+  // Check if tab overflow needed (after paint so widths are known)
+  requestAnimationFrame(()=>{
+    const nav = document.getElementById('detail-tabs-'+p.ref);
+    updateTabOverflow(nav);
+  });
 }
 
 
@@ -1986,17 +2016,73 @@ function imgError(img) {
 }
 
 function switchDetailTab(btn, tabId) {
-  // Toggle active on tab buttons
-  btn.closest('.detail-tabs').querySelectorAll('.detail-tab').forEach(b=>b.classList.remove('active'));
+  const nav = btn.closest('.detail-tabs');
+  nav.querySelectorAll('.detail-tab').forEach(b=>b.classList.remove('active'));
   btn.classList.add('active');
+  // Update overflow label
+  const overflowLabel = nav.querySelector('.detail-tab-active-label');
+  if (overflowLabel) overflowLabel.textContent = btn.dataset.label || btn.textContent;
+  // Update dropdown active state
+  const dd = nav.querySelector('.detail-tab-dropdown');
+  if (dd) dd.querySelectorAll('button').forEach(b=>b.classList.toggle('active', b.dataset.tab===tabId));
+  // Close dropdown
+  if (dd) dd.classList.remove('open');
   // Show matching section, hide others
   const panel = document.getElementById('detail-panel');
   panel.querySelectorAll('.detail-section').forEach(s=>{
     s.style.display = s.id === tabId ? 'block' : 'none';
   });
-  // Scroll panel to below the tab bar
   document.getElementById('detail-panel').scrollTop = 0;
 }
+
+function toggleTabDropdown(ddId, e) {
+  e.stopPropagation();
+  const dd = document.getElementById(ddId);
+  dd.classList.toggle('open');
+}
+
+function updateTabOverflow(nav) {
+  if (!nav) return;
+  const tabs = [...nav.querySelectorAll('.detail-tab')];
+  const overflow = nav.querySelector('.detail-tabs-overflow');
+  const dd = nav.querySelector('.detail-tab-dropdown');
+  if (!overflow || !dd) return;
+  // Temporarily hide overflow to measure available width
+  overflow.classList.remove('show');
+  tabs.forEach(t=>t.style.display='');
+  const navW = nav.offsetWidth;
+  let usedW = 0;
+  let overflowNeeded = false;
+  // Reserve ~90px for overflow control
+  const reserve = 100;
+  tabs.forEach(t=>{
+    usedW += t.offsetWidth;
+    if (usedW > navW - reserve) overflowNeeded = true;
+  });
+  if (overflowNeeded) {
+    overflow.classList.add('show');
+    // Hide tabs that don't fit, build dropdown
+    usedW = 0;
+    dd.innerHTML = '';
+    tabs.forEach(t=>{
+      usedW += t.offsetWidth;
+      if (usedW > navW - reserve) {
+        t.style.display = 'none';
+        const b = document.createElement('button');
+        b.textContent = t.dataset.label || t.textContent;
+        b.dataset.tab = t.dataset.tab;
+        if (t.classList.contains('active')) b.classList.add('active');
+        b.onclick = ()=>switchDetailTab(t, t.dataset.tab);
+        dd.appendChild(b);
+      }
+    });
+  }
+}
+
+// Close dropdowns on outside click
+document.addEventListener('click', ()=>{
+  document.querySelectorAll('.detail-tab-dropdown.open').forEach(d=>d.classList.remove('open'));
+});
 
 function switchGalleryTab(btn, tab) {
   document.querySelectorAll('.gallery-tab').forEach(b=>b.classList.remove('active'));
