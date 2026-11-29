@@ -1349,16 +1349,25 @@ function populateClusterDatalist() {
 function toggleMap() {
   const app = document.getElementById('app');
   const lbl = document.getElementById('map-toggle-label');
+  const main = document.getElementById('main');
   const hiding = !app.classList.contains('map-hidden');
   app.classList.toggle('map-hidden', hiding);
   lbl.textContent = hiding ? '🗺 Show map' : '🗺 Hide map';
   if (!hiding) {
-    if (!map) { initMap(); }
-    else {
-      // Fire twice: once immediately, once after transition completes
-      map.invalidateSize();
-      setTimeout(()=>map.invalidateSize(), 400);
+    // Wait for the CSS transition on #main to finish, then init/resize the map
+    function onTransitionEnd(e) {
+      if (e.target !== main) return;
+      main.removeEventListener('transitionend', onTransitionEnd);
+      if (!map) { initMap(); }
+      else { map.invalidateSize(); }
     }
+    main.addEventListener('transitionend', onTransitionEnd);
+    // Fallback: if transitionend never fires (e.g. prefers-reduced-motion), init after 400ms
+    setTimeout(() => {
+      main.removeEventListener('transitionend', onTransitionEnd);
+      if (!map) { initMap(); }
+      else { map.invalidateSize(); }
+    }, 400);
   }
 }
 
