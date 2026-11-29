@@ -35,10 +35,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .hdr-btn.add{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.5)}
 
 /* LAYOUT */
-#app{display:flex;flex-direction:row;height:calc(100vh - 46px);overflow:hidden}
+#app{display:flex;flex-direction:row;height:calc(100vh - 46px);overflow:hidden;position:relative}
 #sidebar{overflow-y:auto;background:var(--card);border-right:1px solid var(--color-border);
   display:flex;flex-direction:column;flex-shrink:0;width:340px;transition:width .35s ease}
-#main{overflow:hidden;display:flex;flex-direction:column;position:relative;
+#main{overflow:hidden;display:flex;flex-direction:column;
   flex:1;min-width:0;transition:flex .35s ease,opacity .35s ease}
 #app.map-hidden #main{flex:0;min-width:0;opacity:0;pointer-events:none}
 #app.map-hidden #sidebar{width:100%}
@@ -868,17 +868,19 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
     </div>
   </div>
 
-  <!-- MAP + DETAIL -->
+  <!-- MAP -->
   <div id="main">
     <div id="map-container">
       <div id="map"></div>
       <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
     </div>
-    <div id="detail-panel">
-      <div id="detail-drag-handle"></div>
-      <button id="detail-close" onclick="closeDetail()" aria-label="Close detail panel">✕</button>
-      <div id="detail-content"></div>
-    </div>
+  </div>
+
+  <!-- DETAIL PANEL (outside #main so it's never clipped by map-hidden) -->
+  <div id="detail-panel">
+    <div id="detail-drag-handle"></div>
+    <button id="detail-close" onclick="closeDetail()" aria-label="Close detail panel">✕</button>
+    <div id="detail-content"></div>
   </div>
 </div>
 
