@@ -680,9 +680,71 @@
     "overall_pct": 62
   },
   {
+    "ref": "94290375",
+    "name": "Middle Path, Crewkerne — 6-bed Det w/ Annexe",
+    "rank": 9,
+    "price": 425000,
+    "price_display": "Guide £425,000",
+    "location": "Crewkerne, Somerset",
+    "cluster": "Somerset West",
+    "agent": "Woolley & Wallis, Shaftesbury — 01747 449948",
+    "annexe": "confirmed",
+    "caveat": "former care home; institutional layout",
+    "short_desc": "Substantial 6-bed detached in central Crewkerne, formerly operated as a registered care home by Autism Unlimited. Self-contained annexe with separate access leaving a 5-bed main residence. Gas CH, mains drainage, ultrafast broadband. Crewkerne station nearby (London Waterloo direct). Garden with mature trees.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/94290375",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F94290375&propertyId=94290375",
+    "lat": 50.882,
+    "lng": -2.797,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "A substantial property in a desirable location close to the centre of Crewkerne. Currently owned by a charity providing specialised housing (Autism Unlimited, registered care home). Includes a self-contained annexe with separate access, leaving a five-bedroom main residence. The interior could be reconfigured into open-plan spaces. Suited to multigenerational living. Stone-walled driveway; garden historically designed into distinct garden rooms with mature trees. Mains water, drainage, gas and electricity; gas-fired boiler; ultrafast broadband available. Crewkerne station has direct National Rail links to Exeter and London Waterloo. EPC D. Council tax TBC (South Somerset Band D indicated in description). Freehold. Agent: Woolley & Wallis, Shaftesbury, 01747 449948. Added 14/10/2026.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Somerset home-ed scene is active. Crewkerne/South Somerset has established HE networks.",
+      "groups": [
+        {
+          "name": "Somerset Home Educators",
+          "contact": "Facebook / local networks",
+          "notes": "Active across South Somerset"
+        },
+        {
+          "name": "Somerset SENDIASS",
+          "contact": "Somerset County Council",
+          "notes": "SEND/EHE support"
+        }
+      ],
+      "asd_support": "Yeovil District Hospital ~8 miles. Former care home background of property may be relevant context locally.",
+      "notes": "Good town amenities. Train to London a bonus for occasional trips."
+    },
+    "journeys": {
+      "london_car_mins": 155,
+      "london_rail_mins": 140,
+      "coast_car_mins": 25,
+      "coast_name": "Lyme Bay / Charmouth",
+      "hospital_car_mins": 15,
+      "hospital_name": "Yeovil District Hospital",
+      "nearest_town": "Crewkerne (town centre)"
+    },
+    "postcode": "TA18 8BG",
+    "energy": {
+      "epc": "D",
+      "epc_source": "confirmed",
+      "fuel": "gas",
+      "solar_viability": "good",
+      "solar_cost_est": 9000,
+      "solar_notes": "Detached — good roof area. Town centre so check no conservation area restrictions.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 12500,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 5000,
+      "energy_notes": "EPC D + gas CH — solid starting point. ASHP viable. Solar straightforward if no conservation area."
+    },
+    "overall_pct": 0
+  },
+  {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 9,
+    "rank": 10,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -801,7 +863,7 @@
       "asd_support": "Welsh IAS legal framework — stronger than English equivalent. Morriston Hospital 15 min. Swansea NAS branch with community activities.",
       "notes": "Already have 88 Gwyn St Alltwen in tracker — this is number 60, a larger property. Different listing."
     },
-    "rank": 10,
+    "rank": 11,
     "postcode": "SA8 3AN",
     "energy": {
       "epc": "D",
@@ -821,7 +883,7 @@
   {
     "ref": "168359045",
     "name": "Highmead Ave, Newton, Swansea",
-    "rank": 11,
+    "rank": 12,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Newton, Swansea",
@@ -940,7 +1002,7 @@
       "asd_support": "Musgrove Park CAMHS (Taunton, ~18 miles). Somerset Progressive School (West Hatch).",
       "notes": "Same cluster as Westonzoyland. Glastonbury accessible (~15 min drive)."
     },
-    "rank": 12,
+    "rank": 13,
     "postcode": "TA7 0AG",
     "energy": {
       "epc": "D",
@@ -960,7 +1022,7 @@
   {
     "ref": "89061840",
     "name": "Oakfields, Ham — Stone Cottage 0.6ac",
-    "rank": 13,
+    "rank": 14,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Ham, Combe St Nicholas",
@@ -1047,7 +1109,7 @@
   {
     "ref": "172902734",
     "name": "Halfway Close, Trowbridge",
-    "rank": 14,
+    "rank": 15,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Trowbridge, Wiltshire",
@@ -1122,58 +1184,6 @@
     "overall_pct": 57
   },
   {
-    "ref": "91146600",
-    "name": "Allens Road, Upton, Poole",
-    "rank": 15,
-    "price": 425000,
-    "price_display": "£425,000",
-    "location": "Upton, Poole, Dorset",
-    "cluster": "Bournemouth & Christchurch",
-    "agent": "Greys Estate Agents, Upton",
-    "annexe": "potential",
-    "caveat": "",
-    "short_desc": "5-bed detached chalet, 3 bath. Ground floor bedrooms and shower room suitable for single-level living or guest suite. South-facing rear garden, block-paved driveway, garage. Gas CH. No chain. Price reduced 16/11/2026.",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/91146600",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F91146600&propertyId=91146600",
-    "lat": 50.737,
-    "lng": -2.026,
-    "status": "active",
-    "duplicate_refs": [],
-    "full_desc": "5-bedroom detached chalet property with 3 bathrooms (ground-floor shower room, en-suite to principal bedroom, family bathroom). The ground floor bedrooms and shower room are described as suitable for guests or single-level living — annexe potential subject to planning.\n\nHeating: gas central heating. South-facing rear garden. Block-paved driveway and garage in block. No onward chain. Price reduced 16/11/2026.\n\nAgent: Greys Estate Agents, 7 The Triangle, Upton, Poole BH16 5PG. Tel: 01202 622101.",
-    "home_ed": {
-      "rating": "good",
-      "summary": "BCP Council (Bournemouth, Christchurch & Poole) has active EHE support. Upton is well-served.",
-      "groups": [
-        {
-          "name": "Home Education in Bournemouth area",
-          "contact": "Facebook / local networks",
-          "notes": "Growing community; check BCP Council website for current contacts"
-        }
-      ]
-    },
-    "journeys": {
-      "london_car_mins": 110,
-      "coast_car_mins": 15,
-      "hospital_car_mins": 15,
-      "notes": "Poole Hospital ~15 min. Sandbanks/Bournemouth coast ~15 min. A31/M27/M3 to London ~1h50."
-    },
-    "postcode": "BH16 5BX",
-    "energy": {
-      "epc": "unknown",
-      "epc_source": "Not shown on listing — EPC lookup required",
-      "fuel": "gas",
-      "solar_viability": "good",
-      "solar_cost_est": 9000,
-      "solar_notes": "South-facing rear garden suggests good solar aspect. Chalet roof may offer suitable pitch for panels.",
-      "ashp_viability": "moderate",
-      "ashp_cost_est": 14000,
-      "ashp_bus_eligible": true,
-      "ashp_net_cost_est": 6500,
-      "energy_notes": "Gas CH — ASHP would require radiator upgrades. BUS grant £7,500 applicable. EPC unknown — verify before scoring energy category fully."
-    },
-    "overall_pct": 56
-  },
-  {
     "ref": "87890067",
     "name": "Maesycoed, Pontypridd — Detached with Annexe",
     "rank": 15,
@@ -1243,9 +1253,61 @@
     }
   },
   {
+    "ref": "91146600",
+    "name": "Allens Road, Upton, Poole",
+    "rank": 16,
+    "price": 425000,
+    "price_display": "£425,000",
+    "location": "Upton, Poole, Dorset",
+    "cluster": "Bournemouth & Christchurch",
+    "agent": "Greys Estate Agents, Upton",
+    "annexe": "potential",
+    "caveat": "",
+    "short_desc": "5-bed detached chalet, 3 bath. Ground floor bedrooms and shower room suitable for single-level living or guest suite. South-facing rear garden, block-paved driveway, garage. Gas CH. No chain. Price reduced 16/11/2026.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/91146600",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F91146600&propertyId=91146600",
+    "lat": 50.737,
+    "lng": -2.026,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "5-bedroom detached chalet property with 3 bathrooms (ground-floor shower room, en-suite to principal bedroom, family bathroom). The ground floor bedrooms and shower room are described as suitable for guests or single-level living — annexe potential subject to planning.\n\nHeating: gas central heating. South-facing rear garden. Block-paved driveway and garage in block. No onward chain. Price reduced 16/11/2026.\n\nAgent: Greys Estate Agents, 7 The Triangle, Upton, Poole BH16 5PG. Tel: 01202 622101.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "BCP Council (Bournemouth, Christchurch & Poole) has active EHE support. Upton is well-served.",
+      "groups": [
+        {
+          "name": "Home Education in Bournemouth area",
+          "contact": "Facebook / local networks",
+          "notes": "Growing community; check BCP Council website for current contacts"
+        }
+      ]
+    },
+    "journeys": {
+      "london_car_mins": 110,
+      "coast_car_mins": 15,
+      "hospital_car_mins": 15,
+      "notes": "Poole Hospital ~15 min. Sandbanks/Bournemouth coast ~15 min. A31/M27/M3 to London ~1h50."
+    },
+    "postcode": "BH16 5BX",
+    "energy": {
+      "epc": "unknown",
+      "epc_source": "Not shown on listing — EPC lookup required",
+      "fuel": "gas",
+      "solar_viability": "good",
+      "solar_cost_est": 9000,
+      "solar_notes": "South-facing rear garden suggests good solar aspect. Chalet roof may offer suitable pitch for panels.",
+      "ashp_viability": "moderate",
+      "ashp_cost_est": 14000,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 6500,
+      "energy_notes": "Gas CH — ASHP would require radiator upgrades. BUS grant £7,500 applicable. EPC unknown — verify before scoring energy category fully."
+    },
+    "overall_pct": 56
+  },
+  {
     "ref": "94952355",
     "name": "St Ives Gardens, Meyrick Park — 5-Bed Townhouse",
-    "rank": 16,
+    "rank": 17,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -1317,7 +1379,7 @@
   {
     "ref": "168382466",
     "name": "Brook Lane, Catcott ⚠ Flood",
-    "rank": 17,
+    "rank": 18,
     "price": 440000,
     "price_display": "£440,000",
     "location": "Catcott, Somerset",
@@ -1382,68 +1444,6 @@
     "overall_pct": 50
   },
   {
-    "ref": "89491017",
-    "name": "Cwmbach Farmhouse, Whitland",
-    "price": 425000,
-    "price_display": "£425,000",
-    "location": "Cwmbach, Whitland, Carmarthenshire",
-    "cluster": "West Wales",
-    "agent": "Morgan & Davies, Carmarthen",
-    "annexe": "confirmed",
-    "caveat": "knotweed",
-    "short_desc": "Five-bed detached on half acre, no near neighbours. Annexe: own hallway, living room, kitchen (electric hob/oven), double bedroom, large en-suite shower room with walk-in shower. Worcester gas boiler + underfloor heating in annexe. Main house oil CH. Mains water/electric, private septic tank. Japanese Knotweed present at boundary — treatment plan in place.",
-    "full_desc": "Five-bed detached on half acre, no near neighbours. Annexe recently modernised: own hallway, living room (1.91x1.30m — small), kitchen (2.49x1.91m — fitted units, electric hob, oven, fridge space), double bedroom (3.45x3.02m), large en-suite shower room (3.0x1.68m) with walk-in shower confirmed. Worcester gas boiler with underfloor heating throughout annexe. Main house has oil central heating. Services: mains water, mains electric, private septic tank. Japanese Knotweed present close to boundary hedge — professional treatment plan in place via South Wales Knotweed Removal & Tree Services Ltd. Carmarthen 13 miles, Cardigan 16 miles, coast 18 miles.",
-    "status": "active",
-    "lat": 51.8012,
-    "lng": -4.5821,
-    "rightmove_url": "https://www.rightmove.co.uk/properties/89491017",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F89491017&propertyId=89491017",
-    "duplicate_refs": [],
-    "journeys": {
-      "london_car_mins": 225,
-      "london_rail_mins": 210,
-      "coast_car_mins": 18,
-      "coast_name": "Pendine / Laugharne coast",
-      "hospital_car_mins": 25,
-      "hospital_name": "Glangwili Hospital, Carmarthen",
-      "nearest_town": "Whitland (4 mi) / Carmarthen (13 mi)"
-    },
-    "home_ed": {
-      "rating": "good",
-      "summary": "West Wales has active home-ed community. Welsh IAS model for ASD support. Rural isolation means some travel to groups.",
-      "groups": [
-        {
-          "name": "Home Education West Wales",
-          "contact": "Facebook group",
-          "notes": "Covers Pembrokeshire, Carmarthenshire, Ceredigion"
-        },
-        {
-          "name": "Carmarthenshire IAS",
-          "contact": "Via Hywel Dda UHB",
-          "notes": "Integrated Autism Service — legal right to assessment and support"
-        }
-      ],
-      "asd_support": "Welsh IAS model. Glangwili Hospital Carmarthen has paediatric teams. Strong legal framework for ASD support in Wales.",
-      "notes": "Remote rural location — community access requires transport. Japanese Knotweed caveat takes priority in assessment."
-    },
-    "rank": 18,
-    "postcode": "SA34 0DS",
-    "energy": {
-      "epc": "E",
-      "epc_source": "confirmed",
-      "fuel": "oil",
-      "solar_viability": "good",
-      "solar_cost_est": 10000,
-      "solar_notes": "Rural detached farmhouse Wales — full roof, open farmland setting, excellent solar exposure.",
-      "ashp_viability": "excellent",
-      "ashp_cost_est": 13000,
-      "ashp_bus_eligible": false,
-      "ashp_net_cost_est": 13000,
-      "energy_notes": "E-rated oil farmhouse in rural Wales — highest energy upgrade priority. Welsh Nest scheme may subsidise heavily. Insulation first (cavity/loft ~£2-4k) then ASHP gives dramatic savings."
-    },
-    "overall_pct": 49
-  },
-  {
     "ref": "170968559",
     "name": "South Newton, Salisbury — New Chalet",
     "rank": 18,
@@ -1503,9 +1503,71 @@
     }
   },
   {
+    "ref": "89491017",
+    "name": "Cwmbach Farmhouse, Whitland",
+    "price": 425000,
+    "price_display": "£425,000",
+    "location": "Cwmbach, Whitland, Carmarthenshire",
+    "cluster": "West Wales",
+    "agent": "Morgan & Davies, Carmarthen",
+    "annexe": "confirmed",
+    "caveat": "knotweed",
+    "short_desc": "Five-bed detached on half acre, no near neighbours. Annexe: own hallway, living room, kitchen (electric hob/oven), double bedroom, large en-suite shower room with walk-in shower. Worcester gas boiler + underfloor heating in annexe. Main house oil CH. Mains water/electric, private septic tank. Japanese Knotweed present at boundary — treatment plan in place.",
+    "full_desc": "Five-bed detached on half acre, no near neighbours. Annexe recently modernised: own hallway, living room (1.91x1.30m — small), kitchen (2.49x1.91m — fitted units, electric hob, oven, fridge space), double bedroom (3.45x3.02m), large en-suite shower room (3.0x1.68m) with walk-in shower confirmed. Worcester gas boiler with underfloor heating throughout annexe. Main house has oil central heating. Services: mains water, mains electric, private septic tank. Japanese Knotweed present close to boundary hedge — professional treatment plan in place via South Wales Knotweed Removal & Tree Services Ltd. Carmarthen 13 miles, Cardigan 16 miles, coast 18 miles.",
+    "status": "active",
+    "lat": 51.8012,
+    "lng": -4.5821,
+    "rightmove_url": "https://www.rightmove.co.uk/properties/89491017",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F89491017&propertyId=89491017",
+    "duplicate_refs": [],
+    "journeys": {
+      "london_car_mins": 225,
+      "london_rail_mins": 210,
+      "coast_car_mins": 18,
+      "coast_name": "Pendine / Laugharne coast",
+      "hospital_car_mins": 25,
+      "hospital_name": "Glangwili Hospital, Carmarthen",
+      "nearest_town": "Whitland (4 mi) / Carmarthen (13 mi)"
+    },
+    "home_ed": {
+      "rating": "good",
+      "summary": "West Wales has active home-ed community. Welsh IAS model for ASD support. Rural isolation means some travel to groups.",
+      "groups": [
+        {
+          "name": "Home Education West Wales",
+          "contact": "Facebook group",
+          "notes": "Covers Pembrokeshire, Carmarthenshire, Ceredigion"
+        },
+        {
+          "name": "Carmarthenshire IAS",
+          "contact": "Via Hywel Dda UHB",
+          "notes": "Integrated Autism Service — legal right to assessment and support"
+        }
+      ],
+      "asd_support": "Welsh IAS model. Glangwili Hospital Carmarthen has paediatric teams. Strong legal framework for ASD support in Wales.",
+      "notes": "Remote rural location — community access requires transport. Japanese Knotweed caveat takes priority in assessment."
+    },
+    "rank": 19,
+    "postcode": "SA34 0DS",
+    "energy": {
+      "epc": "E",
+      "epc_source": "confirmed",
+      "fuel": "oil",
+      "solar_viability": "good",
+      "solar_cost_est": 10000,
+      "solar_notes": "Rural detached farmhouse Wales — full roof, open farmland setting, excellent solar exposure.",
+      "ashp_viability": "excellent",
+      "ashp_cost_est": 13000,
+      "ashp_bus_eligible": false,
+      "ashp_net_cost_est": 13000,
+      "energy_notes": "E-rated oil farmhouse in rural Wales — highest energy upgrade priority. Welsh Nest scheme may subsidise heavily. Insulation first (cavity/loft ~£2-4k) then ASHP gives dramatic savings."
+    },
+    "overall_pct": 49
+  },
+  {
     "ref": "91892733",
     "name": "Millhams Close, Kinson — 5-Bed Det with Annexe",
-    "rank": 19,
+    "rank": 20,
     "price": 437500,
     "price_display": "£425,000–£450,000",
     "location": "Kinson, Bournemouth",
@@ -1577,7 +1639,7 @@
   {
     "ref": "95880693",
     "name": "Ringwood Road, Poole — 5-Bed Chalet Bungalow",
-    "rank": 20,
+    "rank": 21,
     "price": 444950,
     "price_display": "£444,950",
     "location": "Poole, Dorset",
@@ -1647,9 +1709,62 @@
     "overall_pct": 46
   },
   {
+    "ref": "171958844",
+    "name": "Queen Bower, Sandown IoW ⚠ Ferry",
+    "rank": 21,
+    "price": 465000,
+    "price_display": "£465,000",
+    "location": "Queen Bower, Isle of Wight",
+    "cluster": "Isle of Wight",
+    "agent": "Arthur Wheeler Estate Agents, Shanklin",
+    "annexe": "confirmed",
+    "caveat": "ferry",
+    "short_desc": "Situated in the semi-rural Hamlet of Queen's Bower and with a direct access from the rear garden to Borthwood Copse this beautifully presented 4 Bedroom property really must be seen. Sitting on a large plot with mature gardens and to the rear and side and ample off road parking for several vehicles or motor home. We feel that subject to the necessa",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/171958844",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F171958844&propertyId=171958844",
+    "lat": 50.6534,
+    "lng": -1.1723,
+    "status": "not-proceeding",
+    "duplicate_refs": [],
+    "full_desc": "Situated in the semi-rural Hamlet of Queen's Bower and with a direct access from the rear garden to Borthwood Copse this beautifully presented 4 Bedroom property really must be seen. Sitting on a large plot with mature gardens and to the rear and side and ample off road parking for several vehicles or motor home. We feel that subject to the necessary consent a potential plot could be created. To the rear of the garden is a superb detached Annexe which we feel could also suit someone working from home. The main property is well presented and offers spacious 4 Bedroom accommodation. The living area opens to a lovely country style Kitchen/Diner overlooking the mature gardens as does the Conservatory which is accessed from the Lounge. To fully appreciate this stunning and rare opportunity to own a property in this highly sought location, we would recommend a viewing.\nOpen Plan Living/Kitchen - 4.14m x 4.11m (13'7 x 13'6) - With double glazed double doors to the Terrace\nShower Room - 2.36m x 2.06m (7'9 x 6'9) - With three piece suite (connected to mains drainage)\nOutside - Front: to the front of the property is a gravel driveway providing off road parking for several vehicles. Gated access to the side garden which is laid to patio which wraps around the conservatory (part of the patio is to be laid).\nRear: The mature rear garden is mainly laid to lawn with pathway leading to the Detached ANNEXE and good size Workshop. At the rear of the garden is a gate providing a direct access to Borthwood Copse providing many miles of stunning woodland walks.\nCOUNCIL TAXA payment made to your local authority in order to pay for local services like schools, libraries, and refuse collection. The amount you pay depends on the value of the property.Read more about council Tax in our glossary page.\nPARKINGDetails of how and where vehicles can be parked, and any associated costs.Read more about parking in our glossary page.\nGARDENA property has access to an outdoor space, which could be private or shared.\nACCESSIBILITYHow a property has been adapted to meet the needs of vulnerable or disabled individuals.Read more about accessibility in our glossary page.\nAdd an important place to see how long it'd take to get there from our property listings.\nThese results are estimates and are only intended as a guide. Make sure you obtain accurate figures from your lender before committing to any mortgage. Your home may be repossessed if you do not keep up repayments on a mortgage.\nArthur Wheeler Estate Agents have been established in Shanklin for over 70 years and we pride ourselves on being a friendly and independent agency offering a professional service coupled with extensive local knowledge.\nEnsure you're up to date with our latest advice on how to avoid fraud or scams when looking for property online.\nDisclaimer - Property reference 34452949. The information displayed about this property comprises a property advertisement. Rightmove.co.uk makes no warranty as to the accuracy or completeness of the advertisement or any linked or associated information, and Rightmove has no control over the content. This property advertisement does not constitute property particulars. The information is provided and maintained by Arthur Wheeler Estate Agents, Shanklin. Please contact the selling agent or developer directly to obtain any information which may be available under the terms of The Energy Performance of Buildings (Certificates and Inspections) (England and Wales) Regulations 2007 or the Home Report if in relation to a residential property in Scotland.\n*This is the average speed from the provider with the fastest broadband package available at this postcode. The average speed displayed is based on the download speeds of at least 50% of customers at peak time (8pm to 10pm). Fibre/cable services at the postcode are subject to availability and may differ between properties within a postcode. Speeds can be affected by a range of technical and environmental factors. The speed at the property may be lower than that listed above. You can check the estimated speed and confirm availability to a property prior to purchasing on the broadband provider's website. Providers may increase charges. The information is provided and maintained by Decision Technologies Limited.\n**This is indicative only and based on a 2-person household with multiple devices and simultaneous usage. Broadband performance is affected by multiple factors including number of occupants and devices, simultaneous usage, router range etc. For more information speak to your broadband provider.\nSite map Help Cookies Safety and Security Terms of Use Privacy Policy New updates\nCopyright © 2000-2026 Rightmove Group Limited. All rights reserved. Rightmove prohibits the scraping of its content. You can find further details here.",
+    "home_ed": {
+      "rating": "good (within IoW constraints)",
+      "summary": "IoW has a tight-knit home-ed community. Learning Zone is the main hub. Small island means good community cohesion.",
+      "groups": [
+        {
+          "name": "Isle of Wight Learning Zone",
+          "contact": "IW Home Ed Facebook group",
+          "notes": "Main IoW HE support group"
+        },
+        {
+          "name": "IW Home Ed Facebook group",
+          "contact": "Facebook",
+          "notes": "Active island community"
+        }
+      ],
+      "asd_support": "St Mary's Hospital Newport is the main hospital — but all specialist ASD services require mainland ferry for assessment (Southampton or Portsmouth). This is a significant practical issue for ASD families.",
+      "notes": "CRITICAL CAVEAT: ASD specialist assessment and support requires mainland travel. CAMHS assessments are done in Southampton/Portsmouth. Regular ferry trips for healthcare appointments are a major burden."
+    },
+    "journeys": {
+      "london_car_mins": 195,
+      "london_rail_mins": 160,
+      "coast_car_mins": 8,
+      "coast_name": "Sandown / Shanklin beach",
+      "hospital_car_mins": 10,
+      "hospital_name": "St Mary's Hospital, Newport IoW",
+      "nearest_town": "Shanklin (3 mi)"
+    },
+    "postcode": "PO36 9PH",
+    "energy": {
+      "solar_cost_est": 9000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
+  },
+  {
     "ref": "145880918",
     "name": "Southwood Ave, Christchurch — 5-Bed Chalet (Annexe Potential)",
-    "rank": 21,
+    "rank": 22,
     "price": 439950,
     "price_display": "£439,950",
     "location": "Walkford, Christchurch",
@@ -1717,121 +1832,6 @@
       "energy_notes": "Standard 1930s detached gas property. Solar is a good investment. ASHP viable at D."
     },
     "overall_pct": 44
-  },
-  {
-    "ref": "171958844",
-    "name": "Queen Bower, Sandown IoW ⚠ Ferry",
-    "rank": 21,
-    "price": 465000,
-    "price_display": "£465,000",
-    "location": "Queen Bower, Isle of Wight",
-    "cluster": "Isle of Wight",
-    "agent": "Arthur Wheeler Estate Agents, Shanklin",
-    "annexe": "confirmed",
-    "caveat": "ferry",
-    "short_desc": "Situated in the semi-rural Hamlet of Queen's Bower and with a direct access from the rear garden to Borthwood Copse this beautifully presented 4 Bedroom property really must be seen. Sitting on a large plot with mature gardens and to the rear and side and ample off road parking for several vehicles or motor home. We feel that subject to the necessa",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/171958844",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F171958844&propertyId=171958844",
-    "lat": 50.6534,
-    "lng": -1.1723,
-    "status": "not-proceeding",
-    "duplicate_refs": [],
-    "full_desc": "Situated in the semi-rural Hamlet of Queen's Bower and with a direct access from the rear garden to Borthwood Copse this beautifully presented 4 Bedroom property really must be seen. Sitting on a large plot with mature gardens and to the rear and side and ample off road parking for several vehicles or motor home. We feel that subject to the necessary consent a potential plot could be created. To the rear of the garden is a superb detached Annexe which we feel could also suit someone working from home. The main property is well presented and offers spacious 4 Bedroom accommodation. The living area opens to a lovely country style Kitchen/Diner overlooking the mature gardens as does the Conservatory which is accessed from the Lounge. To fully appreciate this stunning and rare opportunity to own a property in this highly sought location, we would recommend a viewing.\nOpen Plan Living/Kitchen - 4.14m x 4.11m (13'7 x 13'6) - With double glazed double doors to the Terrace\nShower Room - 2.36m x 2.06m (7'9 x 6'9) - With three piece suite (connected to mains drainage)\nOutside - Front: to the front of the property is a gravel driveway providing off road parking for several vehicles. Gated access to the side garden which is laid to patio which wraps around the conservatory (part of the patio is to be laid).\nRear: The mature rear garden is mainly laid to lawn with pathway leading to the Detached ANNEXE and good size Workshop. At the rear of the garden is a gate providing a direct access to Borthwood Copse providing many miles of stunning woodland walks.\nCOUNCIL TAXA payment made to your local authority in order to pay for local services like schools, libraries, and refuse collection. The amount you pay depends on the value of the property.Read more about council Tax in our glossary page.\nPARKINGDetails of how and where vehicles can be parked, and any associated costs.Read more about parking in our glossary page.\nGARDENA property has access to an outdoor space, which could be private or shared.\nACCESSIBILITYHow a property has been adapted to meet the needs of vulnerable or disabled individuals.Read more about accessibility in our glossary page.\nAdd an important place to see how long it'd take to get there from our property listings.\nThese results are estimates and are only intended as a guide. Make sure you obtain accurate figures from your lender before committing to any mortgage. Your home may be repossessed if you do not keep up repayments on a mortgage.\nArthur Wheeler Estate Agents have been established in Shanklin for over 70 years and we pride ourselves on being a friendly and independent agency offering a professional service coupled with extensive local knowledge.\nEnsure you're up to date with our latest advice on how to avoid fraud or scams when looking for property online.\nDisclaimer - Property reference 34452949. The information displayed about this property comprises a property advertisement. Rightmove.co.uk makes no warranty as to the accuracy or completeness of the advertisement or any linked or associated information, and Rightmove has no control over the content. This property advertisement does not constitute property particulars. The information is provided and maintained by Arthur Wheeler Estate Agents, Shanklin. Please contact the selling agent or developer directly to obtain any information which may be available under the terms of The Energy Performance of Buildings (Certificates and Inspections) (England and Wales) Regulations 2007 or the Home Report if in relation to a residential property in Scotland.\n*This is the average speed from the provider with the fastest broadband package available at this postcode. The average speed displayed is based on the download speeds of at least 50% of customers at peak time (8pm to 10pm). Fibre/cable services at the postcode are subject to availability and may differ between properties within a postcode. Speeds can be affected by a range of technical and environmental factors. The speed at the property may be lower than that listed above. You can check the estimated speed and confirm availability to a property prior to purchasing on the broadband provider's website. Providers may increase charges. The information is provided and maintained by Decision Technologies Limited.\n**This is indicative only and based on a 2-person household with multiple devices and simultaneous usage. Broadband performance is affected by multiple factors including number of occupants and devices, simultaneous usage, router range etc. For more information speak to your broadband provider.\nSite map Help Cookies Safety and Security Terms of Use Privacy Policy New updates\nCopyright © 2000-2026 Rightmove Group Limited. All rights reserved. Rightmove prohibits the scraping of its content. You can find further details here.",
-    "home_ed": {
-      "rating": "good (within IoW constraints)",
-      "summary": "IoW has a tight-knit home-ed community. Learning Zone is the main hub. Small island means good community cohesion.",
-      "groups": [
-        {
-          "name": "Isle of Wight Learning Zone",
-          "contact": "IW Home Ed Facebook group",
-          "notes": "Main IoW HE support group"
-        },
-        {
-          "name": "IW Home Ed Facebook group",
-          "contact": "Facebook",
-          "notes": "Active island community"
-        }
-      ],
-      "asd_support": "St Mary's Hospital Newport is the main hospital — but all specialist ASD services require mainland ferry for assessment (Southampton or Portsmouth). This is a significant practical issue for ASD families.",
-      "notes": "CRITICAL CAVEAT: ASD specialist assessment and support requires mainland travel. CAMHS assessments are done in Southampton/Portsmouth. Regular ferry trips for healthcare appointments are a major burden."
-    },
-    "journeys": {
-      "london_car_mins": 195,
-      "london_rail_mins": 160,
-      "coast_car_mins": 8,
-      "coast_name": "Sandown / Shanklin beach",
-      "hospital_car_mins": 10,
-      "hospital_name": "St Mary's Hospital, Newport IoW",
-      "nearest_town": "Shanklin (3 mi)"
-    },
-    "postcode": "PO36 9PH",
-    "energy": {
-      "solar_cost_est": 9000,
-      "ashp_net_cost_est": 4500,
-      "ashp_bus_eligible": true
-    }
-  },
-  {
-    "ref": "170609783",
-    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
-    "rank": 22,
-    "price": 450000,
-    "price_display": "Offers Over £450,000",
-    "location": "Llanmorlais, Swansea, SA4",
-    "cluster": "South Wales",
-    "agent": "John Francis, Killay — 01792 739731",
-    "annexe": "potential",
-    "caveat": "needs work; development potential subject to planning",
-    "short_desc": "The Lynch is a spacious 5-bed detached property with ~5.5 acres of land including fields and woodland, on the edge of Gower AONB. Second kitchen on first floor offers multi-generational / dual-unit potential. Barn and kennel structure may have conversion potential (subject to planning). Rural Llanmorlais village, ~20 mins from Swansea.",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/170609783",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F170609783&propertyId=170609783",
-    "lat": 51.638,
-    "lng": -4.055,
-    "status": "active",
-    "duplicate_refs": [],
-    "full_desc": "The Lynch offers an exceptional opportunity to acquire a truly spacious and characterful detached property with approximately 5.5 acres of land. Located in the peaceful village of Llanmorlais, on the edge of the renowned Gower Peninsula (Britain's first designated AONB), the city of Swansea is around 20 minutes away. The property has 5 bedrooms plus a 6th flexible room, with a second kitchen on the first floor presenting genuine multi-generational or dual self-contained unit potential. Additional barn and kennel structure may offer conversion potential subject to planning consent. The property needs some work in places and all development potential is subject to planning. Council tax Band F. Freehold tenure. EPC rating F. Agent: John Francis, Killay.",
-    "home_ed": {
-      "rating": "good",
-      "summary": "Swansea home-ed scene is active. Gower / West Glamorgan has well-established HE community.",
-      "groups": [
-        {
-          "name": "Home Education Swansea",
-          "contact": "Facebook / local networks",
-          "notes": "Active community in Swansea area"
-        },
-        {
-          "name": "Swansea AEN / SEND",
-          "contact": "City and County of Swansea Council",
-          "notes": "Welsh Government EHE framework applies; council has duty to support"
-        }
-      ],
-      "asd_support": "Morriston Hospital (Swansea) has paediatric and SEND services. Swansea Bay University Health Board covers area.",
-      "notes": "Rural Gower location — groups mainly via Swansea city. Travel time to Swansea centre ~20 min."
-    },
-    "journeys": {
-      "london_car_mins": 210,
-      "london_rail_mins": 195,
-      "coast_car_mins": 15,
-      "coast_name": "Gower Peninsula beaches",
-      "hospital_car_mins": 20,
-      "hospital_name": "Morriston Hospital, Swansea",
-      "nearest_town": "Gorseinon / Swansea"
-    },
-    "postcode": "SA4 3TH",
-    "energy": {
-      "epc": "F",
-      "epc_source": "confirmed",
-      "fuel": "unknown",
-      "solar_viability": "good",
-      "solar_cost_est": 10000,
-      "solar_notes": "Detached property with ~5.5 acres — excellent roof/ground space. South-facing aspects likely.",
-      "ashp_viability": "good",
-      "ashp_cost_est": 15000,
-      "ashp_bus_eligible": true,
-      "ashp_net_cost_est": 7500,
-      "energy_notes": "EPC F — poor insulation; significant works needed to upgrade. ASHP viable but insulation improvement required first. Land area makes ground-source heat pump (GSHP) a viable alternative."
-    },
-    "overall_pct": 0
   },
   {
     "ref": "173985596",
@@ -1912,6 +1912,68 @@
     }
   },
   {
+    "ref": "170609783",
+    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
+    "rank": 23,
+    "price": 450000,
+    "price_display": "Offers Over £450,000",
+    "location": "Llanmorlais, Swansea, SA4",
+    "cluster": "South Wales",
+    "agent": "John Francis, Killay — 01792 739731",
+    "annexe": "potential",
+    "caveat": "needs work; development potential subject to planning",
+    "short_desc": "The Lynch is a spacious 5-bed detached property with ~5.5 acres of land including fields and woodland, on the edge of Gower AONB. Second kitchen on first floor offers multi-generational / dual-unit potential. Barn and kennel structure may have conversion potential (subject to planning). Rural Llanmorlais village, ~20 mins from Swansea.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/170609783",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F170609783&propertyId=170609783",
+    "lat": 51.638,
+    "lng": -4.055,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "The Lynch offers an exceptional opportunity to acquire a truly spacious and characterful detached property with approximately 5.5 acres of land. Located in the peaceful village of Llanmorlais, on the edge of the renowned Gower Peninsula (Britain's first designated AONB), the city of Swansea is around 20 minutes away. The property has 5 bedrooms plus a 6th flexible room, with a second kitchen on the first floor presenting genuine multi-generational or dual self-contained unit potential. Additional barn and kennel structure may offer conversion potential subject to planning consent. The property needs some work in places and all development potential is subject to planning. Council tax Band F. Freehold tenure. EPC rating F. Agent: John Francis, Killay.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Swansea home-ed scene is active. Gower / West Glamorgan has well-established HE community.",
+      "groups": [
+        {
+          "name": "Home Education Swansea",
+          "contact": "Facebook / local networks",
+          "notes": "Active community in Swansea area"
+        },
+        {
+          "name": "Swansea AEN / SEND",
+          "contact": "City and County of Swansea Council",
+          "notes": "Welsh Government EHE framework applies; council has duty to support"
+        }
+      ],
+      "asd_support": "Morriston Hospital (Swansea) has paediatric and SEND services. Swansea Bay University Health Board covers area.",
+      "notes": "Rural Gower location — groups mainly via Swansea city. Travel time to Swansea centre ~20 min."
+    },
+    "journeys": {
+      "london_car_mins": 210,
+      "london_rail_mins": 195,
+      "coast_car_mins": 15,
+      "coast_name": "Gower Peninsula beaches",
+      "hospital_car_mins": 20,
+      "hospital_name": "Morriston Hospital, Swansea",
+      "nearest_town": "Gorseinon / Swansea"
+    },
+    "postcode": "SA4 3TH",
+    "energy": {
+      "epc": "F",
+      "epc_source": "confirmed",
+      "fuel": "unknown",
+      "solar_viability": "good",
+      "solar_cost_est": 10000,
+      "solar_notes": "Detached property with ~5.5 acres — excellent roof/ground space. South-facing aspects likely.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 15000,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 7500,
+      "energy_notes": "EPC F — poor insulation; significant works needed to upgrade. ASHP viable but insulation improvement required first. Land area makes ground-source heat pump (GSHP) a viable alternative."
+    },
+    "overall_pct": 0
+  },
+  {
     "ref": "88791255",
     "name": "Park Shaw, Sedlescombe",
     "rank": 24,
@@ -1983,6 +2045,63 @@
       "ashp_net_cost_est": 4500,
       "ashp_bus_eligible": true
     }
+  },
+  {
+    "ref": "93367545",
+    "name": "Triscombe Cottage, Quantock Hills — 4-bed Det",
+    "rank": 24,
+    "price": 450000,
+    "price_display": "Guide £450,000 (auction)",
+    "location": "Triscombe, Somerset TA4",
+    "cluster": "Somerset West",
+    "agent": "Nest Associates Ltd — 03001 245280",
+    "annexe": "potential",
+    "caveat": "auction + buyer fee; Japanese knotweed; non-compliant septic tank; private water",
+    "short_desc": "Period 4-bed detached (2,500 sq ft) at the foot of the Quantock Hills AONB. 5 reception rooms including playroom. 0.65 acres. No onward chain. Needs modernisation. Sold by online auction (3.6% buyer fee on top). Japanese knotweed in lower garden. Shared non-compliant septic tank needs replacing. Private water supply (neighbourhood association). Oil CH. EPC D.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/93367545",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F93367545&propertyId=93367545",
+    "lat": 51.093,
+    "lng": -3.197,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "Triscombe Cottage, Triscombe, Somerset TA4 3HG. Period detached house, early 1900s, 2,500 sq ft. 4 bedrooms (3 with en suites), 4 bathrooms, 5 reception rooms including playroom, dining room, living room with wood-burning stove, study, garden room. Kitchen/breakfast room, utility room, ground floor cloakroom. Vaulted galleried ceiling above staircase. Period character: stained glass, stripped timber floors, fireplaces, original panelled doors. No annexe mentioned. 0.65 acres of mature gardens. Modern detached double garage. Right of way over part of driveway for neighbouring properties. Mains electricity. Private water supply via Triscombe Water Association. Shared septic tank with two neighbours — does not meet current regulations, needs replacing with modern STP. Oil-fired central heating. EPC D. Council tax Band F. Freehold. No onward chain. For sale by online auction — buyer pays 3.6% fee (min £5,940 inc VAT) on top of purchase price. 10% deposit, 28-day completion. Japanese knotweed in lower garden section. Needs modernisation. Reduced 21/09/2026.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Quantock Hills / Taunton area has active home-ed community.",
+      "groups": [
+        {
+          "name": "Somerset Home Educators",
+          "contact": "Facebook / local networks",
+          "notes": "Covers Taunton/Quantock area"
+        }
+      ],
+      "asd_support": "Taunton ~8 miles. Musgrove Park Hospital SEND services.",
+      "notes": "Very rural — groups mainly via Taunton. Beautiful setting."
+    },
+    "journeys": {
+      "london_car_mins": 170,
+      "london_rail_mins": 155,
+      "coast_car_mins": 20,
+      "coast_name": "West Somerset coast / Watchet",
+      "hospital_car_mins": 20,
+      "hospital_name": "Musgrove Park Hospital, Taunton",
+      "nearest_town": "Taunton"
+    },
+    "postcode": "TA4 3HG",
+    "energy": {
+      "epc": "D",
+      "epc_source": "confirmed",
+      "fuel": "oil",
+      "solar_viability": "good",
+      "solar_cost_est": 10000,
+      "solar_notes": "Detached 0.65 acres — good roof/land area. Quantock Hills AONB — check PD rights for solar.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 14000,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 6500,
+      "energy_notes": "EPC D + oil — ASHP high priority. AONB may affect permitted development; check before solar/ASHP."
+    },
+    "overall_pct": 0
   },
   {
     "ref": "167437883",
