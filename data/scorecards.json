@@ -114,6 +114,34 @@
         "score": 0,
         "note": "Renewable energy status unknown",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -440,6 +468,34 @@
         "score": 1,
         "note": "Listed building — heat pump/solar may need Listed Building Consent",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -572,6 +628,34 @@
         "score": 1,
         "note": "Gas CH — heat pump viable upgrade (BUS grant £7,500); no solar mentioned",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -690,6 +774,34 @@
         "label": "Budget headroom",
         "score": 2,
         "note": "£30,000 under budget — some scope",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 2,
+        "note": "Mains gas + solar panels — good position; ASHP upgrade viable",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 3,
+        "note": "Solar panels already installed — no cost required ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 3,
+        "note": "Solar ~£0 + ASHP net ~£5,000 = ~£5,000 — excellent position",
         "resolved": true
       }
     ],
@@ -2016,6 +2128,34 @@
         "score": 0,
         "note": "3-bed or smaller — unlikely to have a spare play room",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -2159,6 +2299,34 @@
         "label": "Shower / wetroom",
         "score": 3,
         "note": "Utility room was previously wet room — conversion back confirmed straightforward ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (biomass/log) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
         "resolved": true
       }
     ],
@@ -2415,6 +2583,34 @@
         "score": 2,
         "note": "Confirmed extra room(s): home office, snug, garden room",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (biomass/log) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -2662,6 +2858,34 @@
         "label": "Budget headroom",
         "score": 0,
         "note": "£5,000 under budget — no room for works",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
       }
     ],
@@ -2973,6 +3197,34 @@
         "score": 2,
         "note": "Likely — 5 bed",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£5,000 = ~£15,000 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -3101,6 +3353,34 @@
         "score": 0,
         "note": "Renewable energy status unknown",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -3448,6 +3728,34 @@
         "score": 2,
         "note": "£67,500 under budget — some scope",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -3687,6 +3995,34 @@
         "score": 2,
         "note": "£55,000 under budget — some scope",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 3,
+        "note": "Heat pump confirmed ✓ — excellent low-carbon setup",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -3822,6 +4158,34 @@
         "score": 0,
         "note": "Renewable energy status unknown",
         "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -4481,6 +4845,34 @@
         "score": 2,
         "note": "Confirmed extra room(s): hobby room, utility room",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -4924,6 +5316,34 @@
         "score": 2,
         "note": "£55,000 under budget — some scope",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -5041,6 +5461,34 @@
         "label": "Play room",
         "score": 2,
         "note": "Confirmed extra room(s): home office, garden room, sitting room",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
       }
     ],
@@ -5165,6 +5613,34 @@
         "score": 0,
         "note": "Isle of Wight — ferry required for all mainland access",
         "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
+        "resolved": true
       }
     ],
     "questions": [
@@ -5272,6 +5748,34 @@
         "label": "Solar / Heat pump",
         "score": 2,
         "note": "Heat pump confirmed ✓ — solar not mentioned",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
       }
     ],
@@ -6554,7 +7058,36 @@
   "91019079": {
     "ref": "91019079",
     "overall_pct": 0,
-    "scores": [],
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC ? — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
+      }
+    ],
     "questions": [],
     "red_flags": [
       "Rejected — 3-storey townhouse, no parking, city centre"
@@ -8456,6 +8989,34 @@
         "label": "GP / healthcare access (3km)",
         "score": 0,
         "note": "No GP/health centres found within 3km",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached property with ~5.5 acres — excellent roof/ground space. South-facing aspects likely.",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC F — below average; insulation upgrades recommended before ASHP",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£7,500 = ~£17,500 combined",
         "resolved": true
       }
     ],
