@@ -9423,5 +9423,199 @@
       "Right of way over driveway — confirm terms before purchase",
       "28-day completion on auction — very tight timeline for surveys, legal work and finance"
     ]
+  },
+  "88684395": {
+    "ref": "88684395",
+    "overall_pct": 36,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe mentioned. Large double garage (22x12ft) may have conversion potential — ask agent about planning",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 0,
+        "note": "No annexe — not applicable",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Bedroom Four confirmed on ground floor (16'8\" x 8'4\") ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "Ground floor WC only — no ground floor shower/wetroom mentioned",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 0,
+        "note": "Heating type not stated in listing — ask agent",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 0,
+        "note": "Drainage not stated — Garndiffaith is semi-rural hillside; could be mains or septic — ask agent",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 0,
+        "note": "Broadband not confirmed. NP4 Garndiffaith varies widely — some streets superfast, others poor. Full postcode needed; ask agent",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 3,
+        "note": "Elevated hilltop position — very low flood risk ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Modern self-build — not listed ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 0,
+        "note": "Chain status not stated — ask agent",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget at offers over £450k — but long time on market; scope to negotiate",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "5 beds + 2 reception rooms + kitchen/diner — room to designate a play space; no dedicated playroom named",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 2,
+        "note": "EPC C — best in list. Elevated south-facing position good for solar. ASHP viable. Fuel unknown.",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 3,
+        "note": "EPC C — good insulation ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (588/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 6/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 13)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "What is the heating fuel — gas, oil, LPG, or electric?",
+      "Is the property on mains drainage or a private septic tank?",
+      "What broadband speeds are available — what is the full postcode?",
+      "Is there an onward chain?",
+      "Is there any planning history or scope for annexe conversion of the double garage?",
+      "Is there a ground floor shower room, or only the WC mentioned in the listing?",
+      "The property appears as SOLD STC under a different agent (Angelwoods, ref 163064381) — can you clarify the marketing history?",
+      "Why has the price been reduced from £539,950 — has anything changed, or has it simply not found a buyer at the higher price?"
+    ],
+    "red_flags": [
+      "No annexe — no path to self-contained accommodation for mum without significant works (garage conversion?)",
+      "No ground floor shower/wetroom — mobility gap despite ground floor bedroom",
+      "Heating and drainage both unknown — could be significant costs if oil/septic",
+      "Broadband unknown — Garndiffaith is patchy; must confirm before proceeding",
+      "Long time on market — listed at £539,950, reduced to £470k, now £450k offers over. Worth understanding why",
+      "Duplicate/conflicting listings (Angelwoods ref 163064381 shows SOLD STC) — clarify status with agent",
+      "Council tax Band F (Torfaen) — higher end",
+      "Chain status unknown"
+    ]
   }
 }

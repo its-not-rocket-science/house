@@ -1912,64 +1912,59 @@
     }
   },
   {
-    "ref": "170609783",
-    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
+    "ref": "88684395",
+    "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
     "rank": 23,
     "price": 450000,
     "price_display": "Offers Over £450,000",
-    "location": "Llanmorlais, Swansea, SA4",
+    "location": "Garndiffaith, Pontypool, NP4",
     "cluster": "South Wales",
-    "agent": "John Francis, Killay — 01792 739731",
+    "agent": "Peter Alan, Cwmbran — 01633 603820",
     "annexe": "potential",
-    "caveat": "needs work; development potential subject to planning",
-    "short_desc": "The Lynch is a spacious 5-bed detached property with ~5.5 acres of land including fields and woodland, on the edge of Gower AONB. Second kitchen on first floor offers multi-generational / dual-unit potential. Barn and kennel structure may have conversion potential (subject to planning). Rural Llanmorlais village, ~20 mins from Swansea.",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/170609783",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F170609783&propertyId=170609783",
-    "lat": 51.638,
-    "lng": -4.055,
+    "caveat": "no annexe; long time on market; price reduced from £539,950",
+    "short_desc": "Individually designed 5-bed self-build in elevated position with panoramic valley views. Ground floor bedroom + WC. 2 en-suites. Large kitchen open to living area. Double garage (22x12ft). EPC C. No annexe mentioned but scope to explore garage conversion. Price reduced from £539,950 — been on market since at least 2024.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/88684395",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F88684395&propertyId=88684395",
+    "lat": 51.736,
+    "lng": -3.069,
     "status": "active",
     "duplicate_refs": [],
-    "full_desc": "The Lynch offers an exceptional opportunity to acquire a truly spacious and characterful detached property with approximately 5.5 acres of land. Located in the peaceful village of Llanmorlais, on the edge of the renowned Gower Peninsula (Britain's first designated AONB), the city of Swansea is around 20 minutes away. The property has 5 bedrooms plus a 6th flexible room, with a second kitchen on the first floor presenting genuine multi-generational or dual self-contained unit potential. Additional barn and kennel structure may offer conversion potential subject to planning consent. The property needs some work in places and all development potential is subject to planning. Council tax Band F. Freehold tenure. EPC rating F. Agent: John Francis, Killay.",
+    "full_desc": "Ty Cwtch, Stoney Road, Garndiffaith, Pontypool NP4. Individually designed 5-bedroom detached self-build home in elevated position with stunning panoramic valley views. Ground floor: entrance hall, WC, lounge (16'8\" x 13'7\"), kitchen (16'9\" x 15'3\"), living room (17'2\" x 10'4\"), bedroom four (16'8\" x 8'4\"), garage (22' x 11'10\"). First floor: bedroom one (16'8\" x 13'7\") with en-suite, bedroom two (13'2\" x 10') with en-suite, bedroom three (16'8\" x 13'7\"), bedroom five (14'7\" x 8'6\"), family bathroom. Driveway with off-road parking for multiple vehicles. Rear garden with far-reaching valley views. EPC C. Council tax Band F (Torfaen). Freehold. Heating and drainage not stated in listing — ask agent. Broadband not confirmed — Garndiffaith NP4 varies widely. Previously listed at £539,950; reduced to £470,000 then to current £450,000 offers over. First listed May 2026 (current agent); also listed by Angelwoods (now SOLD STC on separate listing ref 163064381 — may be duplicate or different marketing period — clarify with agent). Agent: Peter Alan, Cwmbran, 01633 603820.",
     "home_ed": {
       "rating": "good",
-      "summary": "Swansea home-ed scene is active. Gower / West Glamorgan has well-established HE community.",
+      "summary": "Torfaen / Pontypool area has an active home-ed scene.",
       "groups": [
         {
-          "name": "Home Education Swansea",
+          "name": "Torfaen Home Education",
           "contact": "Facebook / local networks",
-          "notes": "Active community in Swansea area"
-        },
-        {
-          "name": "Swansea AEN / SEND",
-          "contact": "City and County of Swansea Council",
-          "notes": "Welsh Government EHE framework applies; council has duty to support"
+          "notes": "Active in Pontypool/Cwmbran area"
         }
       ],
-      "asd_support": "Morriston Hospital (Swansea) has paediatric and SEND services. Swansea Bay University Health Board covers area.",
-      "notes": "Rural Gower location — groups mainly via Swansea city. Travel time to Swansea centre ~20 min."
+      "asd_support": "Aneurin Bevan University Health Board. Nevill Hall Hospital, Abergavenny ~10 miles; Royal Gwent, Newport ~12 miles.",
+      "notes": "Valley community feel. Welsh medium option at Ysgol Bryn Onnen nearby."
     },
     "journeys": {
-      "london_car_mins": 210,
-      "london_rail_mins": 195,
-      "coast_car_mins": 15,
-      "coast_name": "Gower Peninsula beaches",
-      "hospital_car_mins": 20,
-      "hospital_name": "Morriston Hospital, Swansea",
-      "nearest_town": "Gorseinon / Swansea"
+      "london_car_mins": 155,
+      "london_rail_mins": 100,
+      "coast_car_mins": 55,
+      "coast_name": "Newport / Cardiff Bay (or Gower ~70 mins)",
+      "hospital_car_mins": 15,
+      "hospital_name": "Nevill Hall Hospital, Abergavenny",
+      "nearest_town": "Pontypool (~3 miles) / Cwmbran (~5 miles)"
     },
-    "postcode": "SA4 3TH",
+    "postcode": "NP4 8PY",
     "energy": {
-      "epc": "F",
+      "epc": "C",
       "epc_source": "confirmed",
       "fuel": "unknown",
       "solar_viability": "good",
-      "solar_cost_est": 10000,
-      "solar_notes": "Detached property with ~5.5 acres — excellent roof/ground space. South-facing aspects likely.",
+      "solar_cost_est": 9000,
+      "solar_notes": "Elevated south-facing position likely — good solar candidate. Confirm roof orientation at viewing.",
       "ashp_viability": "good",
-      "ashp_cost_est": 15000,
+      "ashp_cost_est": 12500,
       "ashp_bus_eligible": true,
-      "ashp_net_cost_est": 7500,
-      "energy_notes": "EPC F — poor insulation; significant works needed to upgrade. ASHP viable but insulation improvement required first. Land area makes ground-source heat pump (GSHP) a viable alternative."
+      "ashp_net_cost_est": 5000,
+      "energy_notes": "EPC C is the best in the list. Fuel type unknown — ask agent. If gas, decent starting point; if oil/LPG, ASHP upgrade worthwhile."
     },
     "overall_pct": 0
   },
@@ -2047,9 +2042,71 @@
     }
   },
   {
+    "ref": "170609783",
+    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
+    "rank": 24,
+    "price": 450000,
+    "price_display": "Offers Over £450,000",
+    "location": "Llanmorlais, Swansea, SA4",
+    "cluster": "South Wales",
+    "agent": "John Francis, Killay — 01792 739731",
+    "annexe": "potential",
+    "caveat": "needs work; development potential subject to planning",
+    "short_desc": "The Lynch is a spacious 5-bed detached property with ~5.5 acres of land including fields and woodland, on the edge of Gower AONB. Second kitchen on first floor offers multi-generational / dual-unit potential. Barn and kennel structure may have conversion potential (subject to planning). Rural Llanmorlais village, ~20 mins from Swansea.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/170609783",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F170609783&propertyId=170609783",
+    "lat": 51.638,
+    "lng": -4.055,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "The Lynch offers an exceptional opportunity to acquire a truly spacious and characterful detached property with approximately 5.5 acres of land. Located in the peaceful village of Llanmorlais, on the edge of the renowned Gower Peninsula (Britain's first designated AONB), the city of Swansea is around 20 minutes away. The property has 5 bedrooms plus a 6th flexible room, with a second kitchen on the first floor presenting genuine multi-generational or dual self-contained unit potential. Additional barn and kennel structure may offer conversion potential subject to planning consent. The property needs some work in places and all development potential is subject to planning. Council tax Band F. Freehold tenure. EPC rating F. Agent: John Francis, Killay.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Swansea home-ed scene is active. Gower / West Glamorgan has well-established HE community.",
+      "groups": [
+        {
+          "name": "Home Education Swansea",
+          "contact": "Facebook / local networks",
+          "notes": "Active community in Swansea area"
+        },
+        {
+          "name": "Swansea AEN / SEND",
+          "contact": "City and County of Swansea Council",
+          "notes": "Welsh Government EHE framework applies; council has duty to support"
+        }
+      ],
+      "asd_support": "Morriston Hospital (Swansea) has paediatric and SEND services. Swansea Bay University Health Board covers area.",
+      "notes": "Rural Gower location — groups mainly via Swansea city. Travel time to Swansea centre ~20 min."
+    },
+    "journeys": {
+      "london_car_mins": 210,
+      "london_rail_mins": 195,
+      "coast_car_mins": 15,
+      "coast_name": "Gower Peninsula beaches",
+      "hospital_car_mins": 20,
+      "hospital_name": "Morriston Hospital, Swansea",
+      "nearest_town": "Gorseinon / Swansea"
+    },
+    "postcode": "SA4 3TH",
+    "energy": {
+      "epc": "F",
+      "epc_source": "confirmed",
+      "fuel": "unknown",
+      "solar_viability": "good",
+      "solar_cost_est": 10000,
+      "solar_notes": "Detached property with ~5.5 acres — excellent roof/ground space. South-facing aspects likely.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 15000,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 7500,
+      "energy_notes": "EPC F — poor insulation; significant works needed to upgrade. ASHP viable but insulation improvement required first. Land area makes ground-source heat pump (GSHP) a viable alternative."
+    },
+    "overall_pct": 0
+  },
+  {
     "ref": "93367545",
     "name": "Triscombe Cottage, Quantock Hills — 4-bed Det",
-    "rank": 24,
+    "rank": 25,
     "price": 450000,
     "price_display": "Guide £450,000 (auction)",
     "location": "Triscombe, Somerset TA4",
