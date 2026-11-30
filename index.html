@@ -775,7 +775,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 </div>
 
 <div id="header">
-  <h1>🏡 House Hunt 2026</h1>
+  <h1><a href="#" onclick="event.preventDefault();closeDetail();if(map)map.setView([51.5,-2.5],7);" style="color:inherit;text-decoration:none" title="Home — reset map view">🏡 House Hunt 2026</a></h1>
   <div id="header-stats">
     <span id="stat-active">—</span>
     <span id="stat-viewing">—</span>
@@ -1601,7 +1601,7 @@ function renderList() {
     const div=document.createElement('div');
     div.className='prop-card annexe-'+p.annexe+(selected===p.ref?' selected':'');
     div.dataset.ref=p.ref;
-    div.onclick=()=>selectProp(p.ref);
+    div.onclick=()=>{ if(selected===p.ref){ closeDetail(); if(map) map.setView([51.5,-2.5],7); } else { selectProp(p.ref); } };
     div.innerHTML=`
       <div class="rank-badge-col">
         <div class="rank-badge ${rankTier}" style="background:${rc(p.rank)}">${p.rank}</div>
@@ -1672,11 +1672,13 @@ function selectProp(ref) {
       try {
         if (clusterGroup.hasLayer(markers[ref])) {
           clusterGroup.zoomToShowLayer(markers[ref], () => {
-            if (selected === ref) markers[ref].openPopup();
+            if (selected !== ref) return;
+            map.flyTo([p.lat, p.lng], 13, {animate: true, duration: 0.6});
+            setTimeout(() => { if (selected === ref) markers[ref].openPopup(); }, 650);
           });
         } else {
-          map.panTo([p.lat,p.lng]);
-          markers[ref].openPopup();
+          map.flyTo([p.lat, p.lng], 13, {animate: true, duration: 0.6});
+          setTimeout(() => { if (selected === ref) markers[ref].openPopup(); }, 650);
         }
       } catch(e) {}
     }, 50);
