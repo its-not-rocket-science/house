@@ -1912,59 +1912,64 @@
     }
   },
   {
-    "ref": "88684395",
-    "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
+    "ref": "89492775",
+    "name": "Bryncoed Terrace, Abertridwr — 4-bed Det Period",
     "rank": 23,
     "price": 450000,
-    "price_display": "Offers Over £450,000",
-    "location": "Garndiffaith, Pontypool, NP4",
+    "price_display": "£450,000",
+    "location": "Abertridwr, Caerphilly, CF83",
     "cluster": "South Wales",
-    "agent": "Peter Alan, Cwmbran — 01633 603820",
+    "agent": "Aktons, Caerphilly — 02922 717939",
     "annexe": "potential",
-    "caveat": "no annexe; long time on market; price reduced from £539,950",
-    "short_desc": "Individually designed 5-bed self-build in elevated position with panoramic valley views. Ground floor bedroom + WC. 2 en-suites. Large kitchen open to living area. Double garage (22x12ft). EPC C. No annexe mentioned but scope to explore garage conversion. Price reduced from £539,950 — been on market since at least 2024.",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/88684395",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F88684395&propertyId=88684395",
-    "lat": 51.736,
-    "lng": -3.069,
+    "caveat": "no annexe; narrow kitchen; small bedroom 4; drainage unknown",
+    "short_desc": "Period 4-bed detached in Abertridwr with original features (marble fireplace, stained glass, spindle balustrade, original flooring). Ground floor wet room with WC — good mobility. Gas CH and gas fires. Two double garages — annexe conversion potential. Views over village and countryside, rear backing onto farmland. No onward chain. EPC D.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/89492775",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F89492775&propertyId=89492775",
+    "lat": 51.601,
+    "lng": -3.218,
     "status": "active",
     "duplicate_refs": [],
-    "full_desc": "Ty Cwtch, Stoney Road, Garndiffaith, Pontypool NP4. Individually designed 5-bedroom detached self-build home in elevated position with stunning panoramic valley views. Ground floor: entrance hall, WC, lounge (16'8\" x 13'7\"), kitchen (16'9\" x 15'3\"), living room (17'2\" x 10'4\"), bedroom four (16'8\" x 8'4\"), garage (22' x 11'10\"). First floor: bedroom one (16'8\" x 13'7\") with en-suite, bedroom two (13'2\" x 10') with en-suite, bedroom three (16'8\" x 13'7\"), bedroom five (14'7\" x 8'6\"), family bathroom. Driveway with off-road parking for multiple vehicles. Rear garden with far-reaching valley views. EPC C. Council tax Band F (Torfaen). Freehold. Heating and drainage not stated in listing — ask agent. Broadband not confirmed — Garndiffaith NP4 varies widely. Previously listed at £539,950; reduced to £470,000 then to current £450,000 offers over. First listed May 2026 (current agent); also listed by Angelwoods (now SOLD STC on separate listing ref 163064381 — may be duplicate or different marketing period — clarify with agent). Agent: Peter Alan, Cwmbran, 01633 603820.",
+    "full_desc": "Bryncoed Terrace, Abertridwr, Caerphilly CF83 4FH. Period detached house with many original features: spindle balustrade, original flooring, stained glass in front door, marble fireplace in lounge. Ground floor: entrance porch and hall, inner passageway, lounge (24'7\" x 14'8\"), dining room (14'8\" x 11'7\"), kitchen (19'9\" x 6'10\"), wet room with WC, utility room, study (8'3\" x 4'6\" — houses gas combi boiler). First floor: bedroom 1 (12'11\" x 12'), bedroom 2 (12'2\" x 12'), bedroom 3 (12' x 11'1\"), bedroom 4 (8'2\" x 7'6\"), family bathroom with separate WC, landing with loft access. Rear driveway accessed via secured gate. Two double garages. Spacious lawned gardens front, sides and rear. Rear backs onto farmland. Views over village and countryside from front. Gas combination boiler; gas fires in lounge and dining room. EPC D. Council tax Band D (Caerphilly CBC). Freehold. No onward chain. Drainage not stated. Broadband not stated. Added 09/06/2026. Agent: Aktons, Caerphilly, 02922 717939.",
     "home_ed": {
       "rating": "good",
-      "summary": "Torfaen / Pontypool area has an active home-ed scene.",
+      "summary": "Caerphilly / Aber Valley has an active home-ed network.",
       "groups": [
         {
-          "name": "Torfaen Home Education",
+          "name": "Caerphilly Home Education",
           "contact": "Facebook / local networks",
-          "notes": "Active in Pontypool/Cwmbran area"
+          "notes": "Active in Caerphilly borough"
+        },
+        {
+          "name": "Ysgol Ifor Bach",
+          "contact": "Windsor Way, Abertridwr CF83 4AB — 02920 830375",
+          "notes": "Welsh-medium primary school 0.1 miles from property"
         }
       ],
-      "asd_support": "Aneurin Bevan University Health Board. Nevill Hall Hospital, Abergavenny ~10 miles; Royal Gwent, Newport ~12 miles.",
-      "notes": "Valley community feel. Welsh medium option at Ysgol Bryn Onnen nearby."
+      "asd_support": "Aneurin Bevan University Health Board. University Hospital of Wales, Cardiff ~8 miles. Ysbyty Ystrad Fawr, Ystrad Mynach ~4 miles.",
+      "notes": "Good village location with primary schools walking distance. Cardiff easily accessible for specialist services."
     },
     "journeys": {
       "london_car_mins": 155,
-      "london_rail_mins": 100,
-      "coast_car_mins": 55,
-      "coast_name": "Newport / Cardiff Bay (or Gower ~70 mins)",
-      "hospital_car_mins": 15,
-      "hospital_name": "Nevill Hall Hospital, Abergavenny",
-      "nearest_town": "Pontypool (~3 miles) / Cwmbran (~5 miles)"
+      "london_rail_mins": 115,
+      "coast_car_mins": 35,
+      "coast_name": "Penarth / Barry Island",
+      "hospital_car_mins": 20,
+      "hospital_name": "University Hospital of Wales, Cardiff",
+      "nearest_town": "Caerphilly (~3 miles) / Cardiff (~8 miles)"
     },
-    "postcode": "NP4 8PY",
+    "postcode": "CF83 4FH",
     "energy": {
-      "epc": "C",
+      "epc": "D",
       "epc_source": "confirmed",
-      "fuel": "unknown",
+      "fuel": "gas",
       "solar_viability": "good",
       "solar_cost_est": 9000,
-      "solar_notes": "Elevated south-facing position likely — good solar candidate. Confirm roof orientation at viewing.",
+      "solar_notes": "Detached period house — check roof orientation. No conservation area restrictions noted for Abertridwr.",
       "ashp_viability": "good",
       "ashp_cost_est": 12500,
       "ashp_bus_eligible": true,
       "ashp_net_cost_est": 5000,
-      "energy_notes": "EPC C is the best in the list. Fuel type unknown — ask agent. If gas, decent starting point; if oil/LPG, ASHP upgrade worthwhile."
+      "energy_notes": "EPC D + mains gas — decent starting point. ASHP viable with BUS grant. Solar straightforward for a detached."
     },
     "overall_pct": 0
   },
@@ -2042,9 +2047,178 @@
     }
   },
   {
+    "ref": "88684395",
+    "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
+    "rank": 24,
+    "price": 450000,
+    "price_display": "Offers Over £450,000",
+    "location": "Garndiffaith, Pontypool, NP4",
+    "cluster": "South Wales",
+    "agent": "Peter Alan, Cwmbran — 01633 603820",
+    "annexe": "potential",
+    "caveat": "no annexe; long time on market; price reduced from £539,950",
+    "short_desc": "Individually designed 5-bed self-build in elevated position with panoramic valley views. Ground floor bedroom + WC. 2 en-suites. Large kitchen open to living area. Double garage (22x12ft). EPC C. No annexe mentioned but scope to explore garage conversion. Price reduced from £539,950 — been on market since at least 2024.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/88684395",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F88684395&propertyId=88684395",
+    "lat": 51.736,
+    "lng": -3.069,
+    "status": "active",
+    "duplicate_refs": [],
+    "full_desc": "Ty Cwtch, Stoney Road, Garndiffaith, Pontypool NP4. Individually designed 5-bedroom detached self-build home in elevated position with stunning panoramic valley views. Ground floor: entrance hall, WC, lounge (16'8\" x 13'7\"), kitchen (16'9\" x 15'3\"), living room (17'2\" x 10'4\"), bedroom four (16'8\" x 8'4\"), garage (22' x 11'10\"). First floor: bedroom one (16'8\" x 13'7\") with en-suite, bedroom two (13'2\" x 10') with en-suite, bedroom three (16'8\" x 13'7\"), bedroom five (14'7\" x 8'6\"), family bathroom. Driveway with off-road parking for multiple vehicles. Rear garden with far-reaching valley views. EPC C. Council tax Band F (Torfaen). Freehold. Heating and drainage not stated in listing — ask agent. Broadband not confirmed — Garndiffaith NP4 varies widely. Previously listed at £539,950; reduced to £470,000 then to current £450,000 offers over. First listed May 2026 (current agent); also listed by Angelwoods (now SOLD STC on separate listing ref 163064381 — may be duplicate or different marketing period — clarify with agent). Agent: Peter Alan, Cwmbran, 01633 603820.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Torfaen / Pontypool area has an active home-ed scene.",
+      "groups": [
+        {
+          "name": "Torfaen Home Education",
+          "contact": "Facebook / local networks",
+          "notes": "Active in Pontypool/Cwmbran area"
+        }
+      ],
+      "asd_support": "Aneurin Bevan University Health Board. Nevill Hall Hospital, Abergavenny ~10 miles; Royal Gwent, Newport ~12 miles.",
+      "notes": "Valley community feel. Welsh medium option at Ysgol Bryn Onnen nearby."
+    },
+    "journeys": {
+      "london_car_mins": 155,
+      "london_rail_mins": 100,
+      "coast_car_mins": 55,
+      "coast_name": "Newport / Cardiff Bay (or Gower ~70 mins)",
+      "hospital_car_mins": 15,
+      "hospital_name": "Nevill Hall Hospital, Abergavenny",
+      "nearest_town": "Pontypool (~3 miles) / Cwmbran (~5 miles)"
+    },
+    "postcode": "NP4 8PY",
+    "energy": {
+      "epc": "C",
+      "epc_source": "confirmed",
+      "fuel": "unknown",
+      "solar_viability": "good",
+      "solar_cost_est": 9000,
+      "solar_notes": "Elevated south-facing position likely — good solar candidate. Confirm roof orientation at viewing.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 12500,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 5000,
+      "energy_notes": "EPC C is the best in the list. Fuel type unknown — ask agent. If gas, decent starting point; if oil/LPG, ASHP upgrade worthwhile."
+    },
+    "overall_pct": 0
+  },
+  {
+    "ref": "154797173",
+    "name": "Sycamore House, Rhymney — 4-bed Det 2174sqft",
+    "rank": 25,
+    "price": 425000,
+    "price_display": "£425,000",
+    "location": "Rhymney, Caerphilly, NP22",
+    "cluster": "South Wales",
+    "agent": "3EA, Talbot Green — 01443 706401",
+    "annexe": "potential",
+    "caveat": "no annexe; integral garage marketed as annexe/conversion potential; heating unknown; on market 40+ years first sale",
+    "short_desc": "Substantial 4-bed detached (2,174 sq ft) on a generous plot in Rhymney, first sale in 40+ years. Grand entrance hall, two large receptions, kitchen/diner, en-suite master, ground floor WC. Integral double garage spanning full length of house, explicitly marketed as annexe/office/gym conversion potential. Rhymney station 0.3 miles (Cardiff ~50 mins). EPC C. Reduced from £439,950.",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/154797173",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F154797173&propertyId=154797173",
+    "lat": 51.762,
+    "lng": -3.291,
+    "status": "active",
+    "duplicate_refs": [
+      "123266099"
+    ],
+    "full_desc": "Sycamore House, Old Brewery Lane, Rhymney, Caerphilly NP22 5HT. Substantial detached family home, first sale in over 40 years. 2,174 sq ft (202 sq m). Ground floor: large entrance hall with slate tiles (17'1\" x 10'4\"), reception room 1/lounge (26'4\" x 13'7\") with Victorian fireplace and dual-aspect windows, second reception/dining room with laminate flooring and fireplace, kitchen/diner with integrated oven/hob/extractor and patio doors to rear garden, utility room with garden access and single-glazed window, ground floor WC. Integral double garage spanning full length of house with storage above — explicitly marketed as potential annexe/office/workshop/gym conversion. First floor: master bedroom with real wood flooring and en-suite (large walk-in shower), bedroom 2 (double, dual windows), bedrooms 3 and 4 (doubles, solid wood flooring), family bathroom with twin-sink vanity and large linen cupboard. Private driveway, ample off-road parking. Front garden with mature trees. Rear: raised secluded lawned area. EPC C. Council tax Band F (Caerphilly CBC). Freehold. Heating type not stated. Drainage not stated. Rhymney station 0.3 miles (direct to Cardiff). Reduced from £439,950 (previously listed by Greg Roberts & Co and other agents). Current agent: 3EA, Talbot Green, 01443 706401.",
+    "home_ed": {
+      "rating": "good",
+      "summary": "Rhymney Valley / Caerphilly borough has an established home-ed community.",
+      "groups": [
+        {
+          "name": "Caerphilly Home Education",
+          "contact": "Facebook / local networks",
+          "notes": "Active across Caerphilly borough including Rhymney Valley"
+        }
+      ],
+      "asd_support": "Aneurin Bevan University Health Board. University Hospital of Wales, Cardiff ~50 mins by train. Ysbyty Ystrad Fawr, Ystrad Mynach ~12 miles.",
+      "notes": "Cardiff easily accessible by train. Idris Davies School 3-18 (all-through) in Rhymney. Quiet valley town."
+    },
+    "journeys": {
+      "london_car_mins": 165,
+      "london_rail_mins": 130,
+      "coast_car_mins": 45,
+      "coast_name": "Penarth / Barry Island",
+      "hospital_car_mins": 25,
+      "hospital_name": "University Hospital of Wales, Cardiff",
+      "nearest_town": "Rhymney (0.3 miles to station) / Tredegar (~3 miles) / Cardiff (~50 min train)"
+    },
+    "postcode": "NP22 5HT",
+    "energy": {
+      "epc": "C",
+      "epc_source": "confirmed",
+      "fuel": "unknown",
+      "solar_viability": "good",
+      "solar_cost_est": 9000,
+      "solar_notes": "Detached on generous plot — good solar candidate. Valley location: check south-facing aspect.",
+      "ashp_viability": "good",
+      "ashp_cost_est": 12500,
+      "ashp_bus_eligible": true,
+      "ashp_net_cost_est": 5000,
+      "energy_notes": "EPC C — joint best in list alongside Ty Cwtch Garndiffaith. Fuel unknown — if gas, strong starting point. ASHP viable regardless."
+    },
+    "overall_pct": 0
+  },
+  {
+    "ref": "167437883",
+    "name": "Panteg Uchaf, Narberth",
+    "price": 387100,
+    "price_display": "£387,100",
+    "location": "Narberth, Pembrokeshire",
+    "cluster": "Pembrokeshire",
+    "agent": "John Francis, Narberth",
+    "annexe": "potential",
+    "caveat": null,
+    "short_desc": "Five-bed detached, chain free, Narberth SA67. 'Annexe' is Bedroom 5 with en-suite shower room and separate entrance — studio-style, no kitchen. Currently used as Airbnb. Main house has oil CH. Half-acre plot. Pembrokeshire coast 10-12 miles.",
+    "full_desc": "Five-bed detached, chain free, Narberth SA67. 'Annexe' is Bedroom 5 with en-suite shower room (1.52x1.52m) and separate entrance — studio-style, no kitchen mentioned. Currently used as Airbnb. Main house has oil CH. Half-acre plot. Pembrokeshire coast 10-12 miles. Mains electric, water and drainage. The annexe unit is 4.93x2.74m — a single room with en-suite.",
+    "status": "rejected",
+    "lat": 51.7965,
+    "lng": -4.7315,
+    "rightmove_url": "https://www.rightmove.co.uk/properties/167437883",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F167437883&propertyId=167437883",
+    "duplicate_refs": [],
+    "journeys": {
+      "london_car_mins": 230,
+      "london_rail_mins": 220,
+      "coast_car_mins": 12,
+      "coast_name": "Saundersfoot / Tenby",
+      "hospital_car_mins": 15,
+      "hospital_name": "Withybush Hospital, Haverfordwest",
+      "nearest_town": "Narberth (2 mi)"
+    },
+    "home_ed": {
+      "rating": "good",
+      "summary": "Pembrokeshire has an active home-ed community. Welsh IAS model for ASD support.",
+      "groups": [
+        {
+          "name": "Pembrokeshire Home Educators",
+          "contact": "Facebook group",
+          "notes": "Active county-wide group"
+        },
+        {
+          "name": "Pembrokeshire Integrated Autism Service",
+          "contact": "Via Hywel Dda UHB",
+          "notes": "Local ASD assessment and support"
+        }
+      ],
+      "asd_support": "Welsh Integrated Autism Services (IAS) — legal right to assessment. Withybush Hospital Haverfordwest has paediatric services.",
+      "notes": "Wales has stronger legal ASD framework than England. Rural isolation of Narberth area means community travel needed."
+    },
+    "rank": 26,
+    "postcode": "SA67 8PD",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
+  },
+  {
     "ref": "170609783",
     "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
-    "rank": 24,
+    "rank": 26,
     "price": 450000,
     "price_display": "Offers Over £450,000",
     "location": "Llanmorlais, Swansea, SA4",
@@ -2106,7 +2280,7 @@
   {
     "ref": "93367545",
     "name": "Triscombe Cottage, Quantock Hills — 4-bed Det",
-    "rank": 25,
+    "rank": 27,
     "price": 450000,
     "price_display": "Guide £450,000 (auction)",
     "location": "Triscombe, Somerset TA4",
@@ -2159,59 +2333,6 @@
       "energy_notes": "EPC D + oil — ASHP high priority. AONB may affect permitted development; check before solar/ASHP."
     },
     "overall_pct": 0
-  },
-  {
-    "ref": "167437883",
-    "name": "Panteg Uchaf, Narberth",
-    "price": 387100,
-    "price_display": "£387,100",
-    "location": "Narberth, Pembrokeshire",
-    "cluster": "Pembrokeshire",
-    "agent": "John Francis, Narberth",
-    "annexe": "potential",
-    "caveat": null,
-    "short_desc": "Five-bed detached, chain free, Narberth SA67. 'Annexe' is Bedroom 5 with en-suite shower room and separate entrance — studio-style, no kitchen. Currently used as Airbnb. Main house has oil CH. Half-acre plot. Pembrokeshire coast 10-12 miles.",
-    "full_desc": "Five-bed detached, chain free, Narberth SA67. 'Annexe' is Bedroom 5 with en-suite shower room (1.52x1.52m) and separate entrance — studio-style, no kitchen mentioned. Currently used as Airbnb. Main house has oil CH. Half-acre plot. Pembrokeshire coast 10-12 miles. Mains electric, water and drainage. The annexe unit is 4.93x2.74m — a single room with en-suite.",
-    "status": "rejected",
-    "lat": 51.7965,
-    "lng": -4.7315,
-    "rightmove_url": "https://www.rightmove.co.uk/properties/167437883",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F167437883&propertyId=167437883",
-    "duplicate_refs": [],
-    "journeys": {
-      "london_car_mins": 230,
-      "london_rail_mins": 220,
-      "coast_car_mins": 12,
-      "coast_name": "Saundersfoot / Tenby",
-      "hospital_car_mins": 15,
-      "hospital_name": "Withybush Hospital, Haverfordwest",
-      "nearest_town": "Narberth (2 mi)"
-    },
-    "home_ed": {
-      "rating": "good",
-      "summary": "Pembrokeshire has an active home-ed community. Welsh IAS model for ASD support.",
-      "groups": [
-        {
-          "name": "Pembrokeshire Home Educators",
-          "contact": "Facebook group",
-          "notes": "Active county-wide group"
-        },
-        {
-          "name": "Pembrokeshire Integrated Autism Service",
-          "contact": "Via Hywel Dda UHB",
-          "notes": "Local ASD assessment and support"
-        }
-      ],
-      "asd_support": "Welsh Integrated Autism Services (IAS) — legal right to assessment. Withybush Hospital Haverfordwest has paediatric services.",
-      "notes": "Wales has stronger legal ASD framework than England. Rural isolation of Narberth area means community travel needed."
-    },
-    "rank": 26,
-    "postcode": "SA67 8PD",
-    "energy": {
-      "solar_cost_est": 8000,
-      "ashp_net_cost_est": 4500,
-      "ashp_bus_eligible": true
-    }
   },
   {
     "ref": "89444523",
