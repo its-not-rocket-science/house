@@ -8964,34 +8964,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 1,
-        "note": "High (256/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 9/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -9018,6 +8990,34 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£7,500 = ~£17,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 1,
+        "note": "High (256/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 9/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9038,6 +9038,390 @@
       "Needs work — condition not fully detailed; survey essential",
       "Rural location — drainage likely private (septic tank); confirm compliance",
       "Very rural — 20 min from Swansea; limited local amenities"
+    ]
+  },
+  "94290375": {
+    "ref": "94290375",
+    "overall_pct": 62,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 3,
+        "note": "Self-contained annexe with separate access confirmed in listing ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 1,
+        "note": "Shower in annexe not confirmed — former care home may have accessible facilities; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 3,
+        "note": "Self-contained unit implies kitchen — confirm at viewing",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 2,
+        "note": "Registered care home use — annexe likely has formal approval; confirm change of use to residential",
+        "resolved": false
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 2,
+        "note": "Separate access confirmed — smoke separation likely good; confirm no internal connecting door",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 2,
+        "note": "Former care home — accessible ground floor rooms very likely; confirm at viewing",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 2,
+        "note": "Former care home — level-access facilities likely; confirm at viewing",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Mains gas confirmed ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 3,
+        "note": "Mains drainage confirmed ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 3,
+        "note": "Ultrafast broadband available at TA18 8BG ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Town centre location — check EA flood map for TA18 8BG",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not listed (No. 2 Middle Path is listed, not No. 58)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain status not confirmed — charity vendor",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£55,000 under budget at £425k guide — some scope",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "6-bed former care home — multiple reception rooms likely ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 1,
+        "note": "Gas CH — ASHP viable (BUS grant £7,500); check conservation area before solar",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached — good roof area. Town centre so check no conservation area restrictions.",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 2,
+        "note": "EPC D — average — adequate for heat pump",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (508/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 14)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Does the annexe have a level-access walk-in shower or wet room?",
+      "Does the annexe have its own kitchen?",
+      "Is there any internal door connecting the annexe to the main house — or is separation complete?",
+      "What is the planning history — was the annexe approved as residential, and has the change of use from care home been completed?",
+      "Is Crewkerne town centre a conservation area — and if so, are there any restrictions on solar panels at this address?",
+      "Is there an onward chain?",
+      "What is the flood risk designation for TA18 8BG?",
+      "What work has been done since it ceased operating as a care home — have institutional fittings been removed?"
+    ],
+    "red_flags": [
+      "Former registered care home (Autism Unlimited) — may have institutional layout, fittings, or planning history to resolve",
+      "Change of use from C2 (care home) to C3 (dwelling) may need formal planning confirmation",
+      "Council tax band unclear — description says Band D but check; care home may be rated differently"
+    ]
+  },
+  "93367545": {
+    "ref": "93367545",
+    "overall_pct": 33,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe mentioned in listing",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 0,
+        "note": "No annexe — not applicable",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 1,
+        "note": "Ground floor cloakroom confirmed; no ground floor bedroom mentioned",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "No ground floor shower — significant mobility barrier",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 0,
+        "note": "Oil-fired CH — expensive fossil fuel; ASHP upgrade high priority",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 0,
+        "note": "Shared septic tank with 2 neighbours — NON-COMPLIANT, needs replacing with STP ⚠",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 0,
+        "note": "TA4 3HG — Quantock Hills rural; gigabit available at some TA4 3 postcodes but not confirmed here; ask agent",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 1,
+        "note": "Foot of Quantock Hills — check EA flood map; medium risk flagged for nearby TA4 3 postcodes",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not listed",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No onward chain confirmed ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 1,
+        "note": "Guide £450k but auction — buyer fee adds ~£16,200 minimum on top; effective cost ~£466k+",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Dedicated playroom confirmed ✓ plus study, garden room",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 1,
+        "note": "Oil CH — ASHP viable; Quantock Hills AONB may affect permitted development rights",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "oil — expensive fossil fuel; ASHP upgrade high priority",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached 0.65 acres — good roof/land area. Quantock Hills AONB — check PD rights for solar.",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 2,
+        "note": "EPC D — average — adequate for heat pump",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (10/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Limited amenities — rural/suburban (weighted score 2)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "What broadband speeds are available at TA4 3HG?",
+      "What is the EA flood risk designation for this property?",
+      "The shared septic tank does not meet current regulations — has a quote been obtained for replacement? Who bears the cost — shared between three properties?",
+      "Japanese knotweed — has a management/treatment plan been obtained and registered? Is mortgage lender approval likely to be affected?",
+      "Is there a ground floor bedroom or could a reception room be converted?",
+      "Private water supply via Triscombe Water Association — what are the annual charges, and is the supply reliable year-round?",
+      "Right of way over the driveway — what are the exact terms and which neighbouring properties benefit?",
+      "Are there any AONB restrictions on solar panels or heat pumps at this address?"
+    ],
+    "red_flags": [
+      "AUCTION — buyer pays 3.6% fee (min £5,940 inc VAT) on top of purchase price; effective cost ~£466k+ at guide price",
+      "Japanese knotweed present in lower garden — may affect mortgage lending; treatment plan essential",
+      "Shared septic tank NON-COMPLIANT — must be replaced with modern STP; cost shared with 2 neighbours (~£5-10k per property)",
+      "Private water supply (Triscombe Water Association) — reliability and annual cost unknown",
+      "No annexe — no path to self-contained accommodation for mum without significant works",
+      "No ground floor shower — mobility barrier",
+      "Quantock Hills AONB — may restrict permitted development for solar/ASHP",
+      "Right of way over driveway — confirm terms before purchase",
+      "28-day completion on auction — very tight timeline for surveys, legal work and finance"
     ]
   }
 }
