@@ -9617,5 +9617,393 @@
       "Council tax Band F (Torfaen) — higher end",
       "Chain status unknown"
     ]
+  },
+  "89492775": {
+    "ref": "89492775",
+    "overall_pct": 42,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe in main house. Two double garages to rear with separate driveway access — conversion potential worth exploring with agent",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe — not applicable yet",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe — not applicable yet",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe — garage conversion subject to planning",
+        "resolved": false
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 0,
+        "note": "No annexe — not applicable",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "No ground floor bedroom mentioned — all 4 beds appear to be upstairs",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 3,
+        "note": "Ground floor wet room with WC confirmed ✓ — excellent mobility feature",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Mains gas confirmed (combi boiler + gas fires) ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 0,
+        "note": "Drainage not stated. Abertridwr is a village with mains infrastructure but confirm with agent",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "CF83 district 98% superfast, 86% gigabit. CF83 4FH not confirmed specifically — likely superfast; ask agent for exact speeds",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Aber Valley — river in valley bottom. Bryncoed Terrace is elevated above village centre. Check EA flood map for CF83 4FH",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Period property but not listed — Abertridwr is not a conservation area",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No onward chain confirmed ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget at £450k fixed price — some negotiating scope; not marketed as offers over",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "Lounge (huge: 24'7\" x 14'8\") + dining room + utility — space to designate play area; no dedicated playroom",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 1,
+        "note": "Gas CH — ASHP viable (BUS grant £7,500). Solar likely straightforward for detached",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached period house — check roof orientation. No conservation area restrictions noted for Abertridwr.",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 2,
+        "note": "EPC D — average — adequate for heat pump",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (834/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 0,
+        "note": "IMD decile 2/10 — most deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 3,
+        "note": "5 GP/health centres within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Is the property on mains drainage?",
+      "What broadband speeds are available at CF83 4FH — is gigabit available?",
+      "Are there any planning restrictions on converting one of the double garages to an annexe/granny flat?",
+      "Is there a ground floor bedroom, or are all bedrooms upstairs?",
+      "What is the right of access to the rear driveway and garages — shared lane or private?",
+      "Has the property been in the family since it was built? (Records show it may never have been sold on the open market before)",
+      "What is the flood risk — is Bryncoed Terrace above the floodplain?",
+      "The kitchen is listed as 19'9\" x 6'10\" — is that correct? That's very narrow for a kitchen/diner."
+    ],
+    "red_flags": [
+      "No annexe — no path to self-contained accommodation for mum without garage conversion (subject to planning)",
+      "No ground floor bedroom — significant mobility gap despite excellent ground floor wet room",
+      "Kitchen is very narrow (19'9\" x 6'10\") — may need reconfiguration",
+      "Bedroom 4 is small (8'2\" x 7'6\") — box room, not a true double despite listing claim",
+      "Drainage not confirmed — ask agent",
+      "Only 4 bedrooms — tightest on space in the list",
+      "Council tax Band D (Caerphilly) — good, but Caerphilly CBC is a Welsh authority so council tax may differ from English equivalent"
+    ]
+  },
+  "154797173": {
+    "ref": "154797173",
+    "overall_pct": 33,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 1,
+        "note": "No annexe currently. Integral double garage (full length of house, storage above) explicitly marketed as annexe conversion potential — rear garden access door noted. Best garage-conversion candidate in the list.",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe yet — would need to be added in conversion",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe yet — would need to be added in conversion",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "Garage conversion to annexe subject to planning — ask agent if any pre-app advice sought",
+        "resolved": false
+      },
+      {
+        "cat": "Smoke separation",
+        "label": "Physical separation",
+        "score": 1,
+        "note": "Integral garage — connected to house. Full separation would need building work",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "No ground floor bedroom — all 4 beds upstairs",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 1,
+        "note": "Ground floor WC only. En-suite upstairs has large walk-in shower but that is first floor",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 0,
+        "note": "Heating type not stated — ask agent. Town property so gas likely but not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Town centre Rhymney — mains drainage very likely; not confirmed in listing. Ask agent.",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 3,
+        "note": "NP22 5HT Rhymney: neighbouring postcodes NP22 5AF and 5DF both 100% gigabit. Very likely gigabit at this address ✓",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 1,
+        "note": "Rhymney sits in a valley with the River Rhymney running through. Old Brewery Lane — check EA flood map for NP22 5HT carefully",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not listed — detached family home, not period heritage building ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 0,
+        "note": "Chain status not stated — first sale in 40+ years; original owner likely. Ask agent.",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£55k under budget at £425k. Reduced from £439,950 — may have scope to negotiate further",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "Two large receptions (lounge 26'4\" x 13'7\") + kitchen/diner + utility — plenty of space to designate play area; no dedicated playroom named",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Solar / Heat pump",
+        "score": 1,
+        "note": "EPC C — good base. Fuel unknown. ASHP viable (BUS grant £7,500). Solar viable on detached plot — check south aspect in valley.",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 3,
+        "note": "EPC C — good insulation ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (740/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 0,
+        "note": "IMD decile 2/10 — most deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 19)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "What is the heating fuel — gas, oil, LPG, or electric?",
+      "Is the property on mains drainage?",
+      "Is there an onward chain?",
+      "Has any planning advice been sought for converting the garage to an annexe? What permitted development rights apply?",
+      "What is the flood risk — is Old Brewery Lane in the floodplain of the River Rhymney?",
+      "What broadband speeds are confirmed at NP22 5HT — is Virgin Media / gigabit cable available?",
+      "The property has been on the market with multiple agents and has been reduced — is there a specific reason it hasn't sold?",
+      "Is the garage accessed from inside the house, or only from outside? (Important for annexe separation)"
+    ],
+    "red_flags": [
+      "No annexe — garage conversion is the path; subject to planning and significant build cost",
+      "No ground floor bedroom — significant mobility gap",
+      "No ground floor shower — WC only on ground floor",
+      "Heating unknown — if oil/LPG, upgrade cost significant",
+      "Flood risk: River Rhymney valley — Old Brewery Lane name suggests former industrial site; check EA map carefully",
+      "Multiple agents, price reduced from £439,950 — worth understanding why it hasn't sold",
+      "Council tax Band F (Caerphilly CBC) — higher band for the area",
+      "Valley location may limit solar south-facing aspect — check at viewing",
+      "Chain status unknown despite first sale in 40+ years — probate sale? Ask agent"
+    ]
   }
 }
