@@ -105,6 +105,21 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 /* MAP */
 #map-container{position:relative;overflow:hidden;flex:1;min-height:0}
 #map{position:absolute;inset:0}
+
+/* MINING OVERLAY */
+#mining-toggle-btn.active{background:rgba(180,80,0,.75);border-color:#f59e0b;color:#fff}
+#mining-toggle-btn.loading{opacity:.6;cursor:wait}
+#mining-legend{position:absolute;bottom:28px;left:8px;z-index:800;background:rgba(255,255,255,.93);
+  border:1px solid #ccc;border-radius:6px;padding:7px 10px;font-size:11px;line-height:1.6;
+  box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;pointer-events:none}
+#mining-legend.show{display:block}
+#mining-legend b{display:block;margin-bottom:3px;font-size:12px;color:#333}
+.ml-row{display:flex;align-items:center;gap:6px}
+.ml-dot{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(0,0,0,.35);flex-shrink:0}
+#mining-status{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:800;
+  background:rgba(0,0,0,.72);color:#fff;font-size:11px;padding:4px 12px;border-radius:12px;
+  display:none;pointer-events:none;white-space:nowrap}
+#mining-status.show{display:block}
 #map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
   padding:10px 14px;background:var(--color-primary);border-top:none;
   cursor:pointer;user-select:none;flex-shrink:0;position:sticky;bottom:0;
@@ -792,6 +807,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   <button class="hdr-btn add" onclick="showAddModal()">＋ Add property</button>
   <button class="hdr-btn" id="token-btn" onclick="showTokenModal()"
     title="Sync settings — allows your votes and notes to be seen by other family members.">⚙ GitHub Token</button>
+  <button class="hdr-btn" id="mining-toggle-btn" onclick="toggleMiningLayer()" title="Toggle mining hazard overlay (mine shafts, adits, waste tips)">⛏ Mining</button>
   <button class="hdr-btn" onclick="toggleKbdHelp()" title="Keyboard shortcuts" aria-label="Keyboard shortcuts help">❓</button>
 </div>
 
@@ -891,6 +907,14 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
     <div id="map-container">
       <div id="map"></div>
       <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
+      <div id="mining-status"></div>
+      <div id="mining-legend">
+        <b>⛏ Mining hazards</b>
+        <div class="ml-row"><div class="ml-dot" style="background:#dc2626"></div>Mine shaft</div>
+        <div class="ml-row"><div class="ml-dot" style="background:#ea580c;border-radius:2px"></div>Mine adit</div>
+        <div class="ml-row"><div class="ml-dot" style="background:#7c3aed"></div>Waste tip (EA)</div>
+        <div class="ml-row"><div class="ml-dot" style="background:#d97706;border-radius:0"></div>Coal reporting area</div>
+      </div>
     </div>
   </div>
 
@@ -1077,6 +1101,16 @@ let filtered = [], selected = null, currentSort = 'rank';
 let activeF = {cluster:'all',annexe:'all',status:'all',caveat:'all', playroom:'all', solar:'all' };
 let showAllStatuses = false;
 let map = null, markers = {}, clusterGroup = null;
+
+// ── MINING OVERLAY STATE ──────────────────────────────────────────────────────
+let miningLayerActive = false;
+let miningLayers = { entries: null, tips: null, reportingAreas: null };
+// Cache: ref → {entries: [...], tips: [...], inCoalArea: bool}
+let miningCache = {};
+// BNG projection constants (WGS84 → OSGB36 approximate, good enough for bbox query)
+// We pass geometry in WGS84 and tell the API inSR=4326
+const MRA_BASE = 'https://map.bgs.ac.uk/arcgis/rest/services/CoalAuthority';
+const EA_TIPS_BASE = 'https://environment.data.gov.uk/arcgis/rest/services/EA/InventoryOfClosedMiningWasteFacilities/MapServer/0/query';
 let lbImages = [], lbIndex = 0;
 let syncState = 'idle', lastFailedPush = null, syncSuccessTimer = null;
 let staticNotesSnapshot = null;
@@ -1404,6 +1438,181 @@ function addMarker(p) {
   clusterGroup.addLayer(m);
 }
 
+// ── MINING OVERLAY ────────────────────────────────────────────────────────────
+
+function toggleMiningLayer() {
+  miningLayerActive = !miningLayerActive;
+  const btn = document.getElementById('mining-toggle-btn');
+  btn.classList.toggle('active', miningLayerActive);
+  btn.textContent = miningLayerActive ? '⛏ Mining ✓' : '⛏ Mining';
+  document.getElementById('mining-legend').classList.toggle('show', miningLayerActive);
+  if (!miningLayerActive) {
+    clearMiningLayers();
+    return;
+  }
+  // Ensure map is visible
+  if (document.getElementById('app').classList.contains('map-hidden')) toggleMap();
+  loadMiningForAllVisible();
+}
+
+function clearMiningLayers() {
+  if (!map) return;
+  Object.values(miningLayers).forEach(lg => { if (lg) { lg.clearLayers(); map.removeLayer(lg); } });
+  miningLayers.entries = L.layerGroup().addTo(map);
+  miningLayers.tips = L.layerGroup().addTo(map);
+  miningLayers.reportingAreas = L.layerGroup().addTo(map);
+}
+
+function setMiningStatus(msg) {
+  const el = document.getElementById('mining-status');
+  if (!el) return;
+  if (msg) { el.textContent = msg; el.classList.add('show'); }
+  else { el.classList.remove('show'); }
+}
+
+async function loadMiningForAllVisible() {
+  if (!map) return;
+  if (!miningLayers.entries) clearMiningLayers();
+  const visibleProps = filtered.length ? filtered : properties;
+  setMiningStatus('⛏ Loading mining data…');
+  const btn = document.getElementById('mining-toggle-btn');
+  btn.classList.add('loading');
+  let loaded = 0;
+  const tasks = visibleProps.map(p => loadMiningForProp(p).then(() => {
+    loaded++;
+    setMiningStatus(`⛏ Loading ${loaded}/${visibleProps.length}…`);
+  }));
+  await Promise.allSettled(tasks);
+  btn.classList.remove('loading');
+  setMiningStatus('');
+}
+
+// Build a bbox string for the MRA ArcGIS REST API (accepts WGS84 envelope)
+function propBbox(p, radiusDeg = 0.012) {
+  // ~1.2km radius in degrees (~0.012° lat/lng at UK latitudes)
+  const minX = (p.lng - radiusDeg).toFixed(5);
+  const minY = (p.lat - radiusDeg).toFixed(5);
+  const maxX = (p.lng + radiusDeg).toFixed(5);
+  const maxY = (p.lat + radiusDeg).toFixed(5);
+  return `${minX},${minY},${maxX},${maxY}`;
+}
+
+async function loadMiningForProp(p) {
+  if (miningCache[p.ref]) {
+    renderMiningForProp(p, miningCache[p.ref]);
+    return;
+  }
+  const bbox = propBbox(p);
+  const geomParam = encodeURIComponent(bbox);
+  const baseParams = `geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&f=geojson&resultRecordCount=200`;
+
+  try {
+    const [entriesRes, tipsRes, coalAreaRes] = await Promise.allSettled([
+      fetch(`${MRA_BASE}/coalauthority_mine_entries/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
+      fetch(`${EA_TIPS_BASE}?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
+      fetch(`${MRA_BASE}/coalauthority_coal_mining_reporting_areas/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
+    ]);
+
+    const data = {
+      entries: entriesRes.status === 'fulfilled' ? (entriesRes.value.features || []) : [],
+      tips: tipsRes.status === 'fulfilled' ? (tipsRes.value.features || []) : [],
+      inCoalArea: coalAreaRes.status === 'fulfilled' && (coalAreaRes.value.features||[]).length > 0,
+    };
+    miningCache[p.ref] = data;
+    if (miningLayerActive) renderMiningForProp(p, data);
+  } catch(e) {
+    // silently skip — network errors shouldn't break the app
+  }
+}
+
+function renderMiningForProp(p, data) {
+  if (!map || !miningLayerActive) return;
+  if (!miningLayers.entries) clearMiningLayers();
+
+  // Coal reporting area — subtle polygon halo around marker
+  if (data.inCoalArea) {
+    const circle = L.circle([p.lat, p.lng], {
+      radius: 1200, color: '#d97706', weight: 1.5,
+      fillColor: '#fef3c7', fillOpacity: 0.18, dashArray: '4 4'
+    });
+    miningLayers.reportingAreas.addLayer(circle);
+  }
+
+  // EA waste tips
+  data.tips.forEach(f => {
+    if (!f.geometry) return;
+    let layer;
+    if (f.geometry.type === 'Point') {
+      layer = L.circleMarker([f.geometry.coordinates[1], f.geometry.coordinates[0]], {
+        radius: 8, color: '#581c87', weight: 2,
+        fillColor: '#7c3aed', fillOpacity: 0.7
+      });
+    } else {
+      // Polygon tip extent
+      layer = L.geoJSON(f, { style: { color:'#581c87', weight:1.5, fillColor:'#7c3aed', fillOpacity:0.3 }});
+    }
+    const props = f.properties || {};
+    const name = props.NAME || props.SiteName || props.site_name || 'Waste tip';
+    const status = props.STATUS || props.Status || '';
+    layer.bindTooltip(`<b>⚠ ${name}</b>${status ? '<br>'+status : ''}<br><small>EA Closed Mining Waste Facility</small>`, {sticky:true});
+    miningLayers.tips.addLayer(layer);
+  });
+
+  // Mine entries — shafts and adits
+  data.entries.forEach(f => {
+    if (!f.geometry) return;
+    const [lng, lat] = f.geometry.coordinates;
+    const props = f.properties || {};
+    const type = (props.TYPE || '').toLowerCase(); // 'shaft' or 'adit'
+    const treated = (props.TREATMENT_INDICATOR || '').toLowerCase();
+    const isShaft = type.includes('shaft') || (!type.includes('adit'));
+    const isTreated = treated.includes('treat') || treated.includes('cap') || treated.includes('grout');
+    const col = isShaft ? '#dc2626' : '#ea580c';
+    const opacity = isTreated ? 0.55 : 0.9;
+    const r = isShaft ? 7 : 5;
+    const shape = isShaft
+      ? L.circleMarker([lat, lng], { radius: r, color: '#7f1d1d', weight: 1.5, fillColor: col, fillOpacity: opacity })
+      : L.circleMarker([lat, lng], { radius: r, color: '#7c2d12', weight: 1.5, fillColor: col, fillOpacity: opacity });
+
+    const treatLabel = isTreated ? ' (treated/capped)' : ' ⚠ untreated';
+    const ref = props.REFERNCE || props.REFERENCE || '';
+    shape.bindTooltip(
+      `<b>${isShaft ? '⬇ Mine shaft' : '→ Mine adit'}${treatLabel}</b>` +
+      (ref ? `<br>Ref: ${ref}` : '') +
+      `<br><small>MRA mine entries dataset</small>`, {sticky:true});
+    miningLayers.entries.addLayer(shape);
+  });
+}
+
+// Called when a property is selected — enrich the detail panel if mining layer is active
+async function fetchMiningForDetail(p) {
+  if (miningCache[p.ref]) return miningCache[p.ref];
+  await loadMiningForProp(p);
+  return miningCache[p.ref] || { entries: [], tips: [], inCoalArea: false };
+}
+
+function miningDetailHtml(data) {
+  if (!data) return '';
+  const { entries, tips, inCoalArea } = data;
+  if (!entries.length && !tips.length && !inCoalArea) return '';
+
+  const shafts = entries.filter(f => !(f.properties?.TYPE||'').toLowerCase().includes('adit'));
+  const adits  = entries.filter(f => (f.properties?.TYPE||'').toLowerCase().includes('adit'));
+  const untreatedShafts = shafts.filter(f => {
+    const t = (f.properties?.TREATMENT_INDICATOR||'').toLowerCase();
+    return !t.includes('treat') && !t.includes('cap') && !t.includes('grout');
+  });
+
+  let html = `<div class="ds"><h3>⛏ Mining hazards nearby</h3></div><div style="font-size:12px;line-height:1.7;padding:0 2px 10px">`;
+  if (inCoalArea) html += `<div style="color:#7F4F00;font-weight:600;margin-bottom:4px">⚠ Within Coal Mining Reporting Area — CON29M search recommended</div>`;
+  if (shafts.length) html += `<div>🔴 <b>${shafts.length}</b> mine shaft${shafts.length!==1?'s':''} within ~1.2km${untreatedShafts.length ? ` (${untreatedShafts.length} untreated/uncapped ⚠)` : ' (all treated/capped)'}</div>`;
+  if (adits.length) html += `<div>🟠 <b>${adits.length}</b> mine adit${adits.length!==1?'s':''} within ~1.2km</div>`;
+  if (tips.length) html += `<div>🟣 <b>${tips.length}</b> closed mining waste facilit${tips.length!==1?'ies':'y'} within ~1.2km (EA)</div>`;
+  html += `<div style="color:var(--color-muted);font-size:11px;margin-top:4px">Source: Mining Remediation Authority &amp; Environment Agency · OGL v3</div>`;
+  html += `</div>`;
+  return html;
+}
+
 // ── SORT ──────────────────────────────────────────────────────────────────────
 function setSort(btn) {
   currentSort = btn.dataset.sort;
@@ -1542,6 +1751,11 @@ function applyFilters() {
     `${filtered.length} of ${properties.length} properties`;
   const resetBtn = document.getElementById('reset-sort-btn');
   if (resetBtn) resetBtn.style.display = currentSort !== 'fit' ? 'block' : 'none';
+  // Refresh mining overlay when filters change
+  if (miningLayerActive) {
+    clearMiningLayers();
+    loadMiningForAllVisible();
+  }
 }
 
 function renderSkeletonList() {
@@ -1665,6 +1879,15 @@ function selectProp(ref) {
   dp.classList.add('open');
   dp.scrollTop = 0;
   history.pushState({panel: ref}, '', '#' + ref);
+  // Load mining detail asynchronously (always — so it's ready when mining btn pressed)
+  fetchMiningForDetail(p).then(data => {
+    const html = miningDetailHtml(data);
+    ['sc','all'].forEach(slot => {
+      const el = document.getElementById(`mining-detail-${slot}-${ref}`);
+      if (el) el.innerHTML = html;
+    });
+  });
+
   // Map pan/zoom after — in setTimeout so cluster animation cannot close the panel
   if(map && markers[ref]) {
     setTimeout(() => {
@@ -1836,6 +2059,7 @@ function renderDetail(p) {
 
       <!-- SCORECARD (tab) -->
       ${(()=>{try{return renderScorecard(p.ref);}catch(e){return '<div style="color:red;font-size:12px">Scorecard error: '+e.message+'</div>';}})()}
+      <div id="mining-detail-sc-${p.ref}"></div>
 
       </div><!-- /dt-scorecard -->
       <div id="dt-energy-${p.ref}" class="detail-section" style="display:none">
@@ -1993,6 +2217,7 @@ function renderDetail(p) {
 
       <!-- ALL: Scorecard -->
       ${(()=>{try{return renderScorecard(p.ref);}catch(e){return '';}})()}
+      <div id="mining-detail-all-${p.ref}"></div>
 
       <!-- ALL: Notes -->
       <div class="ds"><h3>Notes</h3></div>
