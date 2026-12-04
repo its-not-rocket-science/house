@@ -204,7 +204,13 @@
       "hospital_name": "Morriston Hospital, Swansea",
       "nearest_town": "Swansea (2 mi)"
     },
-    "postcode": "SA1 7BG"
+    "postcode": "SA1 7BG",
+    "energy": {
+      "fuel": "biomass/log",
+      "solar_cost_est": 10000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "89401392",
@@ -401,7 +407,12 @@
       "hospital_name": "Musgrove Park Hospital, Taunton",
       "nearest_town": "Taunton (5 mi)"
     },
-    "postcode": "TA4 3BJ"
+    "postcode": "TA4 3BJ",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "90443352",
@@ -981,6 +992,40 @@
     "overall_pct": 60
   },
   {
+    "ref": "88803360",
+    "name": "Old House, Catcott — 6-bed Grade II + Barn PP",
+    "rank": 14,
+    "price": 425000,
+    "price_display": "Offers Over £425,000 (Lot 1)",
+    "location": "Catcott, Bridgwater, TA7",
+    "cluster": "Somerset West",
+    "agent": "Carter Jonas Rural, Taunton — 01823 212368",
+    "annexe": "confirmed",
+    "caveat": "Grade II listed; EPC F; needs full renovation; barn with planning permission (Lot 2 may be separate); access rights through barn if split",
+    "short_desc": "Substantial Grade II listed period house ~4,000 sqft, Catcott (different from Brook Lane Catcott ref 168382466 already in list). EPC F. 6 beds. Needs renovation. First-floor self-contained flat (bed, bath, secondary kitchen) previously used as annexe. Stone barn with planning permission for 2-3 bed dwelling (CIL paid, works started). Planning for 2 double garages. Mains drainage. Flagstone floors, chamfered beams, Aga, log burner, oak staircase. 0.55 acres walled garden. For sale as Lot 1 (house only, £425k+) or whole (£525k+).",
+    "rightmove_url": "https://www.rightmove.co.uk/properties/88803360",
+    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F88803360&propertyId=88803360",
+    "lat": 51.149,
+    "lng": -2.896,
+    "status": "active",
+    "duplicate_refs": [],
+    "postcode": "TA7 9HQ",
+    "energy": {
+      "epc": "F",
+      "epc_source": "confirmed",
+      "fuel": "biomass/log",
+      "solar_viability": "poor",
+      "solar_cost_est": 8000,
+      "solar_notes": "Grade II listed — solar panels require listed building consent. High risk of refusal.",
+      "ashp_viability": "unknown",
+      "ashp_cost_est": 0,
+      "ashp_bus_eligible": false,
+      "ashp_net_cost_est": 4500,
+      "energy_notes": "EPC F + Grade II listed = very constrained energy options. Full fabric-first renovation needed within listed building restrictions."
+    },
+    "overall_pct": 0
+  },
+  {
     "ref": "174286715",
     "name": "Goosegreen Cottages, Sutton Mallet",
     "price": 450000,
@@ -1025,7 +1070,7 @@
       "asd_support": "Musgrove Park CAMHS (Taunton, ~18 miles). Somerset Progressive School (West Hatch).",
       "notes": "Same cluster as Westonzoyland. Glastonbury accessible (~15 min drive)."
     },
-    "rank": 14,
+    "rank": 15,
     "postcode": "TA7 0AG",
     "energy": {
       "epc": "D",
@@ -1103,12 +1148,18 @@
       "hospital_name": "Royal Glamorgan Hospital / Prince Charles Hospital Merthyr",
       "nearest_town": "Pontypridd (1 mi)"
     },
-    "postcode": "CF37 1PX"
+    "postcode": "CF37 1PX",
+    "energy": {
+      "fuel": "gas+solar",
+      "solar_cost_est": 0,
+      "ashp_net_cost_est": 5000,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "89061840",
     "name": "Oakfields, Ham — Stone Cottage 0.6ac",
-    "rank": 15,
+    "rank": 16,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Ham, Combe St Nicholas",
@@ -1191,40 +1242,6 @@
       "energy_notes": "E rating means insulation upgrades (loft/cavity, ~£2-4k) ideally first. Oil+LPG dual-fuel makes ASHP ROI excellent despite upfront cost."
     },
     "overall_pct": 59
-  },
-  {
-    "ref": "88803360",
-    "name": "Old House, Catcott — 6-bed Grade II + Barn PP",
-    "rank": 16,
-    "price": 425000,
-    "price_display": "Offers Over £425,000 (Lot 1)",
-    "location": "Catcott, Bridgwater, TA7",
-    "cluster": "Somerset West",
-    "agent": "Carter Jonas Rural, Taunton — 01823 212368",
-    "annexe": "confirmed",
-    "caveat": "Grade II listed; EPC F; needs full renovation; barn with planning permission (Lot 2 may be separate); access rights through barn if split",
-    "short_desc": "Substantial Grade II listed period house ~4,000 sqft, Catcott (different from Brook Lane Catcott ref 168382466 already in list). EPC F. 6 beds. Needs renovation. First-floor self-contained flat (bed, bath, secondary kitchen) previously used as annexe. Stone barn with planning permission for 2-3 bed dwelling (CIL paid, works started). Planning for 2 double garages. Mains drainage. Flagstone floors, chamfered beams, Aga, log burner, oak staircase. 0.55 acres walled garden. For sale as Lot 1 (house only, £425k+) or whole (£525k+).",
-    "rightmove_url": "https://www.rightmove.co.uk/properties/88803360",
-    "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F88803360&propertyId=88803360",
-    "lat": 51.149,
-    "lng": -2.896,
-    "status": "active",
-    "duplicate_refs": [],
-    "postcode": "TA7 9HQ",
-    "energy": {
-      "epc": "F",
-      "epc_source": "confirmed",
-      "fuel": "unknown",
-      "solar_viability": "poor",
-      "solar_cost_est": 0,
-      "solar_notes": "Grade II listed — solar panels require listed building consent. High risk of refusal.",
-      "ashp_viability": "unknown",
-      "ashp_cost_est": 0,
-      "ashp_bus_eligible": false,
-      "ashp_net_cost_est": 0,
-      "energy_notes": "EPC F + Grade II listed = very constrained energy options. Full fabric-first renovation needed within listed building restrictions."
-    },
-    "overall_pct": 0
   },
   {
     "ref": "172902734",
@@ -1406,7 +1423,13 @@
       "hospital_name": "Salisbury District Hospital",
       "nearest_town": "Wilton (2 mi) / Salisbury (5 mi)"
     },
-    "postcode": "SP2 0QN"
+    "postcode": "SP2 0QN",
+    "energy": {
+      "fuel": "heat pump",
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "94952355",
@@ -1655,7 +1678,12 @@
       "hospital_name": "St Mary's Hospital, Newport IoW",
       "nearest_town": "Shanklin (3 mi)"
     },
-    "postcode": "PO36 9PH"
+    "postcode": "PO36 9PH",
+    "energy": {
+      "solar_cost_est": 9000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "94640706",
@@ -1762,7 +1790,12 @@
       "hospital_name": "Bridgwater Community Hospital / Musgrove Park Taunton",
       "nearest_town": "Bridgwater (2 mi)"
     },
-    "postcode": "TA6 5DH"
+    "postcode": "TA6 5DH",
+    "energy": {
+      "solar_cost_est": 10000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "171625592",
@@ -1936,7 +1969,12 @@
       "hospital_name": "Conquest Hospital, Hastings",
       "nearest_town": "Battle (3 mi) / Bexhill (5 mi)"
     },
-    "postcode": "TN33 0QA"
+    "postcode": "TN33 0QA",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "95880693",
@@ -2128,7 +2166,12 @@
       "notes": "Wales has stronger legal ASD framework than England. Rural isolation of Narberth area means community travel needed."
     },
     "rank": 26,
-    "postcode": "SA67 8PD"
+    "postcode": "SA67 8PD",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "166782104",
@@ -2232,7 +2275,12 @@
       "hospital_name": "Bridport Community Hospital",
       "nearest_town": "Bridport (4 mi)"
     },
-    "postcode": "DT6 6JN"
+    "postcode": "DT6 6JN",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "93311922",
@@ -2324,7 +2372,12 @@
       "hospital_name": "Great Western Hospital Swindon / RUH Bath",
       "nearest_town": "Chippenham (town)"
     },
-    "postcode": "SN15 1AS"
+    "postcode": "SN15 1AS",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "89492775",
@@ -2439,7 +2492,13 @@
       "hospital_name": "Great Western Hospital, Swindon",
       "nearest_town": "Swindon (town)"
     },
-    "postcode": "SN3 3TY"
+    "postcode": "SN3 3TY",
+    "energy": {
+      "fuel": "gas",
+      "solar_cost_est": 10000,
+      "ashp_net_cost_est": 5000,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "172306556",
@@ -2762,7 +2821,12 @@
       "hospital_name": "Derriford Hospital, Plymouth",
       "nearest_town": "Liskeard (town)"
     },
-    "postcode": "PL14 4LJ"
+    "postcode": "PL14 4LJ",
+    "energy": {
+      "solar_cost_est": 10000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "172217144",
@@ -2913,12 +2977,12 @@
       "epc_source": "not stated",
       "fuel": "unknown",
       "solar_viability": "poor",
-      "solar_cost_est": 0,
+      "solar_cost_est": 10000,
       "solar_notes": "Grade II listed — solar panels likely require listed building consent. High risk of refusal.",
       "ashp_viability": "unknown",
       "ashp_cost_est": 0,
       "ashp_bus_eligible": false,
-      "ashp_net_cost_est": 0,
+      "ashp_net_cost_est": 4500,
       "energy_notes": "Grade II listed — almost all energy upgrades require listed building consent. Budget for high energy costs and restricted improvement options."
     },
     "overall_pct": 0
@@ -3008,7 +3072,12 @@
       "hospital_name": "Poole Hospital",
       "nearest_town": "Upton / Poole (2 mi)"
     },
-    "postcode": "BH16 5PU"
+    "postcode": "BH16 5PU",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "174415073",
@@ -3076,7 +3145,13 @@
       "hospital_name": "Dorchester County Hospital",
       "nearest_town": "Dorchester (8 mi)"
     },
-    "postcode": "DT2 7QL"
+    "postcode": "DT2 7QL",
+    "energy": {
+      "fuel": "biomass/log",
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "88055244",
@@ -3124,7 +3199,12 @@
       "hospital_name": "St Mary's Hospital, Newport IoW",
       "nearest_town": "Ryde (town)"
     },
-    "postcode": "PO33 1JF"
+    "postcode": "PO33 1JF",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "88318344",
@@ -3172,7 +3252,12 @@
       "hospital_name": "Great Western Hospital, Swindon",
       "nearest_town": "Cricklade (town) / Swindon (8 mi)"
     },
-    "postcode": "SN6 6AU"
+    "postcode": "SN6 6AU",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "91019079",
@@ -3193,7 +3278,12 @@
     "rightmove_url": "https://www.rightmove.co.uk/properties/91019079",
     "contact_url": "",
     "duplicate_refs": [],
-    "rank": 49
+    "rank": 49,
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "87545469",
@@ -3263,7 +3353,12 @@
       "hospital_name": "Bridport Community Hospital",
       "nearest_town": "Bridport (4 mi)"
     },
-    "postcode": "SA8 3AN"
+    "postcode": "SA8 3AN",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   },
   {
     "ref": "89784342",
@@ -3326,6 +3421,11 @@
       "hospital_name": "Morriston Hospital, Swansea",
       "nearest_town": "Pontardawe (town)"
     },
-    "postcode": "SA8 3AN"
+    "postcode": "SA8 3AN",
+    "energy": {
+      "solar_cost_est": 8000,
+      "ashp_net_cost_est": 4500,
+      "ashp_bus_eligible": true
+    }
   }
 ]
