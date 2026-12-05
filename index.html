@@ -1159,6 +1159,8 @@ let overlayPanelOpen = false;
 
 // ── STATIC OVERLAY DEFINITIONS ────────────────────────────────────────────────
 // file: relative to repo root; null = live API query
+const DMW = 'https://datamap.gov.wales/geoserver/ows'; // DataMapWales WFS — live per-property queries
+
 const OV_DEFS = {
   // Mining group (live MRA queries)
   'mining':     { label:'Mine shafts & adits', live:true, group:'mining' },
@@ -1166,19 +1168,19 @@ const OV_DEFS = {
   'risk':       { label:'Dev. risk area',      live:true, group:'mining' },
   'coal-area':  { label:'Coal reporting area', live:true, group:'mining' },
   'tips':       { label:'Waste tips (EA)',      live:true, group:'mining' },
-  // Ground risk (static + live)
-  'landfill':   { label:'Historic landfill',   file:'data/overlays/landfill.geojson',        style:{color:'#78350f',fillColor:'#b45309',fillOpacity:0.35,weight:1.5} },
+  // Ground risk (live)
+  'landfill':   { label:'Historic landfill',   group:'dmw', typename:'inspire-nrw:NRW_Historic_Landfill_Sites',               style:{color:'#78350f',fillColor:'#b45309',fillOpacity:0.35,weight:1.5} },
   'landslide':  { label:'Recorded landslides', live:true, group:'bgs' },
-  // Flood (static NRW)
-  'flood-rs':   { label:'Flood (rivers & sea)',  file:'data/overlays/flood_rivers_sea.geojson',   style:{color:'#1d4ed8',fillColor:'#3b82f6',fillOpacity:0.3,weight:1} },
-  'flood-sw':   { label:'Flood (surface water)', file:'data/overlays/flood_surface_water.geojson', style:{color:'#3b82f6',fillColor:'#93c5fd',fillOpacity:0.25,weight:1} },
-  // Ecology (static NRW)
-  'sssi':       { label:'SSSI',             file:'data/overlays/sssi.geojson',            style:{color:'#15803d',fillColor:'#4ade80',fillOpacity:0.2,weight:1.5} },
-  'woodland':   { label:'Ancient woodland', file:'data/overlays/ancient_woodland.geojson', style:{color:'#14532d',fillColor:'#16a34a',fillOpacity:0.4,weight:1} },
+  // Flood (live NRW WFS)
+  'flood-rs':   { label:'Flood (rivers & sea)',  group:'dmw', typename:'inspire-nrw:NRW_FLOODZONE_RIVERS_SEAS_MERGED',                          style:{color:'#1d4ed8',fillColor:'#3b82f6',fillOpacity:0.3,weight:1} },
+  'flood-sw':   { label:'Flood (surface water)', group:'dmw', typename:'inspire-nrw:NRW_FLOODZONE_SURFACE_WATER_AND_SMALL_WATERCOURSES',         style:{color:'#3b82f6',fillColor:'#93c5fd',fillOpacity:0.25,weight:1} },
+  // Ecology (live NRW WFS)
+  'sssi':       { label:'SSSI',             group:'dmw', typename:'inspire-nrw:NRW_SSSI',                              style:{color:'#15803d',fillColor:'#4ade80',fillOpacity:0.2,weight:1.5} },
+  'woodland':   { label:'Ancient woodland', group:'dmw', typename:'inspire-nrw:NRW_ANCIENT_WOODLAND_INVENTORY_2021',   style:{color:'#14532d',fillColor:'#16a34a',fillOpacity:0.4,weight:1} },
   'knotweed':   { label:'Japanese knotweed', live:true, group:'gbif' },
-  // Heritage (static Cadw)
-  'listed':     { label:'Listed buildings',      file:'data/overlays/listed_buildings.geojson',    style:{color:'#5b21b6',fillColor:'#7c3aed',fillOpacity:0.6,weight:2} },
-  'sam':        { label:'Scheduled monuments',   file:'data/overlays/scheduled_monuments.geojson', style:{color:'#4c1d95',fillColor:'#5b21b6',fillOpacity:0.3,weight:1.5} },
+  // Heritage (live Cadw WFS)
+  'listed':     { label:'Listed buildings',    group:'dmw', typename:'inspire-cadw:CADW_LISTED_BUILDINGS',              style:{color:'#5b21b6',fillColor:'#7c3aed',fillOpacity:0.6,weight:2} },
+  'sam':        { label:'Scheduled monuments', group:'dmw', typename:'inspire-cadw:CADW_SCHEDULED_ANCIENT_MONUMENTS',  style:{color:'#4c1d95',fillColor:'#5b21b6',fillOpacity:0.3,weight:1.5} },
 };
 
 // ── MINING OVERLAY STATE (legacy — still used internally) ─────────────────────
@@ -1599,40 +1601,9 @@ async function loadOverlay(id) {
     ovLayers[id] = L.layerGroup().addTo(map);
   }
 
-  if (def.file) {
-    // Static GeoJSON
-    setOverlayStatus(`Loading ${def.label}…`);
-    const data = await loadStaticGeoJSON(def.file);
-    setOverlayStatus(null);
-    if (!data || !activeOverlays.has(id)) return;
-    ovLayers[id].clearLayers();
-    const isPoint = data.features?.some(f => f.geometry?.type === 'Point');
-    if (isPoint) {
-      // Point features: circle markers
-      data.features.forEach(f => {
-        if (!f.geometry) return;
-        const [lng, lat] = f.geometry.coordinates;
-        const cm = L.circleMarker([lat, lng], {
-          radius: 7, ...def.style, fillOpacity: def.style.fillOpacity ?? 0.7
-        });
-        const p = f.properties || {};
-        const name = p.ListEntry || p.Name || p.SITE_NAME || p.name || p.NAME || '';
-        const grade = p.Grade || p.ListGrade || p.GRADE || '';
-        const type = p.TYPE || p.SiteType || '';
-        cm.bindTooltip(`<b>${def.label}</b>${name ? ': '+name : ''}${grade ? ' ('+grade+')' : ''}${type ? '<br>'+type : ''}`, {sticky:true});
-        ovLayers[id].addLayer(cm);
-      });
-    } else {
-      L.geoJSON(data, {
-        style: () => def.style,
-        onEachFeature: (f, layer) => {
-          const p = f.properties || {};
-          const name = p.SITE_NAME || p.Name || p.NAME || p.name || p.ListEntry || '';
-          const extra = p.SSSI_STATUS || p.WoodType || p.FLOOD_RISK || p.SiteType || p.StatusDescrip || '';
-          layer.bindTooltip(`<b>${def.label}</b>${name ? ': '+name : ''}${extra ? '<br>'+extra : ''}`, {sticky:true});
-        }
-      }).eachLayer(l => ovLayers[id].addLayer(l));
-    }
+  if (def.group === 'dmw') {
+    // Live DataMapWales WFS query — per visible property bbox
+    await loadDMWForVisible(id);
   } else if (def.group === 'bgs') {
     // BGS landslides: live query per visible property
     await loadBGSForVisible(id);
@@ -1640,6 +1611,56 @@ async function loadOverlay(id) {
     // GBIF knotweed: live query per visible property
     await loadGBIFForVisible(id);
   }
+}
+
+async function loadDMWForVisible(id) {
+  if (!activeOverlays.has(id)) return;
+  const def = OV_DEFS[id];
+  if (!ovLayers[id]) ovLayers[id] = L.layerGroup().addTo(map);
+  const props = filtered.length ? filtered : properties;
+  setOverlayStatus(`Loading ${def.label}…`);
+  await Promise.allSettled(props.map(async p => {
+    const cacheKey = `${id}:${p.ref}`;
+    if (ovLiveCache[cacheKey]) {
+      renderDMWFeatures(ovLiveCache[cacheKey], id);
+      return;
+    }
+    const b = propBbox(p);
+    // WFS BBOX filter: minLng,minLat,maxLng,maxLat,EPSG:4326
+    const [minLng,minLat,maxLng,maxLat] = b.split(',');
+    const bbox = `${minLat},${minLng},${maxLat},${maxLng},EPSG:4326`;
+    const url = `${DMW}?service=WFS&version=1.0.0&request=GetFeature&typename=${encodeURIComponent(def.typename)}&outputFormat=json&BBOX=${encodeURIComponent(bbox)}`;
+    try {
+      const r = await fetch(url);
+      if (!r.ok) return;
+      const data = await r.json();
+      const features = data.features || [];
+      ovLiveCache[cacheKey] = features;
+      if (activeOverlays.has(id)) renderDMWFeatures(features, id);
+    } catch(e) {}
+  }));
+  setOverlayStatus(null);
+}
+
+function renderDMWFeatures(features, id) {
+  const def = OV_DEFS[id];
+  if (!ovLayers[id] || !features.length) return;
+  features.forEach(f => {
+    if (!f.geometry) return;
+    const p = f.properties || {};
+    const name = p.SITE_NAME || p.Name || p.NAME || p.name || p.ListEntry || p.RefNo || '';
+    const extra = p.SSSI_STATUS || p.WoodType || p.StatusDescrip || p.Grade || p.ListGrade || '';
+    const tip = `<b>${def.label}</b>${name ? ': '+name : ''}${extra ? '<br>'+extra : ''}`;
+    let layer;
+    if (f.geometry.type === 'Point') {
+      const [lng, lat] = f.geometry.coordinates;
+      layer = L.circleMarker([lat, lng], { radius:7, ...def.style, fillOpacity: def.style.fillOpacity ?? 0.7 });
+    } else {
+      layer = L.geoJSON(f, { style: () => def.style });
+    }
+    layer.bindTooltip(tip, {sticky:true});
+    ovLayers[id].addLayer(layer);
+  });
 }
 
 async function loadBGSForVisible(id) {
@@ -1723,7 +1744,8 @@ function renderKnotweed(results, id) {
 
 // Re-load all active live overlays when filters change
 function refreshLiveOverlays() {
-  const liveIds = ['landslide','knotweed'];
+  // Re-query all live/DMW overlays when visible property set changes
+  const liveIds = ['landslide','knotweed','flood-rs','flood-sw','landfill','sssi','woodland','listed','sam'];
   liveIds.forEach(id => {
     if (activeOverlays.has(id) && ovLayers[id]) {
       ovLayers[id].clearLayers();
@@ -2020,22 +2042,23 @@ function miningDetailHtml(data, p) {
   if (adits.length)  rows.push(`<div>🟠 <b>${adits.length}</b> mine adit${adits.length!==1?'s':''} within ~1.2km</div>`);
   if (tips.length)   rows.push(`<div>🟣 <b>${tips.length}</b> closed mining waste facilit${tips.length!==1?'ies':'y'} (EA)</div>`);
 
-  // Static overlay checks (only if data is loaded)
-  const staticChecks = [
-    { file:'data/overlays/flood_rivers_sea.geojson',    icon:'🌊', label:'In <b>flood zone</b> (rivers &amp; sea)' },
-    { file:'data/overlays/flood_surface_water.geojson', icon:'💧', label:'In <b>surface water</b> flood zone' },
-    { file:'data/overlays/landfill.geojson',            icon:'🏭', label:'Near <b>historic landfill</b> site' },
-    { file:'data/overlays/sssi.geojson',                icon:'🌿', label:'Within or adjacent to <b>SSSI</b>' },
-    { file:'data/overlays/ancient_woodland.geojson',    icon:'🌳', label:'Adjacent to <b>ancient woodland</b>' },
-    { file:'data/overlays/listed_buildings.geojson',    icon:'🏛', label:'<b>Listed building</b> on site' },
-    { file:'data/overlays/scheduled_monuments.geojson', icon:'🏺', label:'<b>Scheduled monument</b> nearby' },
+  // Live overlay checks — look in ovLiveCache for data already fetched for this property
+  const liveChecks = [
+    { id:'flood-rs',  icon:'🌊', label:'In <b>flood zone</b> (rivers &amp; sea)' },
+    { id:'flood-sw',  icon:'💧', label:'In <b>surface water</b> flood zone' },
+    { id:'landfill',  icon:'🏭', label:'Near <b>historic landfill</b> site' },
+    { id:'sssi',      icon:'🌿', label:'Within or adjacent to <b>SSSI</b>' },
+    { id:'woodland',  icon:'🌳', label:'Adjacent to <b>ancient woodland</b>' },
+    { id:'listed',    icon:'🏛', label:'<b>Listed building</b> nearby' },
+    { id:'sam',       icon:'🏺', label:'<b>Scheduled monument</b> nearby' },
   ];
-  staticChecks.forEach(({ file, icon, label }) => {
-    const data = ovDataCache[file];
-    if (!data) return; // not loaded yet — skip silently
-    const hit = (data.features || []).find(nearProp);
+  liveChecks.forEach(({ id, icon, label }) => {
+    const features = ovLiveCache[`${id}:${p?.ref}`];
+    if (!features || !features.length) return; // not loaded or no hits
+    const hit = features.find(nearProp);
     if (hit) {
-      const name = hit.properties?.SITE_NAME || hit.properties?.Name || hit.properties?.name || hit.properties?.ListEntry || '';
+      const hp = hit.properties || {};
+      const name = hp.SITE_NAME || hp.Name || hp.name || hp.ListEntry || hp.RefNo || '';
       rows.push(`<div>${icon} ${label}${name ? ': ' + name : ''}</div>`);
     }
   });
