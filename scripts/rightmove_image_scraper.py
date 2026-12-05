@@ -26,6 +26,7 @@ import time
 import random
 import re
 import base64
+import hashlib
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
@@ -126,20 +127,32 @@ def get_image_urls(page, ref):
     return photos, floorplans
 
 
-def download_image(page, url, dest_path):
-    """Download a single image via the browser (inherits cookies/session)."""
+def download_image(page, url, dest_path, seen_hashes=None):
+    """Download a single image via the browser (inherits cookies/session).
+
+    If seen_hashes is provided, skips saving if the image content is a
+    duplicate of one already saved (same bytes = Rightmove served thumbnail
+    and full-size from different URLs but identical content).
+    Returns (True, hash) on success, (False, None) on failure/duplicate.
+    """
     try:
         response = page.request.get(url, timeout=15000)
         if response.ok:
+            body = response.body()
+            if seen_hashes is not None:
+                h = hashlib.md5(body).hexdigest()
+                if h in seen_hashes:
+                    return False, None  # content duplicate — skip
+                seen_hashes.add(h)
             dest_path.parent.mkdir(parents=True, exist_ok=True)
-            dest_path.write_bytes(response.body())
-            return True
+            dest_path.write_bytes(body)
+            return True, hashlib.md5(body).hexdigest() if seen_hashes is None else h
         else:
             print(f"    HTTP {response.status} for {url}")
-            return False
+            return False, None
     except Exception as e:
         print(f"    Download error: {e}")
-        return False
+        return False, None
 
 
 def main():
@@ -158,18 +171,20 @@ def main():
         except Exception:
             manifest = {}
 
-    # Filter to properties not yet downloaded (or with empty manifest entry)
+    # Filter to properties not yet downloaded.
+    # We check actual files on disk (not just the manifest) so that a fresh
+    # run after deleting images correctly re-scrapes everything.
     to_process = []
     for p in props:
-        ref = p["ref"]
+        ref = str(p["ref"])
         ref_dir = IMAGES_DIR / ref
-        existing = manifest.get(ref, {})
-        n_photos = len(existing.get("photos", []))
-        n_floors = len(existing.get("floorplans", []))
-        if n_photos == 0:
-            to_process.append(p)
+        # Count actual photo files on disk
+        disk_photos = list(ref_dir.glob("photo_*")) if ref_dir.exists() else []
+        if disk_photos:
+            n_manifest = len(manifest.get(ref, {}).get("photos", []))
+            print(f"  SKIP {ref} ({p['name'][:40]}) — {len(disk_photos)} photos on disk, {n_manifest} in manifest")
         else:
-            print(f"  SKIP {ref} ({p['name'][:40]}) — already have {n_photos} photos, {n_floors} floorplans")
+            to_process.append(p)
 
     if not to_process:
         print("All properties already downloaded.")
@@ -243,37 +258,37 @@ def main():
                 floor_urls = floor_urls[:MAX_FLOORPLANS]
 
             saved_photos, saved_floors = [], []
+            seen_hashes = set()  # content-dedup: skip byte-identical images
 
             # Download photos
+            photo_num = 1
             for j, img_url in enumerate(photo_urls, 1):
                 ext = Path(img_url.split('?')[0]).suffix or '.jpg'
-                dest = ref_dir / f"photo_{j:02d}{ext}"
-                if dest.exists():
-                    saved_photos.append(str(dest.relative_to(Path("."))))
-                    continue
+                dest = ref_dir / f"photo_{photo_num:02d}{ext}"
                 print(f"  Photo {j}/{len(photo_urls)}…", end=" ", flush=True)
-                ok = download_image(page, img_url, dest)
+                ok, _ = download_image(page, img_url, dest, seen_hashes)
                 if ok:
                     saved_photos.append(str(dest.relative_to(Path("."))))
+                    photo_num += 1
                     print("✓")
                 else:
-                    print("✗")
+                    print("✗ (dup or error)")
                 time.sleep(random.uniform(0.3, 0.7))
 
-            # Download floorplans
+            # Download floorplans (separate hash set — floorplans can share bytes with photos in edge cases)
+            floor_hashes = set()
+            floor_num = 1
             for j, img_url in enumerate(floor_urls, 1):
                 ext = Path(img_url.split('?')[0]).suffix or '.jpg'
-                dest = ref_dir / f"floorplan_{j:02d}{ext}"
-                if dest.exists():
-                    saved_floors.append(str(dest.relative_to(Path("."))))
-                    continue
+                dest = ref_dir / f"floorplan_{floor_num:02d}{ext}"
                 print(f"  Floorplan {j}/{len(floor_urls)}…", end=" ", flush=True)
-                ok = download_image(page, img_url, dest)
+                ok, _ = download_image(page, img_url, dest, floor_hashes)
                 if ok:
                     saved_floors.append(str(dest.relative_to(Path("."))))
+                    floor_num += 1
                     print("✓")
                 else:
-                    print("✗")
+                    print("✗ (dup or error)")
                 time.sleep(random.uniform(0.3, 0.7))
 
             manifest[ref] = {
