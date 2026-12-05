@@ -917,6 +917,8 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
         <div class="ml-row" data-mtype="shaft" onclick="toggleMiningHighlight('shaft')"><div class="ml-dot" style="background:#dc2626"></div>Mine shaft</div>
         <div class="ml-row" data-mtype="adit" onclick="toggleMiningHighlight('adit')"><div class="ml-dot" style="background:#ea580c;border-radius:2px"></div>Mine adit</div>
         <div class="ml-row" data-mtype="tip" onclick="toggleMiningHighlight('tip')"><div class="ml-dot" style="background:#7c3aed"></div>Waste tip (EA)</div>
+        <div class="ml-row" data-mtype="shallow" onclick="toggleMiningHighlight('shallow')"><div class="ml-dot" style="background:#fbbf24;border-radius:2px"></div>Shallow workings</div>
+        <div class="ml-row" data-mtype="risk" onclick="toggleMiningHighlight('risk')"><div class="ml-dot" style="background:#fca5a5;border-radius:2px;border-color:#991b1b"></div>Dev. risk area</div>
         <div class="ml-row" data-mtype="coal" onclick="toggleMiningHighlight('coal')"><div class="ml-dot" style="background:#d97706;border-radius:0"></div>Coal reporting area</div>
         <div style="font-size:9px;color:#888;margin-top:3px">Click to highlight</div>
       </div>
@@ -1473,6 +1475,7 @@ function clearMiningLayers() {
 let miningHighlight = null; // currently highlighted type, or null
 const MINING_BASE_R = { shaft: 10, adit: 7, tip: 10 };
 const MINING_BIG_R  = { shaft: 18, adit: 14, tip: 16 };
+// shallow and risk are polygon layers handled via setStyle only, not radius
 
 function toggleMiningHighlight(type) {
   const rows = document.querySelectorAll('#mining-legend .ml-row');
@@ -1514,16 +1517,18 @@ function applyMiningHighlight() {
       }
     });
   });
-  // Coal reporting areas
+  // Polygon layers: coal reporting areas, shallow workings, risk areas
   if (miningLayers.reportingAreas) {
     miningLayers.reportingAreas.eachLayer(layer => {
+      const mt = layer.options?._mtype || 'coal'; // legacy coal circles have no _mtype
       if (!h) {
-        layer.setStyle?.({ opacity: 1, fillOpacity: 0.18 });
-      } else if (h === 'coal') {
-        layer.setStyle?.({ opacity: 1, fillOpacity: 0.45, weight: 2.5 });
+        const defaults = { coal: 0.18, shallow: 0.22, risk: 0.15 };
+        layer.setStyle?.({ opacity: 1, fillOpacity: defaults[mt] ?? 0.18, weight: mt === 'coal' ? 1.5 : mt === 'risk' ? 2 : 1.5 });
+      } else if (mt === h) {
+        layer.setStyle?.({ opacity: 1, fillOpacity: 0.5, weight: 2.5 });
         layer.bringToFront?.();
       } else {
-        layer.setStyle?.({ opacity: 0.2, fillOpacity: 0.05 });
+        layer.setStyle?.({ opacity: 0.2, fillOpacity: 0.04 });
       }
     });
   }
@@ -1573,16 +1578,20 @@ async function loadMiningForProp(p) {
   const baseParams = `geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&f=geojson&resultRecordCount=200`;
 
   try {
-    const [entriesRes, tipsRes, coalAreaRes] = await Promise.allSettled([
+    const [entriesRes, tipsRes, coalAreaRes, shallowRes, riskRes] = await Promise.allSettled([
       fetch(`${MRA_BASE}/coalauthority_mine_entries/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
       fetch(`${EA_TIPS_BASE}?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
       fetch(`${MRA_BASE}/coalauthority_coal_mining_reporting_areas/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
+      fetch(`${MRA_BASE}/coalauthority_specific_risk/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
+      fetch(`${MRA_BASE}/coalauthority_planning_policy_constraints/MapServer/0/query?where=1%3D1&geometry=${geomParam}&${baseParams}`).then(r => r.json()),
     ]);
 
     const data = {
       entries: entriesRes.status === 'fulfilled' ? (entriesRes.value.features || []) : [],
       tips: tipsRes.status === 'fulfilled' ? (tipsRes.value.features || []) : [],
       inCoalArea: coalAreaRes.status === 'fulfilled' && (coalAreaRes.value.features||[]).length > 0,
+      shallowWorkings: shallowRes.status === 'fulfilled' ? (shallowRes.value.features || []) : [],
+      riskAreas: riskRes.status === 'fulfilled' ? (riskRes.value.features || []) : [],
     };
     miningCache[p.ref] = data;
     if (miningLayerActive) renderMiningForProp(p, data);
@@ -1601,6 +1610,7 @@ function renderMiningForProp(p, data) {
       radius: 1200, color: '#d97706', weight: 1.5,
       fillColor: '#fef3c7', fillOpacity: 0.18, dashArray: '4 4'
     });
+    circle.options._mtype = 'coal';
     miningLayers.reportingAreas.addLayer(circle);
   }
 
@@ -1650,19 +1660,49 @@ function renderMiningForProp(p, data) {
       `<br><small>MRA mine entries dataset</small>`, {sticky:true});
     miningLayers.entries.addLayer(shape);
   });
+
+  // Shallow coal workings — hatched polygon overlay
+  (data.shallowWorkings || []).forEach(f => {
+    if (!f.geometry) return;
+    const props = f.properties || {};
+    const label = props.LAYER_NAME || props.Name || props.TYPE || 'Shallow workings';
+    const layer = L.geoJSON(f, {
+      style: { color: '#b45309', weight: 1.5, fillColor: '#fbbf24', fillOpacity: 0.22, dashArray: '3 4' }
+    });
+    layer.options._mtype = 'shallow';
+    layer.bindTooltip(`<b>⚠ Past shallow coal workings</b><br>${label}<br><small>MRA specific risk dataset</small>`, {sticky:true});
+    miningLayers.reportingAreas.addLayer(layer);
+  });
+
+  // Planning policy risk areas — high-risk development zones
+  (data.riskAreas || []).forEach(f => {
+    if (!f.geometry) return;
+    const props = f.properties || {};
+    const label = props.LAYER_NAME || props.Name || props.CONSTRAINT_TYPE || 'Development risk area';
+    // Only show high-risk / development high risk areas — skip general reporting area duplicates
+    const isHighRisk = /high.?risk|development/i.test(label);
+    if (!isHighRisk) return;
+    const layer = L.geoJSON(f, {
+      style: { color: '#991b1b', weight: 2, fillColor: '#fca5a5', fillOpacity: 0.15, dashArray: '6 3' }
+    });
+    layer.options._mtype = 'risk';
+    layer.bindTooltip(`<b>🚧 Coal mining development risk</b><br>${label}<br><small>MRA planning policy constraints</small>`, {sticky:true});
+    miningLayers.reportingAreas.addLayer(layer);
+  });
 }
 
 // Called when a property is selected — enrich the detail panel if mining layer is active
 async function fetchMiningForDetail(p) {
   if (miningCache[p.ref]) return miningCache[p.ref];
   await loadMiningForProp(p);
-  return miningCache[p.ref] || { entries: [], tips: [], inCoalArea: false };
+  return miningCache[p.ref] || { entries: [], tips: [], inCoalArea: false, shallowWorkings: [], riskAreas: [] };
 }
 
 function miningDetailHtml(data) {
   if (!data) return '';
-  const { entries, tips, inCoalArea } = data;
-  if (!entries.length && !tips.length && !inCoalArea) return '';
+  const { entries, tips, inCoalArea, shallowWorkings, riskAreas } = data;
+  const hasRisk = riskAreas && riskAreas.some(f => /high.?risk|development/i.test(f.properties?.LAYER_NAME || f.properties?.Name || ''));
+  if (!entries.length && !tips.length && !inCoalArea && !(shallowWorkings||[]).length && !hasRisk) return '';
 
   const shafts = entries.filter(f => !(f.properties?.TYPE||'').toLowerCase().includes('adit'));
   const adits  = entries.filter(f => (f.properties?.TYPE||'').toLowerCase().includes('adit'));
@@ -1673,6 +1713,8 @@ function miningDetailHtml(data) {
 
   let html = `<div class="ds"><h3>⛏ Mining hazards nearby</h3></div><div style="font-size:12px;line-height:1.7;padding:0 2px 10px">`;
   if (inCoalArea) html += `<div style="color:#7F4F00;font-weight:600;margin-bottom:4px">⚠ Within Coal Mining Reporting Area — CON29M search recommended</div>`;
+  if (hasRisk) html += `<div style="color:#7f1d1d;font-weight:600;margin-bottom:4px">🚧 Within MRA development high risk area</div>`;
+  if ((shallowWorkings||[]).length) html += `<div>🟡 Overlaps past <b>shallow coal workings</b> area (subsidence risk)</div>`;
   if (shafts.length) html += `<div>🔴 <b>${shafts.length}</b> mine shaft${shafts.length!==1?'s':''} within ~1.2km${untreatedShafts.length ? ` (${untreatedShafts.length} untreated/uncapped ⚠)` : ' (all treated/capped)'}</div>`;
   if (adits.length) html += `<div>🟠 <b>${adits.length}</b> mine adit${adits.length!==1?'s':''} within ~1.2km</div>`;
   if (tips.length) html += `<div>🟣 <b>${tips.length}</b> closed mining waste facilit${tips.length!==1?'ies':'y'} within ~1.2km (EA)</div>`;
