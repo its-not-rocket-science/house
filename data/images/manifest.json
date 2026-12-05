@@ -1,6 +1,6 @@
 {
   "166496951": {
-    "name": "Plassey Cres, Bournemouth — Chalet Bungalow",
+    "name": "Plassey Cres, Bournemouth \u00e2\u20ac\u201d Chalet Bungalow",
     "photos": [
       "data\\images\\166496951\\photo_01.jpeg",
       "data\\images\\166496951\\photo_02.jpeg",
@@ -120,7 +120,7 @@
     ]
   },
   "89951784": {
-    "name": "Pentrepiod Rd, Pontypool — Stone Det",
+    "name": "Pentrepiod Rd, Pontypool \u00e2\u20ac\u201d Stone Det",
     "photos": [
       "data\\images\\89951784\\photo_01.jpeg",
       "data\\images\\89951784\\photo_02.jpeg",
@@ -365,7 +365,7 @@
     ]
   },
   "173348153": {
-    "name": "Winterborne Stickland — 5-Bed Semi",
+    "name": "Winterborne Stickland \u00e2\u20ac\u201d 5-Bed Semi",
     "photos": [
       "data\\images\\173348153\\photo_01.jpeg",
       "data\\images\\173348153\\photo_02.jpeg",
@@ -548,7 +548,7 @@
     ]
   },
   "87130665": {
-    "name": "Wraxhill Rd, Yeovil — Det with Annexe",
+    "name": "Wraxhill Rd, Yeovil \u00e2\u20ac\u201d Det with Annexe",
     "photos": [
       "data\\images\\87130665\\photo_01.jpeg",
       "data\\images\\87130665\\photo_02.jpeg",
@@ -821,7 +821,7 @@
     ]
   },
   "168243473": {
-    "name": "Stroud Park Ave, Christchurch — Bungalow",
+    "name": "Stroud Park Ave, Christchurch \u00e2\u20ac\u201d Bungalow",
     "photos": [
       "data\\images\\168243473\\photo_01.jpeg",
       "data\\images\\168243473\\photo_02.jpeg",
@@ -900,7 +900,7 @@
     ]
   },
   "95593278": {
-    "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
+    "name": "Rushton Crescent, Meyrick Park \u00e2\u20ac\u201d 9-Bed (Two Flats)",
     "photos": [
       "data\\images\\95593278\\photo_01.jpeg",
       "data\\images\\95593278\\photo_02.jpeg",
@@ -1039,9 +1039,51 @@
     ]
   },
   "apex27_885144": {
-    "name": "60 Gwyn Street, Alltwen, Pontardawe",
-    "photos": [],
-    "floorplans": []
+    "name": "Gwyn Street, Alltwen",
+    "photos": [
+      "data/images/apex27_885144/photo_01.jpg",
+      "data/images/apex27_885144/photo_02.jpg",
+      "data/images/apex27_885144/photo_03.jpg",
+      "data/images/apex27_885144/photo_04.jpg",
+      "data/images/apex27_885144/photo_05.jpg",
+      "data/images/apex27_885144/photo_06.jpg",
+      "data/images/apex27_885144/photo_07.jpg",
+      "data/images/apex27_885144/photo_08.jpg",
+      "data/images/apex27_885144/photo_09.jpg",
+      "data/images/apex27_885144/photo_10.jpg",
+      "data/images/apex27_885144/photo_11.jpg",
+      "data/images/apex27_885144/photo_12.jpg",
+      "data/images/apex27_885144/photo_13.jpg",
+      "data/images/apex27_885144/photo_14.jpg",
+      "data/images/apex27_885144/photo_15.jpg",
+      "data/images/apex27_885144/photo_16.jpg",
+      "data/images/apex27_885144/photo_17.jpg",
+      "data/images/apex27_885144/photo_18.jpg",
+      "data/images/apex27_885144/photo_19.jpg",
+      "data/images/apex27_885144/photo_20.jpg",
+      "data/images/apex27_885144/photo_21.jpg",
+      "data/images/apex27_885144/photo_22.jpg",
+      "data/images/apex27_885144/photo_23.jpg",
+      "data/images/apex27_885144/photo_24.jpg",
+      "data/images/apex27_885144/photo_25.jpg",
+      "data/images/apex27_885144/photo_26.jpg",
+      "data/images/apex27_885144/photo_27.jpg",
+      "data/images/apex27_885144/photo_28.jpg",
+      "data/images/apex27_885144/photo_29.jpg",
+      "data/images/apex27_885144/photo_30.jpg",
+      "data/images/apex27_885144/photo_31.jpg",
+      "data/images/apex27_885144/photo_32.jpg",
+      "data/images/apex27_885144/photo_33.jpg",
+      "data/images/apex27_885144/photo_34.jpg",
+      "data/images/apex27_885144/photo_35.jpg",
+      "data/images/apex27_885144/photo_36.jpg",
+      "data/images/apex27_885144/photo_37.jpg",
+      "data/images/apex27_885144/photo_38.jpg",
+      "data/images/apex27_885144/photo_39.jpg"
+    ],
+    "floorplans": [
+      "data/images/apex27_885144/floorplan_01.jpg"
+    ]
   },
   "168359045": {
     "name": "Highmead Ave, Newton, Swansea",
@@ -1321,7 +1363,7 @@
     ]
   },
   "89061840": {
-    "name": "Oakfields, Ham — Stone Cottage 0.6ac",
+    "name": "Oakfields, Ham \u00e2\u20ac\u201d Stone Cottage 0.6ac",
     "photos": [
       "data\\images\\89061840\\photo_01.jpeg",
       "data\\images\\89061840\\photo_02.jpeg",
@@ -1712,7 +1754,7 @@
     ]
   },
   "94952355": {
-    "name": "St Ives Gardens, Meyrick Park — 5-Bed Townhouse",
+    "name": "St Ives Gardens, Meyrick Park \u00e2\u20ac\u201d 5-Bed Townhouse",
     "photos": [
       "data\\images\\94952355\\photo_01.jpeg",
       "data\\images\\94952355\\photo_02.jpeg",
@@ -1828,7 +1870,7 @@
     ]
   },
   "168382466": {
-    "name": "Brook Lane, Catcott ⚠ Flood",
+    "name": "Brook Lane, Catcott \u00e2\u0161\u00a0 Flood",
     "photos": [
       "data\\images\\168382466\\photo_01.jpeg",
       "data\\images\\168382466\\photo_02.jpeg",
@@ -2089,7 +2131,7 @@
     ]
   },
   "91892733": {
-    "name": "Millhams Close, Kinson — 5-Bed Det with Annexe",
+    "name": "Millhams Close, Kinson \u00e2\u20ac\u201d 5-Bed Det with Annexe",
     "photos": [
       "data\\images\\91892733\\photo_01.jpeg",
       "data\\images\\91892733\\photo_02.jpeg",
@@ -2196,7 +2238,7 @@
     ]
   },
   "95880693": {
-    "name": "Ringwood Road, Poole — 5-Bed Chalet Bungalow",
+    "name": "Ringwood Road, Poole \u00e2\u20ac\u201d 5-Bed Chalet Bungalow",
     "photos": [
       "data\\images\\95880693\\photo_01.jpeg",
       "data\\images\\95880693\\photo_02.jpeg",
@@ -2312,7 +2354,7 @@
     ]
   },
   "145880918": {
-    "name": "Southwood Ave, Christchurch — 5-Bed Chalet (Annexe Potential)",
+    "name": "Southwood Ave, Christchurch \u00e2\u20ac\u201d 5-Bed Chalet (Annexe Potential)",
     "photos": [
       "data\\images\\145880918\\photo_01.jpeg",
       "data\\images\\145880918\\photo_02.jpeg",
@@ -2655,7 +2697,7 @@
     ]
   },
   "87890067": {
-    "name": "Maesycoed, Pontypridd — Detached with Annexe",
+    "name": "Maesycoed, Pontypridd \u00e2\u20ac\u201d Detached with Annexe",
     "photos": [
       "data\\images\\87890067\\photo_01.jpeg",
       "data\\images\\87890067\\photo_02.jpeg",
@@ -2856,12 +2898,12 @@
     ]
   },
   "170968559": {
-    "name": "South Newton, Salisbury — New Chalet",
+    "name": "South Newton, Salisbury \u00e2\u20ac\u201d New Chalet",
     "photos": [],
     "floorplans": []
   },
   "171958844": {
-    "name": "Queen Bower, Sandown IoW ⚠ Ferry",
+    "name": "Queen Bower, Sandown IoW \u00e2\u0161\u00a0 Ferry",
     "photos": [
       "data\\images\\171958844\\photo_01.jpeg",
       "data\\images\\171958844\\photo_02.jpeg",
@@ -3348,7 +3390,7 @@
     ]
   },
   "89444523": {
-    "name": "Linnet Cottage, Chideock — Grade II Thatched",
+    "name": "Linnet Cottage, Chideock \u00e2\u20ac\u201d Grade II Thatched",
     "photos": [
       "data\\images\\89444523\\photo_01.jpeg",
       "data\\images\\89444523\\photo_02.jpeg",
@@ -3887,7 +3929,7 @@
     ]
   },
   "88055244": {
-    "name": "Victoria Place, Ryde IoW ⚠ Ferry",
+    "name": "Victoria Place, Ryde IoW \u00e2\u0161\u00a0 Ferry",
     "photos": [
       "data\\images\\88055244\\photo_01.jpeg",
       "data\\images\\88055244\\photo_02.jpeg",
@@ -4031,7 +4073,7 @@
     ]
   },
   "88318344": {
-    "name": "Thames Close, Cricklade ⚠ PRC",
+    "name": "Thames Close, Cricklade \u00e2\u0161\u00a0 PRC",
     "photos": [
       "data\\images\\88318344\\photo_01.jpeg",
       "data\\images\\88318344\\photo_02.jpeg",
@@ -4454,7 +4496,7 @@
     ]
   },
   "170609783": {
-    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
+    "name": "The Lynch, Llanmorlais \u00e2\u20ac\u201d 5-bed Det w/ Land",
     "photos": [
       "data\\images\\170609783\\photo_01.jpeg",
       "data\\images\\170609783\\photo_02.jpeg",
@@ -4630,7 +4672,7 @@
     ]
   },
   "94290375": {
-    "name": "Middle Path, Crewkerne — 6-bed Det w/ Annexe",
+    "name": "Middle Path, Crewkerne \u00e2\u20ac\u201d 6-bed Det w/ Annexe",
     "photos": [
       "data\\images\\94290375\\photo_01.jpeg",
       "data\\images\\94290375\\photo_02.jpeg",
@@ -4673,7 +4715,7 @@
     ]
   },
   "93367545": {
-    "name": "Triscombe Cottage, Quantock Hills — 4-bed Det",
+    "name": "Triscombe Cottage, Quantock Hills \u00e2\u20ac\u201d 4-bed Det",
     "photos": [
       "data\\images\\93367545\\photo_01.png",
       "data\\images\\93367545\\photo_02.png",
@@ -4859,7 +4901,7 @@
     ]
   },
   "88684395": {
-    "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
+    "name": "Ty Cwtch, Garndiffaith \u00e2\u20ac\u201d 5-bed Det Self-Build",
     "photos": [
       "data\\images\\88684395\\photo_01.jpeg",
       "data\\images\\88684395\\photo_02.jpeg",
@@ -4986,7 +5028,7 @@
     ]
   },
   "89492775": {
-    "name": "Bryncoed Terrace, Abertridwr — 4-bed Det Period",
+    "name": "Bryncoed Terrace, Abertridwr \u00e2\u20ac\u201d 4-bed Det Period",
     "photos": [
       "data\\images\\89492775\\photo_01.png",
       "data\\images\\89492775\\photo_02.jpeg",
@@ -5131,7 +5173,7 @@
     ]
   },
   "154797173": {
-    "name": "Sycamore House, Rhymney — 4-bed Det 2174sqft",
+    "name": "Sycamore House, Rhymney \u00e2\u20ac\u201d 4-bed Det 2174sqft",
     "photos": [
       "data\\images\\154797173\\photo_01.jpeg",
       "data\\images\\154797173\\photo_02.jpeg",
@@ -5231,7 +5273,7 @@
     ]
   },
   "172306556": {
-    "name": "Cwmavon Road, Blaenavon — 5-bed Det 3-storey",
+    "name": "Cwmavon Road, Blaenavon \u00e2\u20ac\u201d 5-bed Det 3-storey",
     "photos": [
       "data\\images\\172306556\\photo_01.jpeg",
       "data\\images\\172306556\\photo_02.jpeg",
@@ -5375,7 +5417,7 @@
     ]
   },
   "174376790": {
-    "name": "Tyn Y Bryn Farm, Tonyrefail — 4-bed Grade II Listed",
+    "name": "Tyn Y Bryn Farm, Tonyrefail \u00e2\u20ac\u201d 4-bed Grade II Listed",
     "photos": [
       "data\\images\\174376790\\photo_01.jpeg",
       "data\\images\\174376790\\photo_02.jpeg",
@@ -5444,7 +5486,7 @@
     "floorplans": []
   },
   "94861176": {
-    "name": "Church Cottage, Exton — 4-bed + Annexe Potential",
+    "name": "Church Cottage, Exton \u00e2\u20ac\u201d 4-bed + Annexe Potential",
     "photos": [
       "data\\images\\94861176\\photo_01.jpeg",
       "data\\images\\94861176\\photo_02.jpeg",
@@ -5552,7 +5594,7 @@
     ]
   },
   "94600977": {
-    "name": "Waterloo Farmhouse, Chew Magna — 5-bed + Barns",
+    "name": "Waterloo Farmhouse, Chew Magna \u00e2\u20ac\u201d 5-bed + Barns",
     "photos": [
       "data\\images\\94600977\\photo_01.jpeg",
       "data\\images\\94600977\\photo_02.jpeg",
@@ -5636,7 +5678,7 @@
     ]
   },
   "89696274": {
-    "name": "Combe Street Lane, Yeovil — 4-bed Det w/ Solar",
+    "name": "Combe Street Lane, Yeovil \u00e2\u20ac\u201d 4-bed Det w/ Solar",
     "photos": [
       "data\\images\\89696274\\photo_01.jpeg",
       "data\\images\\89696274\\photo_02.jpeg",
@@ -5756,7 +5798,7 @@
     ]
   },
   "166782104": {
-    "name": "Blossom Cottage, Milborne Port — 4/5-bed Stone Cottage",
+    "name": "Blossom Cottage, Milborne Port \u00e2\u20ac\u201d 4/5-bed Stone Cottage",
     "photos": [
       "data\\images\\166782104\\photo_01.jpeg",
       "data\\images\\166782104\\photo_02.jpeg",
@@ -5875,7 +5917,7 @@
     ]
   },
   "94640706": {
-    "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
+    "name": "St Helier, Bishops Nympton \u00e2\u20ac\u201d 4-bed Det EPC C",
     "photos": [
       "data\\images\\94640706\\photo_01.png",
       "data\\images\\94640706\\photo_02.jpeg",
@@ -6027,7 +6069,7 @@
     ]
   },
   "93311922": {
-    "name": "Norton Fitzwarren, Taunton — 4-bed Det w/ Orchard",
+    "name": "Norton Fitzwarren, Taunton \u00e2\u20ac\u201d 4-bed Det w/ Orchard",
     "photos": [
       "data\\images\\93311922\\photo_01.jpeg",
       "data\\images\\93311922\\photo_02.jpeg",
@@ -6227,7 +6269,7 @@
     ]
   },
   "88803360": {
-    "name": "Old House, Catcott — 6-bed Grade II + Barn PP",
+    "name": "Old House, Catcott \u00e2\u20ac\u201d 6-bed Grade II + Barn PP",
     "photos": [
       "data\\images\\88803360\\photo_01.jpeg",
       "data\\images\\88803360\\photo_02.jpeg",
@@ -6339,7 +6381,7 @@
     ]
   },
   "95361171": {
-    "name": "Athelney, Bridgwater — 4-bed Det Ground Floor Bed+Shower",
+    "name": "Athelney, Bridgwater \u00e2\u20ac\u201d 4-bed Det Ground Floor Bed+Shower",
     "photos": [
       "data\\images\\95361171\\photo_01.jpeg",
       "data\\images\\95361171\\photo_02.jpeg",
@@ -6475,7 +6517,7 @@
     ]
   },
   "92231514": {
-    "name": "Henstridge, Templecombe — 4-bed Det NO Central Heating",
+    "name": "Henstridge, Templecombe \u00e2\u20ac\u201d 4-bed Det NO Central Heating",
     "photos": [
       "data\\images\\92231514\\photo_01.jpeg",
       "data\\images\\92231514\\photo_02.jpeg",
@@ -6536,7 +6578,7 @@
     ]
   },
   "172217144": {
-    "name": "Courtenay Cottage, Washfield — 4-bed Det EPC E",
+    "name": "Courtenay Cottage, Washfield \u00e2\u20ac\u201d 4-bed Det EPC E",
     "photos": [
       "data\\images\\172217144\\photo_01.jpeg",
       "data\\images\\172217144\\photo_02.jpeg",
@@ -6604,7 +6646,7 @@
     ]
   },
   "171625592": {
-    "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
+    "name": "Merthyr Dyfan Road, Barry \u00e2\u20ac\u201d 4-bed Det Ground Floor Shower",
     "photos": [
       "data\\images\\171625592\\photo_01.png",
       "data\\images\\171625592\\photo_02.jpeg",
@@ -6704,7 +6746,7 @@
     ]
   },
   "95558772": {
-    "name": "Main Road, Westonzoyland — Georgian Detached",
+    "name": "Main Road, Westonzoyland \u00e2\u20ac\u201d Georgian Detached",
     "photos": [
       "data\\images\\95558772\\photo_01.png",
       "data\\images\\95558772\\photo_02.png",
@@ -6800,7 +6842,7 @@
     ]
   },
   "92834193": {
-    "name": "Merryfield Lane, Ilton — Eco House (Unfinished)",
+    "name": "Merryfield Lane, Ilton \u00e2\u20ac\u201d Eco House (Unfinished)",
     "photos": [
       "data\\images\\92834193\\photo_01.jpeg",
       "data\\images\\92834193\\photo_02.jpeg",
@@ -6904,7 +6946,7 @@
     ]
   },
   "173937674": {
-    "name": "Cruwys Morchard, Pennymoor — Grade II Listed Sunday School",
+    "name": "Cruwys Morchard, Pennymoor \u00e2\u20ac\u201d Grade II Listed Sunday School",
     "photos": [
       "data\\images\\173937674\\photo_01.jpeg",
       "data\\images\\173937674\\photo_02.jpeg",
@@ -7024,7 +7066,7 @@
     ]
   },
   "90403557": {
-    "name": "Canal Hill, Tiverton — Warren Cottage + Annexe",
+    "name": "Canal Hill, Tiverton \u00e2\u20ac\u201d Warren Cottage + Annexe",
     "photos": [
       "data\\images\\90403557\\photo_01.jpeg",
       "data\\images\\90403557\\photo_02.jpeg",
@@ -7116,7 +7158,7 @@
     ]
   },
   "166698845": {
-    "name": "Milton Hill, Weston-super-Mare — Victorian Cottage + Annexe",
+    "name": "Milton Hill, Weston-super-Mare \u00e2\u20ac\u201d Victorian Cottage + Annexe",
     "photos": [
       "data\\images\\166698845\\photo_01.jpeg",
       "data\\images\\166698845\\photo_02.jpeg",
