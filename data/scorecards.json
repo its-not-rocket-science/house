@@ -1,7 +1,7 @@
 {
   "173985596": {
     "ref": "173985596",
-    "overall_pct": 54,
+    "overall_pct": 47,
     "scores": [
       {
         "cat": "Annexe",
@@ -70,7 +70,7 @@
         "cat": "Connectivity",
         "label": "Broadband",
         "score": 0,
-        "note": "Broadband speed not confirmed",
+        "note": "Postcode TA6 5DH not in Ofcom dataset",
         "resolved": false
       },
       {
@@ -355,7 +355,7 @@
   },
   "89444523": {
     "ref": "89444523",
-    "overall_pct": 40,
+    "overall_pct": 35,
     "scores": [
       {
         "cat": "Annexe",
@@ -424,7 +424,7 @@
         "cat": "Connectivity",
         "label": "Broadband",
         "score": 0,
-        "note": "Broadband speed not confirmed",
+        "note": "Postcode DT6 6JN not in Ofcom dataset",
         "resolved": false
       },
       {
@@ -3240,7 +3240,7 @@
   },
   "88156767": {
     "ref": "88156767",
-    "overall_pct": 40,
+    "overall_pct": 35,
     "scores": [
       {
         "cat": "Annexe",
@@ -3309,7 +3309,7 @@
         "cat": "Connectivity",
         "label": "Broadband",
         "score": 0,
-        "note": "Broadband speed not confirmed",
+        "note": "Postcode SN15 1AS not in Ofcom dataset",
         "resolved": false
       },
       {
@@ -4038,7 +4038,7 @@
   },
   "88318344": {
     "ref": "88318344",
-    "overall_pct": 41,
+    "overall_pct": 40,
     "scores": [
       {
         "cat": "Annexe",
@@ -4107,7 +4107,7 @@
         "cat": "Connectivity",
         "label": "Broadband",
         "score": 0,
-        "note": "Not yet checked - SN6 6AU",
+        "note": "Postcode SN6 6AU not in Ofcom dataset",
         "resolved": false
       },
       {
@@ -5797,7 +5797,7 @@
   },
   "89491017": {
     "ref": "89491017",
-    "overall_pct": 49,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Annexe",
@@ -5865,9 +5865,9 @@
       {
         "cat": "Connectivity",
         "label": "Broadband",
-        "score": 1,
-        "note": "Basic only 7Mb down / 0.8Mb up (SA34 0DS)",
-        "resolved": true
+        "score": 0,
+        "note": "Postcode SA34 0DS not in Ofcom dataset",
+        "resolved": false
       },
       {
         "cat": "Risk",
@@ -11360,7 +11360,7 @@
   },
   "88803360": {
     "ref": "88803360",
-    "overall_pct": 59,
+    "overall_pct": 50,
     "scores": [
       {
         "cat": "Annexe",
@@ -11461,34 +11461,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (36/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 7/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -11514,6 +11486,34 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (36/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Limited amenities — rural/suburban (weighted score 5)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
         "resolved": true
       }
     ],
@@ -12231,6 +12231,176 @@
       "EPC unknown",
       "Garage is small (3.58x4.9m) — tight for annexe conversion",
       "1,314 sqft is on the smaller side for 4 beds"
+    ]
+  },
+  "95558772": {
+    "ref": "95558772",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "oil — expensive fossil fuel; ASHP upgrade high priority",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached period home — good roof area",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
+        "resolved": true
+      }
+    ]
+  },
+  "92834193": {
+    "ref": "92834193",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 3,
+        "note": "New eco build — likely designed for solar",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      }
+    ]
+  },
+  "173937674": {
+    "ref": "173937674",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "oil — expensive fossil fuel; ASHP upgrade high priority",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
+        "resolved": true
+      }
+    ]
+  },
+  "90403557": {
+    "ref": "90403557",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 1,
+        "note": "Character cottage — may have planning restrictions; courtyard layout limits roof area",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
+        "resolved": true
+      }
+    ]
+  },
+  "166698845": {
+    "ref": "166698845",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Period cottage — check for any planning restrictions; south-facing assessment needed",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 3,
+        "note": "EPC C — good insulation ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
+        "resolved": true
+      }
     ]
   }
 }

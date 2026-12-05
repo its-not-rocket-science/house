@@ -167,6 +167,8 @@ def score_epc(epc_rating: str) -> tuple[int, str]:
     1 = E, F     (below average — upgrade recommended)
     0 = G        (very poor — major works needed)
     """
+    if not epc_rating:
+        return 1, "EPC unknown — no record found"
     r = epc_rating.upper().strip()
     if r in ("A", "B", "C"):
         return 3, f"EPC {r} — good insulation ✓"

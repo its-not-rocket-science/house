@@ -106,24 +106,35 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 #map-container{position:relative;overflow:hidden;flex:1;min-height:0}
 #map{position:absolute;inset:0}
 
-/* MINING OVERLAY */
+/* OVERLAYS PANEL */
+#overlay-toggle-btn.active{background:rgba(30,80,30,.8);border-color:#4ade80;color:#fff}
+#overlay-toggle-btn.loading{opacity:.6;cursor:wait}
+/* keep mining btn style for compat */
 #mining-toggle-btn.active{background:rgba(180,80,0,.75);border-color:#f59e0b;color:#fff}
 #mining-toggle-btn.loading{opacity:.6;cursor:wait}
-#mining-legend{position:absolute;bottom:28px;left:8px;z-index:800;background:rgba(255,255,255,.93);
-  border:1px solid #ccc;border-radius:6px;padding:7px 10px;font-size:11px;line-height:1.6;
-  box-shadow:0 2px 8px rgba(0,0,0,.15);display:none;pointer-events:none}
-#mining-legend.show{display:block;pointer-events:all}
-#mining-legend b{display:block;margin-bottom:3px;font-size:12px;color:#333}
-.ml-row{display:flex;align-items:center;gap:6px;cursor:pointer;border-radius:3px;padding:1px 3px;
-  margin:0 -3px;transition:background .1s;user-select:none}
-.ml-row:hover{background:rgba(0,0,0,.07)}
-.ml-row.ml-active{background:rgba(0,0,0,.12);font-weight:600}
-.ml-dot{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(0,0,0,.35);flex-shrink:0;
-  transition:transform .15s}
-#mining-status{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:800;
+#overlay-panel{position:absolute;bottom:28px;left:8px;z-index:800;background:rgba(255,255,255,.97);
+  border:1px solid #ccc;border-radius:8px;padding:0;font-size:11px;line-height:1.5;
+  box-shadow:0 3px 12px rgba(0,0,0,.18);display:none;pointer-events:none;min-width:210px}
+#overlay-panel.show{display:block;pointer-events:all}
+#overlay-panel-hdr{font-size:12px;font-weight:700;color:#333;padding:7px 10px 5px;
+  border-bottom:1px solid #e5e7eb;display:flex;align-items:center;gap:5px}
+.ov-group{padding:4px 10px 2px}
+.ov-group-label{font-size:9px;text-transform:uppercase;letter-spacing:.07em;color:#9ca3af;
+  font-weight:700;margin-bottom:1px}
+.ov-row{display:flex;align-items:center;gap:7px;cursor:pointer;border-radius:3px;
+  padding:2px 3px;margin:0 -3px;transition:background .1s;user-select:none}
+.ov-row:hover{background:rgba(0,0,0,.06)}
+.ov-row input[type=checkbox]{width:13px;height:13px;cursor:pointer;accent-color:#2563eb;flex-shrink:0}
+.ov-swatch{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(0,0,0,.3);flex-shrink:0}
+.ov-row.ov-loading{opacity:.55}
+#overlay-status{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:800;
   background:rgba(0,0,0,.72);color:#fff;font-size:11px;padding:4px 12px;border-radius:12px;
   display:none;pointer-events:none;white-space:nowrap}
-#mining-status.show{display:block}
+#overlay-status.show{display:block}
+/* legacy mining legend (hidden — replaced by overlay panel) */
+#mining-legend{display:none!important}
+#mining-status{display:none!important}
+.ml-row,.ml-dot{display:none}
 #map-toggle-bar{display:flex;align-items:center;justify-content:center;gap:8px;
   padding:10px 14px;background:var(--color-primary);border-top:none;
   cursor:pointer;user-select:none;flex-shrink:0;position:sticky;bottom:0;
@@ -811,7 +822,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   <button class="hdr-btn add" onclick="showAddModal()">＋ Add property</button>
   <button class="hdr-btn" id="token-btn" onclick="showTokenModal()"
     title="Sync settings — allows your votes and notes to be seen by other family members.">⚙ GitHub Token</button>
-  <button class="hdr-btn" id="mining-toggle-btn" onclick="toggleMiningLayer()" title="Toggle mining hazard overlay (mine shafts, adits, waste tips)">⛏ Mining</button>
+  <button class="hdr-btn" id="overlay-toggle-btn" onclick="toggleOverlayPanel()" title="Map overlays — flood, mining, planning, ecology">🗂 Overlays</button>
   <button class="hdr-btn" onclick="toggleKbdHelp()" title="Keyboard shortcuts" aria-label="Keyboard shortcuts help">❓</button>
 </div>
 
@@ -912,15 +923,40 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
       <div id="map"></div>
       <div id="route-info"><button id="route-close" onclick="clearRoute()" aria-label="Close route info">✕</button><div id="route-text"></div></div>
       <div id="mining-status"></div>
-      <div id="mining-legend">
-        <b>⛏ Mining hazards</b>
-        <div class="ml-row" data-mtype="shaft" onclick="toggleMiningHighlight('shaft')"><div class="ml-dot" style="background:#dc2626"></div>Mine shaft</div>
-        <div class="ml-row" data-mtype="adit" onclick="toggleMiningHighlight('adit')"><div class="ml-dot" style="background:#ea580c;border-radius:2px"></div>Mine adit</div>
-        <div class="ml-row" data-mtype="tip" onclick="toggleMiningHighlight('tip')"><div class="ml-dot" style="background:#7c3aed"></div>Waste tip (EA)</div>
-        <div class="ml-row" data-mtype="shallow" onclick="toggleMiningHighlight('shallow')"><div class="ml-dot" style="background:#fbbf24;border-radius:2px"></div>Shallow workings</div>
-        <div class="ml-row" data-mtype="risk" onclick="toggleMiningHighlight('risk')"><div class="ml-dot" style="background:#fca5a5;border-radius:2px;border-color:#991b1b"></div>Dev. risk area</div>
-        <div class="ml-row" data-mtype="coal" onclick="toggleMiningHighlight('coal')"><div class="ml-dot" style="background:#d97706;border-radius:0"></div>Coal reporting area</div>
-        <div style="font-size:9px;color:#888;margin-top:3px">Click to highlight</div>
+      <div id="mining-legend"></div>
+      <div id="overlay-status"></div>
+      <div id="overlay-panel">
+        <div id="overlay-panel-hdr">🗂 Map Overlays</div>
+
+        <div class="ov-group">
+          <div class="ov-group-label">⛏ Mining &amp; Ground Risk</div>
+          <label class="ov-row"><input type="checkbox" id="ov-mining" onchange="toggleOverlay('mining',this.checked)"><div class="ov-swatch" style="background:#dc2626"></div>Mine shafts &amp; adits</label>
+          <label class="ov-row"><input type="checkbox" id="ov-shallow" onchange="toggleOverlay('shallow',this.checked)"><div class="ov-swatch" style="background:#fbbf24;border-radius:2px"></div>Shallow workings</label>
+          <label class="ov-row"><input type="checkbox" id="ov-risk" onchange="toggleOverlay('risk',this.checked)"><div class="ov-swatch" style="background:#fca5a5;border-radius:2px;border-color:#991b1b"></div>Development risk area</label>
+          <label class="ov-row"><input type="checkbox" id="ov-landfill" onchange="toggleOverlay('landfill',this.checked)"><div class="ov-swatch" style="background:#78350f;border-radius:2px"></div>Historic landfill</label>
+          <label class="ov-row"><input type="checkbox" id="ov-landslide" onchange="toggleOverlay('landslide',this.checked)"><div class="ov-swatch" style="background:#92400e;border-radius:0"></div>Recorded landslides</label>
+        </div>
+
+        <div class="ov-group">
+          <div class="ov-group-label">🌊 Flood Risk</div>
+          <label class="ov-row"><input type="checkbox" id="ov-flood-rs" onchange="toggleOverlay('flood-rs',this.checked)"><div class="ov-swatch" style="background:#3b82f6;border-radius:2px"></div>Rivers &amp; sea</label>
+          <label class="ov-row"><input type="checkbox" id="ov-flood-sw" onchange="toggleOverlay('flood-sw',this.checked)"><div class="ov-swatch" style="background:#93c5fd;border-radius:2px"></div>Surface water</label>
+        </div>
+
+        <div class="ov-group">
+          <div class="ov-group-label">🌿 Ecology &amp; Amenity</div>
+          <label class="ov-row"><input type="checkbox" id="ov-sssi" onchange="toggleOverlay('sssi',this.checked)"><div class="ov-swatch" style="background:#16a34a;border-radius:2px"></div>SSSI</label>
+          <label class="ov-row"><input type="checkbox" id="ov-woodland" onchange="toggleOverlay('woodland',this.checked)"><div class="ov-swatch" style="background:#15803d;border-radius:0"></div>Ancient woodland</label>
+          <label class="ov-row"><input type="checkbox" id="ov-knotweed" onchange="toggleOverlay('knotweed',this.checked)"><div class="ov-swatch" style="background:#ef4444"></div>Japanese knotweed</label>
+        </div>
+
+        <div class="ov-group" style="padding-bottom:7px">
+          <div class="ov-group-label">🏛 Planning &amp; Heritage</div>
+          <label class="ov-row"><input type="checkbox" id="ov-listed" onchange="toggleOverlay('listed',this.checked)"><div class="ov-swatch" style="background:#7c3aed"></div>Listed buildings</label>
+          <label class="ov-row"><input type="checkbox" id="ov-sam" onchange="toggleOverlay('sam',this.checked)"><div class="ov-swatch" style="background:#5b21b6;border-radius:2px"></div>Scheduled monuments</label>
+          <label class="ov-row"><input type="checkbox" id="ov-coal-area" onchange="toggleOverlay('coal-area',this.checked)"><div class="ov-swatch" style="background:#d97706;border-radius:0"></div>Coal reporting area</label>
+          <label class="ov-row"><input type="checkbox" id="ov-tips" onchange="toggleOverlay('tips',this.checked)"><div class="ov-swatch" style="background:#7c3aed"></div>Waste tips (EA)</label>
+        </div>
       </div>
     </div>
   </div>
@@ -1109,15 +1145,52 @@ let activeF = {cluster:'all',annexe:'all',status:'all',caveat:'all', playroom:'a
 let showAllStatuses = false;
 let map = null, markers = {}, clusterGroup = null;
 
-// ── MINING OVERLAY STATE ──────────────────────────────────────────────────────
+// ── OVERLAY SYSTEM STATE ──────────────────────────────────────────────────────
+// Active overlays: set of layer ids currently shown
+const activeOverlays = new Set();
+// Leaflet layer groups keyed by overlay id
+const ovLayers = {};
+// Static GeoJSON data cache: filename → parsed GeoJSON
+const ovDataCache = {};
+// Live data cache per property ref, keyed by overlay id
+const ovLiveCache = {};
+// Overlay panel open state
+let overlayPanelOpen = false;
+
+// ── STATIC OVERLAY DEFINITIONS ────────────────────────────────────────────────
+// file: relative to repo root; null = live API query
+const OV_DEFS = {
+  // Mining group (live MRA queries)
+  'mining':     { label:'Mine shafts & adits', live:true, group:'mining' },
+  'shallow':    { label:'Shallow workings',    live:true, group:'mining' },
+  'risk':       { label:'Dev. risk area',      live:true, group:'mining' },
+  'coal-area':  { label:'Coal reporting area', live:true, group:'mining' },
+  'tips':       { label:'Waste tips (EA)',      live:true, group:'mining' },
+  // Ground risk (static + live)
+  'landfill':   { label:'Historic landfill',   file:'data/overlays/landfill.geojson',        style:{color:'#78350f',fillColor:'#b45309',fillOpacity:0.35,weight:1.5} },
+  'landslide':  { label:'Recorded landslides', live:true, group:'bgs' },
+  // Flood (static NRW)
+  'flood-rs':   { label:'Flood (rivers & sea)',  file:'data/overlays/flood_rivers_sea.geojson',   style:{color:'#1d4ed8',fillColor:'#3b82f6',fillOpacity:0.3,weight:1} },
+  'flood-sw':   { label:'Flood (surface water)', file:'data/overlays/flood_surface_water.geojson', style:{color:'#3b82f6',fillColor:'#93c5fd',fillOpacity:0.25,weight:1} },
+  // Ecology (static NRW)
+  'sssi':       { label:'SSSI',             file:'data/overlays/sssi.geojson',            style:{color:'#15803d',fillColor:'#4ade80',fillOpacity:0.2,weight:1.5} },
+  'woodland':   { label:'Ancient woodland', file:'data/overlays/ancient_woodland.geojson', style:{color:'#14532d',fillColor:'#16a34a',fillOpacity:0.4,weight:1} },
+  'knotweed':   { label:'Japanese knotweed', live:true, group:'gbif' },
+  // Heritage (static Cadw)
+  'listed':     { label:'Listed buildings',      file:'data/overlays/listed_buildings.geojson',    style:{color:'#5b21b6',fillColor:'#7c3aed',fillOpacity:0.6,weight:2} },
+  'sam':        { label:'Scheduled monuments',   file:'data/overlays/scheduled_monuments.geojson', style:{color:'#4c1d95',fillColor:'#5b21b6',fillOpacity:0.3,weight:1.5} },
+};
+
+// ── MINING OVERLAY STATE (legacy — still used internally) ─────────────────────
 let miningLayerActive = false;
 let miningLayers = { entries: null, tips: null, reportingAreas: null };
 // Cache: ref → {entries: [...], tips: [...], inCoalArea: bool}
 let miningCache = {};
-// BNG projection constants (WGS84 → OSGB36 approximate, good enough for bbox query)
 // We pass geometry in WGS84 and tell the API inSR=4326
 const MRA_BASE = 'https://map.bgs.ac.uk/arcgis/rest/services/CoalAuthority';
 const EA_TIPS_BASE = 'https://environment.data.gov.uk/arcgis/rest/services/EA/InventoryOfClosedMiningWasteFacilities/MapServer/0/query';
+const BGS_HAZARDS_BASE = 'https://map.bgs.ac.uk/arcgis/rest/services/GeoIndex_Onshore/hazards/MapServer';
+const GBIF_BASE = 'https://api.gbif.org/v1/occurrence/search';
 let lbImages = [], lbIndex = 0;
 let syncState = 'idle', lastFailedPush = null, syncSuccessTimer = null;
 let staticNotesSnapshot = null;
@@ -1447,6 +1520,218 @@ function addMarker(p) {
 
 // ── MINING OVERLAY ────────────────────────────────────────────────────────────
 
+// ── UNIFIED OVERLAY PANEL ─────────────────────────────────────────────────────
+
+function toggleOverlayPanel() {
+  overlayPanelOpen = !overlayPanelOpen;
+  document.getElementById('overlay-panel').classList.toggle('show', overlayPanelOpen);
+  document.getElementById('overlay-toggle-btn').classList.toggle('active', overlayPanelOpen);
+  if (overlayPanelOpen && !map) {
+    if (document.getElementById('app').classList.contains('map-hidden')) toggleMap();
+  }
+}
+
+async function toggleOverlay(id, on) {
+  if (!map && on) {
+    if (document.getElementById('app').classList.contains('map-hidden')) toggleMap();
+  }
+
+  // Handle mining group via existing system
+  const miningIds = new Set(['mining','shallow','risk','coal-area','tips']);
+  if (miningIds.has(id)) {
+    if (on) activeOverlays.add(id); else activeOverlays.delete(id);
+    // If any mining overlay is on, activate the full mining system
+    const anyMining = [...miningIds].some(m => activeOverlays.has(m));
+    if (anyMining !== miningLayerActive) {
+      miningLayerActive = anyMining;
+      if (anyMining) {
+        clearMiningLayers();
+        loadMiningForAllVisible();
+      } else {
+        miningHighlight = null;
+        clearMiningLayers();
+      }
+    } else if (anyMining) {
+      // Re-render with updated active set
+      clearMiningLayers();
+      miningCache = {};
+      loadMiningForAllVisible();
+    }
+    return;
+  }
+
+  if (on) {
+    activeOverlays.add(id);
+    await loadOverlay(id);
+  } else {
+    activeOverlays.delete(id);
+    if (ovLayers[id]) { ovLayers[id].clearLayers(); }
+  }
+}
+
+function setOverlayStatus(msg) {
+  const el = document.getElementById('overlay-status');
+  if (!el) return;
+  if (msg) { el.textContent = msg; el.classList.add('show'); }
+  else { el.classList.remove('show'); }
+}
+
+async function loadStaticGeoJSON(file) {
+  if (ovDataCache[file]) return ovDataCache[file];
+  try {
+    const r = await fetch(file);
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    const data = await r.json();
+    ovDataCache[file] = data;
+    return data;
+  } catch(e) {
+    console.warn(`Overlay: failed to load ${file}:`, e);
+    return null;
+  }
+}
+
+async function loadOverlay(id) {
+  if (!map) return;
+  const def = OV_DEFS[id];
+  if (!def) return;
+
+  if (!ovLayers[id]) {
+    ovLayers[id] = L.layerGroup().addTo(map);
+  }
+
+  if (def.file) {
+    // Static GeoJSON
+    setOverlayStatus(`Loading ${def.label}…`);
+    const data = await loadStaticGeoJSON(def.file);
+    setOverlayStatus(null);
+    if (!data || !activeOverlays.has(id)) return;
+    ovLayers[id].clearLayers();
+    const isPoint = data.features?.some(f => f.geometry?.type === 'Point');
+    if (isPoint) {
+      // Point features: circle markers
+      data.features.forEach(f => {
+        if (!f.geometry) return;
+        const [lng, lat] = f.geometry.coordinates;
+        const cm = L.circleMarker([lat, lng], {
+          radius: 7, ...def.style, fillOpacity: def.style.fillOpacity ?? 0.7
+        });
+        const p = f.properties || {};
+        const name = p.ListEntry || p.Name || p.SITE_NAME || p.name || p.NAME || '';
+        const grade = p.Grade || p.ListGrade || p.GRADE || '';
+        const type = p.TYPE || p.SiteType || '';
+        cm.bindTooltip(`<b>${def.label}</b>${name ? ': '+name : ''}${grade ? ' ('+grade+')' : ''}${type ? '<br>'+type : ''}`, {sticky:true});
+        ovLayers[id].addLayer(cm);
+      });
+    } else {
+      L.geoJSON(data, {
+        style: () => def.style,
+        onEachFeature: (f, layer) => {
+          const p = f.properties || {};
+          const name = p.SITE_NAME || p.Name || p.NAME || p.name || p.ListEntry || '';
+          const extra = p.SSSI_STATUS || p.WoodType || p.FLOOD_RISK || p.SiteType || p.StatusDescrip || '';
+          layer.bindTooltip(`<b>${def.label}</b>${name ? ': '+name : ''}${extra ? '<br>'+extra : ''}`, {sticky:true});
+        }
+      }).eachLayer(l => ovLayers[id].addLayer(l));
+    }
+  } else if (def.group === 'bgs') {
+    // BGS landslides: live query per visible property
+    await loadBGSForVisible(id);
+  } else if (def.group === 'gbif') {
+    // GBIF knotweed: live query per visible property
+    await loadGBIFForVisible(id);
+  }
+}
+
+async function loadBGSForVisible(id) {
+  if (!activeOverlays.has(id)) return;
+  if (!ovLayers[id]) ovLayers[id] = L.layerGroup().addTo(map);
+  const props = filtered.length ? filtered : properties;
+  setOverlayStatus('Loading landslide data…');
+  await Promise.allSettled(props.map(async p => {
+    const cacheKey = `${id}:${p.ref}`;
+    if (ovLiveCache[cacheKey]) {
+      renderBGSLandslides(ovLiveCache[cacheKey], id);
+      return;
+    }
+    const bbox = propBbox(p);
+    const geomParam = encodeURIComponent(bbox);
+    const url = `${BGS_HAZARDS_BASE}/2/query?where=1%3D1&geometry=${geomParam}&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&f=geojson&resultRecordCount=50`;
+    try {
+      const r = await fetch(url);
+      const data = await r.json();
+      const features = data.features || [];
+      ovLiveCache[cacheKey] = features;
+      if (activeOverlays.has(id)) renderBGSLandslides(features, id);
+    } catch(e) {}
+  }));
+  setOverlayStatus(null);
+}
+
+function renderBGSLandslides(features, id) {
+  if (!ovLayers[id]) return;
+  features.forEach(f => {
+    if (!f.geometry) return;
+    const [lng, lat] = f.geometry.coordinates;
+    const p = f.properties || {};
+    const type = p.MOVEMENTTYPE || p.movement_type || 'Landslide';
+    const date = p.DATE_OF_MOVEMENT || p.date || '';
+    const cm = L.circleMarker([lat, lng], {
+      radius: 8, color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.75
+    });
+    cm.bindTooltip(`<b>⚠ ${type}</b>${date ? '<br>'+date : ''}<br><small>BGS Recorded Landslides</small>`, {sticky:true});
+    ovLayers[id].addLayer(cm);
+  });
+}
+
+async function loadGBIFForVisible(id) {
+  if (!activeOverlays.has(id)) return;
+  if (!ovLayers[id]) ovLayers[id] = L.layerGroup().addTo(map);
+  const props = filtered.length ? filtered : properties;
+  setOverlayStatus('Loading knotweed data…');
+  await Promise.allSettled(props.map(async p => {
+    const cacheKey = `${id}:${p.ref}`;
+    if (ovLiveCache[cacheKey]) {
+      renderKnotweed(ovLiveCache[cacheKey], id);
+      return;
+    }
+    const r = 0.015; // ~1.5km radius
+    const url = `${GBIF_BASE}?taxonKey=2889173&decimalLatitude=${p.lat-r},${p.lat+r}&decimalLongitude=${p.lng-r},${p.lng+r}&limit=50`;
+    try {
+      const res = await fetch(url);
+      const data = await res.json();
+      const results = data.results || [];
+      ovLiveCache[cacheKey] = results;
+      if (activeOverlays.has(id)) renderKnotweed(results, id);
+    } catch(e) {}
+  }));
+  setOverlayStatus(null);
+}
+
+function renderKnotweed(results, id) {
+  if (!ovLayers[id]) return;
+  results.forEach(occ => {
+    if (!occ.decimalLatitude || !occ.decimalLongitude) return;
+    const cm = L.circleMarker([occ.decimalLatitude, occ.decimalLongitude], {
+      radius: 7, color: '#991b1b', weight: 2, fillColor: '#ef4444', fillOpacity: 0.75
+    });
+    const year = occ.year ? ` (${occ.year})` : '';
+    const recorder = occ.recordedBy ? `<br>Recorded by: ${occ.recordedBy}` : '';
+    cm.bindTooltip(`<b>🌿 Japanese Knotweed</b>${year}${recorder}<br><small>GBIF citizen science record</small>`, {sticky:true});
+    ovLayers[id].addLayer(cm);
+  });
+}
+
+// Re-load all active live overlays when filters change
+function refreshLiveOverlays() {
+  const liveIds = ['landslide','knotweed'];
+  liveIds.forEach(id => {
+    if (activeOverlays.has(id) && ovLayers[id]) {
+      ovLayers[id].clearLayers();
+      loadOverlay(id);
+    }
+  });
+}
+
 function toggleMiningLayer() {
   miningLayerActive = !miningLayerActive;
   const btn = document.getElementById('mining-toggle-btn');
@@ -1698,11 +1983,10 @@ async function fetchMiningForDetail(p) {
   return miningCache[p.ref] || { entries: [], tips: [], inCoalArea: false, shallowWorkings: [], riskAreas: [] };
 }
 
-function miningDetailHtml(data) {
+function miningDetailHtml(data, p) {
   if (!data) return '';
   const { entries, tips, inCoalArea, shallowWorkings, riskAreas } = data;
   const hasRisk = riskAreas && riskAreas.some(f => /high.?risk|development/i.test(f.properties?.LAYER_NAME || f.properties?.Name || ''));
-  if (!entries.length && !tips.length && !inCoalArea && !(shallowWorkings||[]).length && !hasRisk) return '';
 
   const shafts = entries.filter(f => !(f.properties?.TYPE||'').toLowerCase().includes('adit'));
   const adits  = entries.filter(f => (f.properties?.TYPE||'').toLowerCase().includes('adit'));
@@ -1711,14 +1995,56 @@ function miningDetailHtml(data) {
     return !t.includes('treat') && !t.includes('cap') && !t.includes('grout');
   });
 
-  let html = `<div class="ds"><h3>⛏ Mining hazards nearby</h3></div><div style="font-size:12px;line-height:1.7;padding:0 2px 10px">`;
-  if (inCoalArea) html += `<div style="color:#7F4F00;font-weight:600;margin-bottom:4px">⚠ Within Coal Mining Reporting Area — CON29M search recommended</div>`;
-  if (hasRisk) html += `<div style="color:#7f1d1d;font-weight:600;margin-bottom:4px">🚧 Within MRA development high risk area</div>`;
-  if ((shallowWorkings||[]).length) html += `<div>🟡 Overlaps past <b>shallow coal workings</b> area (subsidence risk)</div>`;
-  if (shafts.length) html += `<div>🔴 <b>${shafts.length}</b> mine shaft${shafts.length!==1?'s':''} within ~1.2km${untreatedShafts.length ? ` (${untreatedShafts.length} untreated/uncapped ⚠)` : ' (all treated/capped)'}</div>`;
-  if (adits.length) html += `<div>🟠 <b>${adits.length}</b> mine adit${adits.length!==1?'s':''} within ~1.2km</div>`;
-  if (tips.length) html += `<div>🟣 <b>${tips.length}</b> closed mining waste facilit${tips.length!==1?'ies':'y'} within ~1.2km (EA)</div>`;
-  html += `<div style="color:var(--color-muted);font-size:11px;margin-top:4px">Source: Mining Remediation Authority &amp; Environment Agency · OGL v3</div>`;
+  // Check static overlay data for proximity (simple lat/lng bbox ~1.2km)
+  function nearProp(feature) {
+    if (!p || !feature.geometry) return false;
+    const R = 0.013; // ~1.3km in degrees
+    const geo = feature.geometry;
+    if (geo.type === 'Point') {
+      const [lng, lat] = geo.coordinates;
+      return Math.abs(lat - p.lat) < R && Math.abs(lng - p.lng) < R;
+    }
+    // For polygons: rough bbox check on first coordinate ring
+    const coords = geo.type === 'Polygon' ? geo.coordinates[0] :
+                   geo.type === 'MultiPolygon' ? geo.coordinates[0][0] : [];
+    return coords.some(([lng, lat]) => Math.abs(lat - p.lat) < R && Math.abs(lng - p.lng) < R);
+  }
+
+  const rows = [];
+
+  // Mining
+  if (inCoalArea) rows.push(`<div style="color:#7F4F00;font-weight:600">⚠ Within Coal Mining Reporting Area — CON29M recommended</div>`);
+  if (hasRisk)    rows.push(`<div style="color:#7f1d1d;font-weight:600">🚧 MRA development high risk area</div>`);
+  if ((shallowWorkings||[]).length) rows.push(`<div>🟡 Past <b>shallow coal workings</b> (subsidence risk)</div>`);
+  if (shafts.length) rows.push(`<div>🔴 <b>${shafts.length}</b> mine shaft${shafts.length!==1?'s':''} within ~1.2km${untreatedShafts.length?` (${untreatedShafts.length} untreated ⚠)`:' (all capped)'}</div>`);
+  if (adits.length)  rows.push(`<div>🟠 <b>${adits.length}</b> mine adit${adits.length!==1?'s':''} within ~1.2km</div>`);
+  if (tips.length)   rows.push(`<div>🟣 <b>${tips.length}</b> closed mining waste facilit${tips.length!==1?'ies':'y'} (EA)</div>`);
+
+  // Static overlay checks (only if data is loaded)
+  const staticChecks = [
+    { file:'data/overlays/flood_rivers_sea.geojson',    icon:'🌊', label:'In <b>flood zone</b> (rivers &amp; sea)' },
+    { file:'data/overlays/flood_surface_water.geojson', icon:'💧', label:'In <b>surface water</b> flood zone' },
+    { file:'data/overlays/landfill.geojson',            icon:'🏭', label:'Near <b>historic landfill</b> site' },
+    { file:'data/overlays/sssi.geojson',                icon:'🌿', label:'Within or adjacent to <b>SSSI</b>' },
+    { file:'data/overlays/ancient_woodland.geojson',    icon:'🌳', label:'Adjacent to <b>ancient woodland</b>' },
+    { file:'data/overlays/listed_buildings.geojson',    icon:'🏛', label:'<b>Listed building</b> on site' },
+    { file:'data/overlays/scheduled_monuments.geojson', icon:'🏺', label:'<b>Scheduled monument</b> nearby' },
+  ];
+  staticChecks.forEach(({ file, icon, label }) => {
+    const data = ovDataCache[file];
+    if (!data) return; // not loaded yet — skip silently
+    const hit = (data.features || []).find(nearProp);
+    if (hit) {
+      const name = hit.properties?.SITE_NAME || hit.properties?.Name || hit.properties?.name || hit.properties?.ListEntry || '';
+      rows.push(`<div>${icon} ${label}${name ? ': ' + name : ''}</div>`);
+    }
+  });
+
+  if (!rows.length) return '';
+
+  let html = `<div class="ds"><h3>⚠ Site risk summary</h3></div><div style="font-size:12px;line-height:1.7;padding:0 2px 10px">`;
+  html += rows.join('');
+  html += `<div style="color:var(--color-muted);font-size:11px;margin-top:4px">MRA · EA · NRW · Cadw · BGS · OGL v3 — enable overlays for map view</div>`;
   html += `</div>`;
   return html;
 }
@@ -1866,6 +2192,8 @@ function applyFilters() {
     clearMiningLayers();
     loadMiningForAllVisible();
   }
+  // Refresh other live overlays
+  refreshLiveOverlays();
 }
 
 function renderSkeletonList() {
@@ -1991,7 +2319,7 @@ function selectProp(ref) {
   history.pushState({panel: ref}, '', '#' + ref);
   // Load mining detail asynchronously (always — so it's ready when mining btn pressed)
   fetchMiningForDetail(p).then(data => {
-    const html = miningDetailHtml(data);
+    const html = miningDetailHtml(data, p);
     ['sc','all'].forEach(slot => {
       const el = document.getElementById(`mining-detail-${slot}-${ref}`);
       if (el) el.innerHTML = html;
