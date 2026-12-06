@@ -450,6 +450,23 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   color:var(--color-primary);padding:4px 10px;border-radius:4px;cursor:pointer;margin-right:6px;
   margin-bottom:6px}
 .journey-route-btn:hover{background:#e0eaf8}
+.comps-table{width:100%;border-collapse:collapse;font-size:var(--text-sm);margin-top:8px}
+.comps-table th{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.04em;color:var(--color-muted);
+  font-weight:600;padding:4px 6px;border-bottom:2px solid var(--color-border);text-align:left;white-space:nowrap}
+.comps-table td{padding:5px 6px;border-bottom:1px solid var(--color-border);vertical-align:top}
+.comps-table tr:last-child td{border-bottom:none}
+.comps-table tr:hover td{background:var(--color-primary-bg)}
+.comps-price{font-weight:700;white-space:nowrap}
+.comps-price.above{color:var(--color-danger)}
+.comps-price.below{color:var(--color-success)}
+.comps-price.close{color:var(--color-text)}
+.comps-addr{color:var(--color-text)}
+.comps-meta{font-size:var(--text-xs);color:var(--color-muted);white-space:nowrap}
+.comps-type{display:inline-block;padding:1px 5px;border-radius:3px;font-size:var(--text-xs);
+  font-weight:600;background:var(--color-surface);border:1px solid var(--color-border)}
+.comps-summary{font-size:var(--text-sm);color:var(--color-muted);margin-bottom:10px}
+.comps-asking{font-size:var(--text-sm);margin-bottom:4px}
+.comps-asking strong{color:var(--color-primary)}
 .journey-route-btn.active{background:var(--color-primary);color:#fff}
 /* HOME ED */
 .he-rating{display:inline-block;padding:3px 10px;border-radius:10px;font-size:var(--text-sm);
@@ -1139,7 +1156,7 @@ const PROPS_PATH = 'data/properties.json', NOTES_PATH = 'data/notes.json';
 const PHOTOS_DIR = 'data/photos';
 
 // ── STATE ─────────────────────────────────────────────────────────────────────
-let properties = [], notes = {notes:{},visits:{},photos:{}}, scorecards = {}, votes = {};
+let properties = [], notes = {notes:{},visits:{},photos:{}}, scorecards = {}, votes = {}, soldComps = {};
 let filtered = [], selected = null, currentSort = 'rank';
 let activeF = {cluster:'all',annexe:'all',status:'all',caveat:'all', playroom:'all', solar:'all' };
 let showAllStatuses = false;
@@ -1257,6 +1274,7 @@ async function init() {
   loadClusters();
   try { const sc = await fetch('data/scorecards.json'); const scb = await sc.arrayBuffer(); scorecards = JSON.parse(new TextDecoder('utf-8').decode(scb)); } catch(e) {}
   try { const vr = await fetch('data/votes.json'); const vrb = await vr.arrayBuffer(); votes = JSON.parse(new TextDecoder('utf-8').decode(vrb)); } catch(e) { votes = {}; }
+  try { const cr = await fetch('data/sold_comps.json'); const crb = await cr.arrayBuffer(); soldComps = JSON.parse(new TextDecoder('utf-8').decode(crb)); } catch(e) { soldComps = {}; }
   try {
     const r = await fetch('data/properties.json');
     if (!r.ok) throw new Error('HTTP '+r.status);
@@ -2471,6 +2489,7 @@ function renderDetail(p) {
       <button class="detail-tab" data-tab="dt-neighbourhood-${p.ref}" data-label="🏘 Area" onclick="switchDetailTab(this,'dt-neighbourhood-${p.ref}')">🏘 Area</button>
       <button class="detail-tab" data-tab="dt-notes-${p.ref}" data-label="Notes" onclick="switchDetailTab(this,'dt-notes-${p.ref}')">Notes</button>
       <button class="detail-tab" data-tab="dt-actions-${p.ref}" data-label="Actions" onclick="switchDetailTab(this,'dt-actions-${p.ref}')">Actions</button>
+      <button class="detail-tab" data-tab="dt-comps-${p.ref}" data-label="£ Comps" onclick="switchDetailTab(this,'dt-comps-${p.ref}')">£ Comps</button>
       <button class="detail-tab" data-tab="dt-all-${p.ref}" data-label="All" onclick="switchDetailTab(this,'dt-all-${p.ref}')">All</button>
       <!-- Overflow hamburger (shown by JS when tabs don't fit) -->
       <div class="detail-tabs-overflow" id="dto-${p.ref}">
@@ -2660,6 +2679,11 @@ function renderDetail(p) {
       </div>
 
       </div><!-- /dt-actions -->
+
+      <div id="dt-comps-${p.ref}" class="detail-section" style="display:none">
+        ${renderComps(p.ref)}
+      </div><!-- /dt-comps -->
+
       <div id="dt-all-${p.ref}" class="detail-section" style="display:none">
 
       <!-- ALL: Overview -->
@@ -2697,6 +2721,10 @@ function renderDetail(p) {
       <!-- ALL: Journeys + Home Ed -->
       ${renderJourneys(p)}
       ${renderHomeEd(p)}
+
+      <!-- ALL: Sold Comps -->
+      <div class="ds"><h3>£ Sold Comparables</h3></div>
+      ${renderComps(p.ref)}
 
       </div><!-- /dt-all -->
     </div>`;
@@ -3105,6 +3133,46 @@ async function pushVotesFile(message) {
 // ── JOURNEY TIMES ─────────────────────────────────────────────────────────────
 function journeyClass(mins, good, ok) {
   return mins <= good ? 'best' : mins <= ok ? 'ok' : 'slow';
+}
+
+function renderComps(ref) {
+  const data = soldComps[ref];
+  if (!data || !data.comps) return `<div class="detail-body"><p class="comps-summary">No comparable sales data available. Run <code>scripts/fetch_sold_comps.py</code> to fetch.</p></div>`;
+  const asking = data.asking_price;
+  const comps = data.comps;
+  const typeLabel = {D:'Detached',S:'Semi-det',T:'Terraced',F:'Flat',O:'Other'};
+  const pct = (c) => Math.round((c.price - asking) / asking * 100);
+  const priceClass = (c) => { const d = pct(c); return d > 10 ? 'above' : d < -10 ? 'below' : 'close'; };
+  const pctStr = (c) => { const d = pct(c); return (d >= 0 ? '+' : '') + d + '%'; };
+  const tenureLabel = {F:'Freehold',L:'Leasehold'};
+
+  const rows = comps.map(c => `
+    <tr>
+      <td class="comps-price ${priceClass(c)}">£${c.price.toLocaleString()}<br><span style="font-size:10px;font-weight:400">${pctStr(c)}</span></td>
+      <td><div class="comps-addr">${c.address.toLowerCase().replace(/\b\w/g,l=>l.toUpperCase())}</div>
+          <div style="font-size:11px;color:var(--color-muted)">${c.postcode}</div></td>
+      <td class="comps-meta">${c.date.slice(0,7)}</td>
+      <td><span class="comps-type">${typeLabel[c.prop_type]||c.prop_type}</span></td>
+      <td class="comps-meta">${tenureLabel[c.tenure]||c.tenure}</td>
+    </tr>`).join('');
+
+  const avg = comps.length ? Math.round(comps.reduce((s,c)=>s+c.price,0)/comps.length) : 0;
+  const avgDiff = avg ? Math.round((asking - avg) / avg * 100) : 0;
+  const avgStr = avgDiff >= 0 ? `${avgDiff}% above` : `${Math.abs(avgDiff)}% below`;
+
+  return `<div class="detail-body">
+    <div class="comps-asking">Asking price: <strong>£${asking.toLocaleString()}</strong></div>
+    <div class="comps-summary">${comps.length} comparable sales within ±45% · ${data.years_back} years · district ${data.postcode?.split(' ')[0]}
+      ${avg ? ` · avg comp £${avg.toLocaleString()} (asking is <strong>${avgStr}</strong> avg)` : ''}
+    </div>
+    <table class="comps-table">
+      <thead><tr>
+        <th>Price</th><th>Address</th><th>Date</th><th>Type</th><th>Tenure</th>
+      </tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div style="font-size:11px;color:var(--color-muted);margin-top:8px">Source: HM Land Registry Price Paid Data · Fetched ${data.fetched}</div>
+  </div>`;
 }
 
 function renderJourneys(p) {
