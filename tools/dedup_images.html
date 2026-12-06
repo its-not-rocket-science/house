@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Image Deduplication Tool</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --surface2: #334155;
+    --border: #475569;
+    --text: #e2e8f0;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --danger: #f87171;
+    --success: #4ade80;
+    --warn: #fbbf24;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; min-height: 100vh; }
+
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; display: flex; align-items: center; gap: 1rem; }
+  header h1 { font-size: 1.1rem; font-weight: 600; }
+  header .subtitle { color: var(--muted); font-size: 0.85rem; }
+  .header-right { margin-left: auto; display: flex; gap: 0.5rem; align-items: center; }
+
+  .btn { padding: 0.4rem 0.9rem; border-radius: 6px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); font-size: 0.85rem; cursor: pointer; transition: background 0.15s; }
+  .btn:hover { background: var(--border); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #0f172a; font-weight: 600; }
+  .btn.primary:hover { background: #7dd3fc; }
+  .btn.danger { background: #7f1d1d; border-color: var(--danger); color: var(--danger); }
+  .btn.danger:hover { background: #991b1b; }
+  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+  .toolbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.6rem 1.5rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .toolbar label { font-size: 0.8rem; color: var(--muted); }
+  .toolbar input[type=text] { background: var(--bg); border: 1px solid var(--border); color: var(--text); border-radius: 4px; padding: 0.3rem 0.6rem; font-size: 0.85rem; width: 220px; }
+  .toolbar input[type=text]:focus { outline: none; border-color: var(--accent); }
+  .count-badge { font-size: 0.8rem; color: var(--muted); margin-left: auto; }
+
+  .layout { display: flex; height: calc(100vh - 112px); }
+
+  /* LEFT PANEL: all property cards */
+  .panel-left { width: 340px; min-width: 220px; border-right: 1px solid var(--border); overflow-y: auto; flex-shrink: 0; }
+  .panel-left .section-title { padding: 0.6rem 1rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 2; }
+
+  .prop-row { padding: 0.5rem 1rem; border-bottom: 1px solid #1e293b; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: background 0.1s; user-select: none; }
+  .prop-row:hover { background: var(--surface); }
+  .prop-row.selected-keep { background: #0c4a6e; border-left: 3px solid var(--accent); }
+  .prop-row.selected-remove { background: #450a0a; border-left: 3px solid var(--danger); }
+  .prop-row.is-dup { opacity: 0.4; }
+  .prop-row .ref { font-size: 0.7rem; color: var(--muted); font-family: monospace; }
+  .prop-row .name { font-size: 0.82rem; font-weight: 500; line-height: 1.3; }
+  .prop-row .meta { font-size: 0.72rem; color: var(--muted); }
+  .prop-row .thumb { width: 44px; height: 36px; object-fit: cover; border-radius: 3px; flex-shrink: 0; background: var(--surface2); }
+  .prop-row .thumb-ph { width: 44px; height: 36px; border-radius: 3px; flex-shrink: 0; background: var(--surface2); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; color: var(--muted); }
+  .prop-row .pill { font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 10px; background: var(--surface2); color: var(--muted); flex-shrink: 0; }
+  .prop-row .pill.keep-pill { background: #0c4a6e; color: var(--accent); }
+  .prop-row .pill.dup-pill { background: #450a0a; color: var(--danger); }
+
+  /* RIGHT PANEL: detail / comparison */
+  .panel-right { flex: 1; overflow-y: auto; padding: 1rem 1.5rem; }
+
+  .empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 0.75rem; color: var(--muted); text-align: center; }
+  .empty-state .icon { font-size: 2.5rem; }
+
+  /* comparison view */
+  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .compare-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
+  .compare-card.card-keep { border-color: var(--accent); }
+  .compare-card.card-remove { border-color: var(--danger); }
+  .compare-card .card-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; }
+  .card-keep .card-label { color: var(--accent); }
+  .card-remove .card-label { color: var(--danger); }
+  .compare-card h3 { font-size: 0.9rem; margin-bottom: 0.25rem; }
+  .compare-card .ref-mono { font-family: monospace; font-size: 0.75rem; color: var(--muted); margin-bottom: 0.75rem; }
+  .img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 4px; margin-top: 0.5rem; }
+  .img-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 3px; cursor: pointer; transition: opacity 0.15s; }
+  .img-grid img:hover { opacity: 0.85; }
+  .fp-list { margin-top: 0.5rem; display: flex; flex-direction: column; gap: 4px; }
+  .fp-list img { width: 100%; border-radius: 3px; border: 1px solid var(--border); }
+  .section-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0.75rem 0 0.25rem; }
+  .no-images { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+
+  .action-bar { margin-top: 1.5rem; padding: 1rem; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
+  .action-bar p { font-size: 0.85rem; flex: 1; min-width: 200px; }
+
+  /* Dup list */
+  .dup-section { margin-top: 2rem; }
+  .dup-section h2 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--warn); }
+  .dup-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
+  .dup-table th { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); color: var(--muted); font-weight: 500; }
+  .dup-table td { padding: 0.4rem 0.6rem; border-bottom: 1px solid #1e293b; }
+  .dup-table .mono { font-family: monospace; font-size: 0.75rem; color: var(--muted); }
+  .dup-table .del-btn { padding: 0.2rem 0.5rem; font-size: 0.75rem; }
+
+  /* Modal / lightbox */
+  .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100; align-items: center; justify-content: center; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 92vw; max-height: 90vh; object-fit: contain; border-radius: 4px; }
+  .lightbox-close { position: fixed; top: 1rem; right: 1.5rem; font-size: 2rem; color: white; cursor: pointer; opacity: 0.7; }
+  .lightbox-close:hover { opacity: 1; }
+
+  /* Toast */
+  .toast { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.2rem; font-size: 0.85rem; opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 200; }
+  .toast.show { opacity: 1; }
+
+  .instructions { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; font-size: 0.82rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; }
+  .instructions strong { color: var(--text); }
+
+  @media (max-width: 700px) {
+    .compare-grid { grid-template-columns: 1fr; }
+    .panel-left { width: 240px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>🗂 Image Deduplication Tool</h1>
+    <div class="subtitle">Mark duplicate property listings and export a cleanup map</div>
+  </div>
+  <div class="header-right">
+    <span id="dupCount" style="font-size:0.82rem;color:var(--warn);"></span>
+    <button class="btn primary" id="exportBtn" disabled onclick="exportMap()">Export dedup map</button>
+  </div>
+</header>
+
+<div class="toolbar">
+  <label>Filter: <input type="text" id="filterInput" placeholder="Search name or ref…" oninput="renderList()"></label>
+  <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;">
+    <input type="checkbox" id="hideEmpty" onchange="renderList()"> Hide empty (no images)
+  </label>
+  <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;">
+    <input type="checkbox" id="hideMarked" onchange="renderList()"> Hide already-marked
+  </label>
+  <span class="count-badge" id="countBadge"></span>
+</div>
+
+<div class="layout">
+  <div class="panel-left" id="propList">
+    <div class="section-title">Properties</div>
+  </div>
+  <div class="panel-right" id="mainPanel">
+    <div class="empty-state">
+      <div class="icon">🖼</div>
+      <div>Select a property from the left to compare images</div>
+      <div style="font-size:0.8rem;max-width:320px;">Click a row to select it as the <span style="color:var(--accent)">canonical (keep)</span> entry, then click another to designate it as a <span style="color:var(--danger)">duplicate (remove)</span>.</div>
+    </div>
+  </div>
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <div class="lightbox-close" onclick="closeLightbox()">✕</div>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+// ── State ──────────────────────────────────────────────────────────────────
+let manifest = {};         // { ref: { name, photos, floorplans } }
+let propEntries = [];      // [ { ref, name, photos, floorplans } ]
+let keepRef = null;        // currently selected "canonical" ref
+let removeRef = null;      // currently selected "duplicate" ref
+let dupMap = {};           // { removeRef: keepRef }  — the output
+
+// ── Boot ───────────────────────────────────────────────────────────────────
+(async function init() {
+  // Try to load manifest.json relative to this file (served from tools/)
+  // Also try one level up (if opened directly from repo root)
+  const paths = ['../data/images/manifest.json', 'data/images/manifest.json'];
+  let loaded = false;
+  for (const p of paths) {
+    try {
+      const r = await fetch(p);
+      if (r.ok) { manifest = await r.json(); loaded = true; break; }
+    } catch {}
+  }
+  if (!loaded) {
+    document.getElementById('mainPanel').innerHTML = `
+      <div class="empty-state">
+        <div class="icon">⚠️</div>
+        <div style="color:var(--danger)">Could not load manifest.json</div>
+        <div style="font-size:0.8rem;max-width:380px;line-height:1.6">
+          This tool must be served over HTTP (not opened as file://).<br>
+          Run: <code style="background:var(--surface2);padding:0.1rem 0.4rem;border-radius:3px;">python -m http.server 8080</code>
+          from the repo root, then open <code>http://localhost:8080/tools/dedup_images.html</code>
+        </div>
+      </div>`;
+    return;
+  }
+
+  propEntries = Object.entries(manifest).map(([ref, v]) => ({
+    ref, name: v.name || ref, photos: v.photos || [], floorplans: v.floorplans || []
+  })).sort((a, b) => a.name.localeCompare(b.name));
+
+  renderList();
+  showInstructions();
+})();
+
+// ── List rendering ─────────────────────────────────────────────────────────
+function renderList() {
+  const filter = document.getElementById('filterInput').value.toLowerCase();
+  const hideEmpty = document.getElementById('hideEmpty').checked;
+  const hideMarked = document.getElementById('hideMarked').checked;
+
+  const marked = new Set([...Object.keys(dupMap), ...Object.values(dupMap)]);
+
+  const filtered = propEntries.filter(e => {
+    if (filter && !e.name.toLowerCase().includes(filter) && !e.ref.includes(filter)) return false;
+    if (hideEmpty && e.photos.length === 0 && e.floorplans.length === 0) return false;
+    if (hideMarked && marked.has(e.ref)) return false;
+    return true;
+  });
+
+  document.getElementById('countBadge').textContent = `${filtered.length} / ${propEntries.length} entries`;
+
+  const list = document.getElementById('propList');
+  // Keep section title
+  list.innerHTML = '<div class="section-title">Properties</div>';
+
+  for (const e of filtered) {
+    const isKeep = e.ref === keepRef;
+    const isRemove = e.ref === removeRef;
+    const isDupRemove = dupMap[e.ref] !== undefined;
+    const isDupKeep = Object.values(dupMap).includes(e.ref);
+
+    const row = document.createElement('div');
+    row.className = 'prop-row' +
+      (isKeep ? ' selected-keep' : '') +
+      (isRemove ? ' selected-remove' : '') +
+      (isDupRemove ? ' is-dup' : '');
+    row.dataset.ref = e.ref;
+
+    let pill = '';
+    if (isDupRemove) pill = `<span class="pill dup-pill">dup→${dupMap[e.ref].slice(-6)}</span>`;
+    else if (isDupKeep) pill = `<span class="pill keep-pill">canonical</span>`;
+    else if (isKeep) pill = `<span class="pill keep-pill">KEEP</span>`;
+    else if (isRemove) pill = `<span class="pill dup-pill">REMOVE</span>`;
+
+    // First photo thumbnail
+    let thumbHtml = '';
+    if (e.photos.length > 0) {
+      thumbHtml = `<img class="thumb" src="../${e.photos[0]}" onerror="this.style.display='none'" alt="">`;
+    } else {
+      thumbHtml = `<div class="thumb-ph">${e.photos.length === 0 ? '—' : ''}</div>`;
+    }
+
+    row.innerHTML = `
+      ${thumbHtml}
+      <div style="flex:1;min-width:0">
+        <div class="name">${escHtml(e.name)}</div>
+        <div class="ref">${e.ref}</div>
+        <div class="meta">${e.photos.length} 📷 ${e.floorplans.length} 📐</div>
+      </div>
+      ${pill}`;
+
+    row.onclick = () => selectEntry(e.ref);
+    list.appendChild(row);
+  }
+
+  updateDupCount();
+}
+
+// ── Selection logic ─────────────────────────────────────────────────────────
+function selectEntry(ref) {
+  if (keepRef === null || (keepRef !== null && removeRef !== null)) {
+    // Start fresh: this becomes the KEEP entry
+    keepRef = ref;
+    removeRef = null;
+    renderList();
+    renderDetail();
+    return;
+  }
+  if (ref === keepRef) {
+    // Deselect
+    keepRef = null;
+    removeRef = null;
+    renderList();
+    showInstructions();
+    return;
+  }
+  // Second click = REMOVE (duplicate)
+  removeRef = ref;
+  renderList();
+  renderDetail();
+}
+
+// ── Detail panel ────────────────────────────────────────────────────────────
+function showInstructions() {
+  document.getElementById('mainPanel').innerHTML = `
+    <div class="instructions">
+      <strong>How to use:</strong><br>
+      1. Click a property in the left panel to select it as the <span style="color:var(--accent)">canonical (keep)</span> entry — the one whose images you want to keep.<br>
+      2. Click a second property to mark it as the <span style="color:var(--danger)">duplicate (remove)</span> — its image folder will be deleted.<br>
+      3. Review the images side-by-side, then click <strong>Mark as duplicate</strong> to record it.<br>
+      4. When all duplicates are marked, click <strong>Export dedup map</strong> and save the JSON file.<br>
+      5. Run <code style="background:var(--surface2);padding:0.1rem 0.4rem;border-radius:3px;">python scripts/dedupe_images.py dedup_map.json</code> to delete duplicate files and clean manifest.json.<br><br>
+      <strong>Tip:</strong> Enable "Hide empty" to focus on entries that actually have images to compare.
+    </div>
+    <div class="empty-state" style="height:auto;padding:2rem 0">
+      <div class="icon">👆</div>
+      <div>Select a property from the left panel to begin</div>
+    </div>`;
+}
+
+function renderDetail() {
+  const panel = document.getElementById('mainPanel');
+  const keepEntry = propEntries.find(e => e.ref === keepRef);
+  const removeEntry = removeRef ? propEntries.find(e => e.ref === removeRef) : null;
+
+  if (!keepEntry) { showInstructions(); return; }
+
+  let html = '';
+
+  if (!removeEntry) {
+    // Single selection
+    html = `
+      <div class="instructions" style="margin-bottom:1rem">
+        <strong style="color:var(--accent)">KEEP selected:</strong> ${escHtml(keepEntry.name)} (${keepEntry.ref})<br>
+        Now click a second property in the left panel to mark it as a duplicate of this one.
+      </div>
+      <div>${renderCard(keepEntry, 'keep')}</div>`;
+  } else {
+    // Both selected — show comparison
+    html = `
+      <div class="compare-grid">
+        ${renderCard(keepEntry, 'keep')}
+        ${renderCard(removeEntry, 'remove')}
+      </div>
+      <div class="action-bar">
+        <p>Mark <strong style="color:var(--danger)">${escHtml(removeEntry.name)}</strong> as a duplicate of <strong style="color:var(--accent)">${escHtml(keepEntry.name)}</strong>? Its image folder will be deleted by the cleanup script.</p>
+        <button class="btn danger" onclick="markDuplicate()">✓ Mark as duplicate</button>
+        <button class="btn" onclick="swapKeepRemove()">⇄ Swap keep/remove</button>
+        <button class="btn" onclick="clearSelection()">✕ Clear</button>
+      </div>`;
+  }
+
+  // Show current dup list at bottom if any
+  if (Object.keys(dupMap).length > 0) {
+    html += renderDupList();
+  }
+
+  panel.innerHTML = html;
+
+  // Lazy-load thumbnails after render
+  panel.querySelectorAll('img[data-src]').forEach(img => {
+    img.src = img.dataset.src;
+    img.removeAttribute('data-src');
+  });
+}
+
+function renderCard(entry, role) {
+  const label = role === 'keep' ? '✅ KEEP (canonical)' : '🗑 REMOVE (duplicate)';
+  const cls = role === 'keep' ? 'card-keep' : 'card-remove';
+
+  let photosHtml = '';
+  if (entry.photos.length > 0) {
+    photosHtml = `<div class="section-label">Photos (${entry.photos.length})</div><div class="img-grid">` +
+      entry.photos.map(p => `<img src="../${p}" loading="lazy" alt="" onclick="openLightbox('../${p}')" onerror="this.style.opacity='0.3'">`).join('') +
+      `</div>`;
+  } else {
+    photosHtml = `<div class="section-label">Photos</div><div class="no-images">No photos</div>`;
+  }
+
+  let fpsHtml = '';
+  if (entry.floorplans.length > 0) {
+    fpsHtml = `<div class="section-label">Floorplans (${entry.floorplans.length})</div><div class="fp-list">` +
+      entry.floorplans.map(p => `<img src="../${p}" loading="lazy" alt="" onclick="openLightbox('../${p}')" onerror="this.style.opacity='0.3'">`).join('') +
+      `</div>`;
+  } else {
+    fpsHtml = `<div class="section-label">Floorplans</div><div class="no-images">No floorplans</div>`;
+  }
+
+  return `
+    <div class="compare-card ${cls}">
+      <div class="card-label">${label}</div>
+      <h3>${escHtml(entry.name)}</h3>
+      <div class="ref-mono">${entry.ref}</div>
+      ${photosHtml}
+      ${fpsHtml}
+    </div>`;
+}
+
+function renderDupList() {
+  const rows = Object.entries(dupMap).map(([removeRef, keepRef]) => {
+    const rem = propEntries.find(e => e.ref === removeRef);
+    const kp  = propEntries.find(e => e.ref === keepRef);
+    return `<tr>
+      <td><span class="mono">${removeRef}</span><br>${escHtml(rem ? rem.name : '?')}</td>
+      <td>→</td>
+      <td><span class="mono">${keepRef}</span><br>${escHtml(kp ? kp.name : '?')}</td>
+      <td><button class="btn del-btn" onclick="removeDup('${removeRef}')">✕</button></td>
+    </tr>`;
+  }).join('');
+
+  return `
+    <div class="dup-section">
+      <h2>⚠ Marked duplicates (${Object.keys(dupMap).length})</h2>
+      <table class="dup-table">
+        <thead><tr><th>Remove (duplicate)</th><th></th><th>Keep (canonical)</th><th></th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+    </div>`;
+}
+
+// ── Actions ─────────────────────────────────────────────────────────────────
+function markDuplicate() {
+  if (!keepRef || !removeRef) return;
+  dupMap[removeRef] = keepRef;
+  toast(`Marked ${removeRef} as duplicate of ${keepRef}`);
+  keepRef = null;
+  removeRef = null;
+  renderList();
+  document.getElementById('mainPanel').innerHTML = renderDupList();
+  document.getElementById('exportBtn').disabled = false;
+  updateDupCount();
+}
+
+function swapKeepRemove() {
+  [keepRef, removeRef] = [removeRef, keepRef];
+  renderList();
+  renderDetail();
+}
+
+function clearSelection() {
+  keepRef = null;
+  removeRef = null;
+  renderList();
+  showInstructions();
+}
+
+function removeDup(ref) {
+  delete dupMap[ref];
+  if (Object.keys(dupMap).length === 0) document.getElementById('exportBtn').disabled = true;
+  renderList();
+  renderDetail();
+  updateDupCount();
+}
+
+function updateDupCount() {
+  const n = Object.keys(dupMap).length;
+  document.getElementById('dupCount').textContent = n > 0 ? `${n} dup${n===1?'':'s'} marked` : '';
+}
+
+function exportMap() {
+  const data = JSON.stringify(dupMap, null, 2);
+  const blob = new Blob([data], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'dedup_map.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  toast(`Exported dedup_map.json (${Object.keys(dupMap).length} entries)`);
+}
+
+// ── Lightbox ─────────────────────────────────────────────────────────────────
+function openLightbox(src) {
+  document.getElementById('lightboxImg').src = src;
+  document.getElementById('lightbox').classList.add('open');
+}
+function closeLightbox() {
+  document.getElementById('lightbox').classList.remove('open');
+}
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+function escHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+}
+</script>
+</body>
+</html>

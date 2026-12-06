@@ -1,111 +1,131 @@
+#!/usr/bin/env python3
 """
-Deduplicates photos in data/images/ by content hash.
-Run from the repo root:
-    python scripts/dedupe_images.py
+dedupe_images.py — Remove duplicate image folders and clean manifest.json
 
-What it does:
-  1. For each property's image folder, hashes every file (MD5)
-  2. Keeps the FIRST occurrence of each unique image, deletes the rest
-  3. Rebuilds manifest.json with only the unique files, in correct order
-  4. Prints a summary of how many files were removed
+Usage:
+    python scripts/dedupe_images.py dedup_map.json [--dry-run]
 
-Safe to run multiple times (idempotent).
+The dedup_map.json file is produced by tools/dedup_images.html.
+It maps  { "removeRef": "keepRef", ... }
+
+For each entry:
+  - Deletes the image folder at data/images/{removeRef}/ (if it exists)
+  - Removes the {removeRef} entry from data/images/manifest.json
+
+Pass --dry-run to preview changes without touching any files.
 """
 
-import hashlib, json, os, sys
+import json
+import shutil
+import sys
 from pathlib import Path
 
-def find_repo_root():
-    for c in [Path(__file__).parent, Path(__file__).parent.parent, Path.cwd(), Path.cwd().parent]:
-        if (c / "data" / "properties.json").exists():
-            return c
-    print("ERROR: Could not find repo root (looking for data/properties.json)")
-    sys.exit(1)
+MANIFEST_PATH = Path("data/images/manifest.json")
+IMAGES_DIR    = Path("data/images")
 
-REPO      = find_repo_root()
-IMG_DIR   = REPO / "data" / "images"
-MANIFEST  = IMG_DIR / "manifest.json"
-PROPS     = json.loads((REPO / "data" / "properties.json").read_text(encoding="utf-8"))
 
-def md5(path):
-    h = hashlib.md5()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(65536), b""):
-            h.update(chunk)
-    return h.hexdigest()
+def load_json(path):
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
 
-manifest = json.loads(MANIFEST.read_text(encoding="utf-8")) if MANIFEST.exists() else {}
-prop_names = {p["ref"]: p["name"] for p in PROPS}
 
-total_before = total_after = total_deleted = 0
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
 
-for ref_dir in sorted(IMG_DIR.iterdir()):
-    if not ref_dir.is_dir() or ref_dir.name.startswith("_"):
-        continue
-    ref = ref_dir.name
 
-    # Collect all image files
-    all_files = sorted(
-        [f for f in ref_dir.iterdir()
-         if f.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")],
-        key=lambda f: f.name
-    )
-    if not all_files:
-        continue
+def main():
+    args = sys.argv[1:]
+    if not args or args[0] in ("-h", "--help"):
+        print(__doc__)
+        sys.exit(0)
 
-    total_before += len(all_files)
+    map_file = Path(args[0])
+    dry_run  = "--dry-run" in args
 
-    # Hash every file and build dedup map
-    seen_hashes = {}   # hash -> first Path that had it
-    unique_photos    = []
-    unique_floorplans = []
-    deleted = []
+    if not map_file.exists():
+        print(f"ERROR: dedup map not found: {map_file}")
+        sys.exit(1)
 
-    for f in all_files:
-        try:
-            h = md5(f)
-        except Exception as e:
-            print(f"  Warning: could not hash {f}: {e}")
+    if not MANIFEST_PATH.exists():
+        print(f"ERROR: manifest not found: {MANIFEST_PATH}")
+        sys.exit(1)
+
+    dedup_map = load_json(map_file)
+    manifest  = load_json(MANIFEST_PATH)
+
+    if not isinstance(dedup_map, dict) or not dedup_map:
+        print("ERROR: dedup map is empty or malformed (expected a JSON object)")
+        sys.exit(1)
+
+    print(f"Dedup map: {len(dedup_map)} entr{'y' if len(dedup_map)==1 else 'ies'}")
+    if dry_run:
+        print("── DRY RUN (no files will be changed) ──")
+    print()
+
+    deleted_folders = 0
+    removed_manifest = 0
+    skipped = 0
+
+    for remove_ref, keep_ref in dedup_map.items():
+        remove_ref = str(remove_ref)
+        keep_ref   = str(keep_ref)
+
+        keep_name   = manifest.get(keep_ref,   {}).get("name", keep_ref)
+        remove_name = manifest.get(remove_ref, {}).get("name", remove_ref)
+
+        print(f"  DUPLICATE: {remove_ref}  ({remove_name})")
+        print(f"  CANONICAL: {keep_ref}  ({keep_name})")
+
+        # Validate keep_ref exists in manifest
+        if keep_ref not in manifest:
+            print(f"  ⚠  WARNING: keep ref '{keep_ref}' not found in manifest — skipping\n")
+            skipped += 1
             continue
 
-        if h in seen_hashes:
-            # Duplicate — delete it
-            f.unlink()
-            deleted.append(f.name)
+        # 1. Delete image folder
+        folder = IMAGES_DIR / remove_ref
+        if folder.exists() and folder.is_dir():
+            contents = list(folder.iterdir())
+            print(f"  🗑  Delete folder {folder}/ ({len(contents)} file(s))")
+            if not dry_run:
+                shutil.rmtree(folder)
+            deleted_folders += 1
         else:
-            seen_hashes[h] = f
-            fname = f.name.lower()
-            if "floorplan" in fname:
-                unique_floorplans.append(str(f.relative_to(REPO)).replace("\\", "/"))
-            else:
-                unique_photos.append(str(f.relative_to(REPO)).replace("\\", "/"))
+            print(f"  ℹ  Folder {folder}/ does not exist (nothing to delete)")
 
-    total_after   += len(unique_photos) + len(unique_floorplans)
-    total_deleted += len(deleted)
+        # 2. Remove from manifest
+        if remove_ref in manifest:
+            print(f"  ✂  Remove '{remove_ref}' from manifest.json")
+            if not dry_run:
+                del manifest[remove_ref]
+            removed_manifest += 1
+        else:
+            print(f"  ℹ  '{remove_ref}' not in manifest (already removed?)")
 
-    name = prop_names.get(ref, ref)
-    before = len(all_files)
-    after  = len(unique_photos) + len(unique_floorplans)
-    if deleted:
-        print(f"  {ref} ({name[:35]}): {before} → {after} photos  (-{len(deleted)} duplicates)")
+        print()
+
+    if dry_run:
+        print(f"── DRY RUN summary ──")
+        print(f"  Would delete {deleted_folders} folder(s)")
+        print(f"  Would remove {removed_manifest} manifest entr{'y' if removed_manifest==1 else 'ies'}")
+        if skipped:
+            print(f"  Would skip {skipped} due to missing keep ref")
+        print()
+        print("Run without --dry-run to apply changes.")
     else:
-        print(f"  {ref} ({name[:35]}): {before} photos  (no duplicates)")
+        # Save updated manifest
+        save_json(MANIFEST_PATH, manifest)
+        print(f"── Done ──")
+        print(f"  Deleted {deleted_folders} folder(s)")
+        print(f"  Removed {removed_manifest} manifest entr{'y' if removed_manifest==1 else 'ies'}")
+        if skipped:
+            print(f"  Skipped {skipped} due to missing keep ref")
+        print(f"  Manifest saved → {MANIFEST_PATH}")
+        print()
+        print("Remember to commit the updated manifest.json and push to Paul's repo.")
 
-    # Update manifest
-    manifest[ref] = {
-        "name":       name,
-        "photos":     unique_photos,
-        "floorplans": unique_floorplans,
-    }
 
-MANIFEST.write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding="utf-8")
-
-print(f"\n{'='*55}")
-print(f"Total before: {total_before} files")
-print(f"Total after:  {total_after} files")
-print(f"Deleted:      {total_deleted} duplicate files")
-print(f"Manifest updated: {MANIFEST}")
-print(f"\nNext steps:")
-print(f"  git add data/images/ data/images/manifest.json")
-print(f"  git commit -m 'Deduplicate property photos'")
-print(f"  git push")
+if __name__ == "__main__":
+    main()
