@@ -1695,11 +1695,16 @@ function renderBGSLandslides(features, id) {
     const [lng, lat] = f.geometry.coordinates;
     const p = f.properties || {};
     const type = p.MOVEMENTTYPE || p.movement_type || 'Landslide';
-    const date = p.DATE_OF_MOVEMENT || p.date || '';
+    const name = p.LANDSLIDE_NAME ? `${p.LANDSLIDE_NAME} — ` : '';
+    const firstYear = p.FIRST_KNOWN_DATE_YEAR || '';
+    const lastYear  = p.LAST_KNOWN_DATE_YEAR  || '';
+    const yearStr = firstYear && lastYear && firstYear !== lastYear
+      ? `${firstYear}–${lastYear}`
+      : firstYear || lastYear || '';
     const cm = L.circleMarker([lat, lng], {
       radius: 8, color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.75
     });
-    cm.bindTooltip(`<b>⚠ ${type}</b>${date ? '<br>'+date : ''}<br><small>BGS Recorded Landslides</small>`, {sticky:true});
+    cm.bindTooltip(`<b>⚠ ${name}${type}</b>${yearStr ? '<br>Recorded: '+yearStr : ''}<br><small>BGS Recorded Landslides</small>`, {sticky:true});
     ovLayers[id].addLayer(cm);
   });
 }
