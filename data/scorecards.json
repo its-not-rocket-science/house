@@ -12402,5 +12402,73 @@
         "resolved": true
       }
     ]
+  },
+  "90124704": {
+    "ref": "90124704",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Detached south-east England — good solar resource",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£5,000 = ~£13,000 combined",
+        "resolved": true
+      }
+    ]
+  },
+  "95157612": {
+    "ref": "95157612",
+    "overall_pct": 0,
+    "scores": [
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (biomass/log) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 1,
+        "note": "Valley location may reduce solar hours; period semi may need roof survey",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC unknown — no record found",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
+        "resolved": true
+      }
+    ]
   }
 }
