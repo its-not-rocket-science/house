@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Image Deduplication Tool</title>
+<title>Image Manager</title>
 <style>
   :root {
     --bg: #0f172a;
@@ -18,144 +18,187 @@
     --warn: #fbbf24;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; min-height: 100vh; }
+  body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
 
-  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 1rem 1.5rem; display: flex; align-items: center; gap: 1rem; }
-  header h1 { font-size: 1.1rem; font-weight: 600; }
-  header .subtitle { color: var(--muted); font-size: 0.85rem; }
+  header { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.6rem 1rem; display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; }
+  header h1 { font-size: 1rem; font-weight: 600; }
   .header-right { margin-left: auto; display: flex; gap: 0.5rem; align-items: center; }
 
-  .btn { padding: 0.4rem 0.9rem; border-radius: 6px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); font-size: 0.85rem; cursor: pointer; transition: background 0.15s; }
+  .btn { padding: 0.35rem 0.8rem; border-radius: 5px; border: 1px solid var(--border); background: var(--surface2); color: var(--text); font-size: 0.82rem; cursor: pointer; }
   .btn:hover { background: var(--border); }
   .btn.primary { background: var(--accent); border-color: var(--accent); color: #0f172a; font-weight: 600; }
   .btn.primary:hover { background: #7dd3fc; }
-  .btn.danger { background: #7f1d1d; border-color: var(--danger); color: var(--danger); }
-  .btn.danger:hover { background: #991b1b; }
-  .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+  .btn.danger { background: #450a0a; border-color: var(--danger); color: var(--danger); }
+  .btn.danger:hover { background: #7f1d1d; }
+  .btn:disabled { opacity: 0.35; cursor: not-allowed; }
 
-  .toolbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.6rem 1.5rem; display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
-  .toolbar label { font-size: 0.8rem; color: var(--muted); }
-  .toolbar input[type=text] { background: var(--bg); border: 1px solid var(--border); color: var(--text); border-radius: 4px; padding: 0.3rem 0.6rem; font-size: 0.85rem; width: 220px; }
-  .toolbar input[type=text]:focus { outline: none; border-color: var(--accent); }
-  .count-badge { font-size: 0.8rem; color: var(--muted); margin-left: auto; }
+  .layout { display: flex; flex: 1; overflow: hidden; }
 
-  .layout { display: flex; height: calc(100vh - 112px); }
+  /* LEFT: property list */
+  .prop-panel { width: 220px; border-right: 1px solid var(--border); display: flex; flex-direction: column; flex-shrink: 0; }
+  .prop-panel .phead { padding: 0.5rem 0.75rem; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border-bottom: 1px solid var(--border); flex-shrink: 0; display: flex; align-items: center; gap: 0.5rem; }
+  .prop-panel .phead input { background: var(--bg); border: 1px solid var(--border); color: var(--text); border-radius: 3px; padding: 0.2rem 0.4rem; font-size: 0.75rem; flex: 1; }
+  .prop-panel .phead input:focus { outline: none; border-color: var(--accent); }
+  .prop-list { overflow-y: auto; flex: 1; }
+  .prop-item { padding: 0.45rem 0.75rem; border-bottom: 1px solid #1e293b; cursor: pointer; font-size: 0.8rem; line-height: 1.35; }
+  .prop-item:hover { background: var(--surface); }
+  .prop-item.active { background: #0c4a6e; border-left: 3px solid var(--accent); }
+  .prop-item .pref { font-size: 0.68rem; color: var(--muted); font-family: monospace; }
+  .prop-item .pmeta { font-size: 0.7rem; color: var(--muted); }
+  .prop-item .pdirty { color: var(--warn); font-size: 0.68rem; }
 
-  /* LEFT PANEL: all property cards */
-  .panel-left { width: 340px; min-width: 220px; border-right: 1px solid var(--border); overflow-y: auto; flex-shrink: 0; }
-  .panel-left .section-title { padding: 0.6rem 1rem; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--bg); z-index: 2; }
+  /* MAIN: image grid */
+  .main { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
 
-  .prop-row { padding: 0.5rem 1rem; border-bottom: 1px solid #1e293b; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; transition: background 0.1s; user-select: none; }
-  .prop-row:hover { background: var(--surface); }
-  .prop-row.selected-keep { background: #0c4a6e; border-left: 3px solid var(--accent); }
-  .prop-row.selected-remove { background: #450a0a; border-left: 3px solid var(--danger); }
-  .prop-row.is-dup { opacity: 0.4; }
-  .prop-row .ref { font-size: 0.7rem; color: var(--muted); font-family: monospace; }
-  .prop-row .name { font-size: 0.82rem; font-weight: 500; line-height: 1.3; }
-  .prop-row .meta { font-size: 0.72rem; color: var(--muted); }
-  .prop-row .thumb { width: 44px; height: 36px; object-fit: cover; border-radius: 3px; flex-shrink: 0; background: var(--surface2); }
-  .prop-row .thumb-ph { width: 44px; height: 36px; border-radius: 3px; flex-shrink: 0; background: var(--surface2); display: flex; align-items: center; justify-content: center; font-size: 0.7rem; color: var(--muted); }
-  .prop-row .pill { font-size: 0.65rem; padding: 0.1rem 0.35rem; border-radius: 10px; background: var(--surface2); color: var(--muted); flex-shrink: 0; }
-  .prop-row .pill.keep-pill { background: #0c4a6e; color: var(--accent); }
-  .prop-row .pill.dup-pill { background: #450a0a; color: var(--danger); }
+  .prop-toolbar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0.5rem 1rem; display: flex; align-items: center; gap: 0.75rem; flex-shrink: 0; flex-wrap: wrap; }
+  .prop-toolbar .prop-title { font-weight: 600; font-size: 0.92rem; }
+  .prop-toolbar .prop-ref { font-family: monospace; font-size: 0.75rem; color: var(--muted); }
+  .prop-toolbar .spacer { flex: 1; }
+  .mode-tabs { display: flex; gap: 0; border: 1px solid var(--border); border-radius: 5px; overflow: hidden; }
+  .mode-tab { padding: 0.3rem 0.7rem; font-size: 0.78rem; cursor: pointer; background: var(--bg); color: var(--muted); border: none; }
+  .mode-tab.active { background: var(--surface2); color: var(--text); font-weight: 500; }
+  .mode-tab:hover { background: var(--surface2); }
 
-  /* RIGHT PANEL: detail / comparison */
-  .panel-right { flex: 1; overflow-y: auto; padding: 1rem 1.5rem; }
+  .img-scroll { flex: 1; overflow-y: auto; padding: 1rem; }
 
-  .empty-state { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 0.75rem; color: var(--muted); text-align: center; }
-  .empty-state .icon { font-size: 2.5rem; }
+  /* Thumbnail grid */
+  .img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; }
 
-  /* comparison view */
-  .compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
-  .compare-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; }
-  .compare-card.card-keep { border-color: var(--accent); }
-  .compare-card.card-remove { border-color: var(--danger); }
-  .compare-card .card-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 0.5rem; }
-  .card-keep .card-label { color: var(--accent); }
-  .card-remove .card-label { color: var(--danger); }
-  .compare-card h3 { font-size: 0.9rem; margin-bottom: 0.25rem; }
-  .compare-card .ref-mono { font-family: monospace; font-size: 0.75rem; color: var(--muted); margin-bottom: 0.75rem; }
-  .img-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(80px, 1fr)); gap: 4px; margin-top: 0.5rem; }
-  .img-grid img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 3px; cursor: pointer; transition: opacity 0.15s; }
-  .img-grid img:hover { opacity: 0.85; }
-  .fp-list { margin-top: 0.5rem; display: flex; flex-direction: column; gap: 4px; }
-  .fp-list img { width: 100%; border-radius: 3px; border: 1px solid var(--border); }
-  .section-label { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; margin: 0.75rem 0 0.25rem; }
-  .no-images { font-size: 0.8rem; color: var(--muted); font-style: italic; }
+  .img-card { position: relative; border-radius: 6px; overflow: hidden; border: 2px solid transparent; cursor: pointer; background: var(--surface); aspect-ratio: 4/3; }
+  .img-card:hover .img-overlay { opacity: 1; }
+  .img-card.selected { border-color: var(--accent); }
+  .img-card.marked-delete { border-color: var(--danger); opacity: 0.55; }
+  .img-card.marked-keep { border-color: var(--success); }
+  .img-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .img-card .img-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.55); opacity: 0; display: flex; align-items: center; justify-content: center; gap: 0.4rem; transition: opacity 0.15s; }
+  .img-card .filename { position: absolute; bottom: 0; left: 0; right: 0; padding: 0.2rem 0.4rem; font-size: 0.65rem; color: rgba(255,255,255,0.7); background: rgba(0,0,0,0.5); font-family: monospace; }
+  .img-card .badge { position: absolute; top: 4px; right: 4px; border-radius: 3px; padding: 0.1rem 0.35rem; font-size: 0.65rem; font-weight: 700; }
+  .img-card .badge.del { background: var(--danger); color: #fff; }
+  .img-card .badge.keep { background: var(--success); color: #0f172a; }
 
-  .action-bar { margin-top: 1.5rem; padding: 1rem; background: var(--surface); border-radius: 8px; border: 1px solid var(--border); display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; }
-  .action-bar p { font-size: 0.85rem; flex: 1; min-width: 200px; }
+  /* Floorplans section */
+  .section-label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin: 1.25rem 0 0.5rem; }
+  .fp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 8px; }
+  .fp-card { position: relative; border-radius: 6px; overflow: hidden; border: 2px solid transparent; cursor: pointer; background: var(--surface); }
+  .fp-card img { width: 100%; display: block; }
+  .fp-card:hover .img-overlay { opacity: 1; }
+  .fp-card.marked-delete { border-color: var(--danger); opacity: 0.55; }
+  .fp-card .img-overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.55); opacity: 0; display: flex; align-items: center; justify-content: center; transition: opacity 0.15s; }
+  .fp-card .filename { position: absolute; bottom: 0; left: 0; right: 0; padding: 0.2rem 0.4rem; font-size: 0.65rem; color: rgba(255,255,255,0.7); background: rgba(0,0,0,0.5); font-family: monospace; }
+  .fp-card .badge { position: absolute; top: 4px; right: 4px; border-radius: 3px; padding: 0.1rem 0.35rem; font-size: 0.65rem; font-weight: 700; }
+  .fp-card .badge.del { background: var(--danger); color: #fff; }
 
-  /* Dup list */
-  .dup-section { margin-top: 2rem; }
-  .dup-section h2 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.75rem; color: var(--warn); }
-  .dup-table { width: 100%; border-collapse: collapse; font-size: 0.82rem; }
-  .dup-table th { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); color: var(--muted); font-weight: 500; }
-  .dup-table td { padding: 0.4rem 0.6rem; border-bottom: 1px solid #1e293b; }
-  .dup-table .mono { font-family: monospace; font-size: 0.75rem; color: var(--muted); }
-  .dup-table .del-btn { padding: 0.2rem 0.5rem; font-size: 0.75rem; }
-
-  /* Modal / lightbox */
-  .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.9); z-index: 100; align-items: center; justify-content: center; }
+  /* Lightbox / fullscreen compare */
+  .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.92); z-index: 100; flex-direction: column; align-items: center; justify-content: center; }
   .lightbox.open { display: flex; }
-  .lightbox img { max-width: 92vw; max-height: 90vh; object-fit: contain; border-radius: 4px; }
-  .lightbox-close { position: fixed; top: 1rem; right: 1.5rem; font-size: 2rem; color: white; cursor: pointer; opacity: 0.7; }
+  .lightbox img { max-width: 92vw; max-height: 82vh; object-fit: contain; border-radius: 4px; }
+  .lightbox-ctrl { margin-top: 1rem; display: flex; gap: 0.75rem; align-items: center; }
+  .lightbox-fn { font-size: 0.78rem; color: var(--muted); font-family: monospace; }
+  .lightbox-close { position: fixed; top: 1rem; right: 1.5rem; font-size: 1.8rem; color: white; cursor: pointer; opacity: 0.6; }
   .lightbox-close:hover { opacity: 1; }
+  .lightbox-nav { font-size: 2rem; color: white; cursor: pointer; opacity: 0.5; padding: 0 0.5rem; position: fixed; top: 50%; transform: translateY(-50%); }
+  .lightbox-nav:hover { opacity: 1; }
+  .lightbox-nav.prev { left: 1rem; }
+  .lightbox-nav.next { right: 1rem; }
+
+  /* Pending changes panel */
+  .changes-bar { background: #1a2a1a; border-top: 1px solid #2d4a2d; padding: 0.4rem 1rem; display: flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; flex-shrink: 0; }
+  .changes-bar.hidden { display: none; }
+  .changes-bar .ccount { color: var(--warn); font-weight: 600; }
+
+  /* Selection toolbar (shown when images selected) */
+  .sel-bar { background: #0c2240; border-bottom: 1px solid #1d4ed8; padding: 0.4rem 1rem; display: flex; align-items: center; gap: 0.75rem; font-size: 0.8rem; flex-shrink: 0; }
+  .sel-bar.hidden { display: none; }
+
+  /* Empty / error */
+  .empty { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 100%; gap: 0.75rem; color: var(--muted); text-align: center; padding: 2rem; }
+  .empty .icon { font-size: 2.5rem; }
+  code { background: var(--surface2); padding: 0.1rem 0.4rem; border-radius: 3px; font-size: 0.85em; }
 
   /* Toast */
-  .toast { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 0.6rem 1.2rem; font-size: 0.85rem; opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 200; }
+  .toast { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%); background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 0.5rem 1.1rem; font-size: 0.82rem; opacity: 0; transition: opacity 0.2s; pointer-events: none; z-index: 300; }
   .toast.show { opacity: 1; }
 
-  .instructions { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 1rem; font-size: 0.82rem; color: var(--muted); line-height: 1.6; margin-bottom: 1rem; }
-  .instructions strong { color: var(--text); }
-
-  @media (max-width: 700px) {
-    .compare-grid { grid-template-columns: 1fr; }
-    .panel-left { width: 240px; }
-  }
+  .ovl-btn { background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); color: white; border-radius: 4px; padding: 0.25rem 0.55rem; font-size: 0.75rem; cursor: pointer; }
+  .ovl-btn:hover { background: rgba(255,255,255,0.3); }
+  .ovl-btn.del { background: rgba(220,38,38,0.6); border-color: var(--danger); }
+  .ovl-btn.del:hover { background: rgba(220,38,38,0.85); }
+  .ovl-btn.keep { background: rgba(34,197,94,0.5); border-color: var(--success); }
+  .ovl-btn.keep:hover { background: rgba(34,197,94,0.75); }
 </style>
 </head>
 <body>
 
 <header>
-  <div>
-    <h1>🗂 Image Deduplication Tool</h1>
-    <div class="subtitle">Mark duplicate property listings and export a cleanup map</div>
-  </div>
+  <h1>🗂 Image Manager</h1>
+  <span style="font-size:0.8rem;color:var(--muted)">Click image to zoom · Mark duplicates or junk for deletion · Save manifest when done</span>
   <div class="header-right">
-    <span id="dupCount" style="font-size:0.82rem;color:var(--warn);"></span>
-    <button class="btn primary" id="exportBtn" disabled onclick="exportMap()">Export dedup map</button>
+    <span id="globalStatus" style="font-size:0.8rem;color:var(--warn)"></span>
+    <button class="btn primary" id="saveAllBtn" disabled onclick="saveAll()">Save all changes</button>
   </div>
 </header>
 
-<div class="toolbar">
-  <label>Filter: <input type="text" id="filterInput" placeholder="Search name or ref…" oninput="renderList()"></label>
-  <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;">
-    <input type="checkbox" id="hideEmpty" onchange="renderList()"> Hide empty (no images)
-  </label>
-  <label style="display:flex;align-items:center;gap:0.4rem;cursor:pointer;">
-    <input type="checkbox" id="hideMarked" onchange="renderList()"> Hide already-marked
-  </label>
-  <span class="count-badge" id="countBadge"></span>
-</div>
-
 <div class="layout">
-  <div class="panel-left" id="propList">
-    <div class="section-title">Properties</div>
+
+  <!-- LEFT: property list -->
+  <div class="prop-panel">
+    <div class="phead">
+      Properties
+      <input type="text" id="propFilter" placeholder="filter…" oninput="renderPropList()">
+    </div>
+    <div class="prop-list" id="propList"></div>
   </div>
-  <div class="panel-right" id="mainPanel">
-    <div class="empty-state">
-      <div class="icon">🖼</div>
-      <div>Select a property from the left to compare images</div>
-      <div style="font-size:0.8rem;max-width:320px;">Click a row to select it as the <span style="color:var(--accent)">canonical (keep)</span> entry, then click another to designate it as a <span style="color:var(--danger)">duplicate (remove)</span>.</div>
+
+  <!-- MAIN -->
+  <div class="main">
+    <div class="prop-toolbar" id="propToolbar" style="display:none">
+      <div>
+        <div class="prop-title" id="ptitle"></div>
+        <div class="prop-ref" id="pref"></div>
+      </div>
+      <div class="spacer"></div>
+      <div id="ptoolExtra"></div>
+    </div>
+
+    <!-- Selection bar -->
+    <div class="sel-bar hidden" id="selBar">
+      <span id="selCount"></span>
+      <button class="btn" onclick="zoomSelected()">🔍 View</button>
+      <button class="btn danger" onclick="markSelectedDelete()">🗑 Mark delete</button>
+      <button class="btn" onclick="clearAllSelect()">✕ Clear</button>
+    </div>
+
+    <div class="img-scroll" id="imgScroll">
+      <div class="empty" id="emptyState">
+        <div class="icon">🖼</div>
+        <div>Select a property from the left to manage its images</div>
+        <div style="font-size:0.8rem;max-width:360px;line-height:1.6;margin-top:0.25rem">
+          Hover an image and click <strong>🗑 Delete</strong> to mark it for removal,
+          or click to zoom / compare images at full size.<br>
+          Changes are saved to <code>manifest.json</code> and a companion <code>dedup_map.json</code> that the cleanup script uses to remove files from disk.
+        </div>
+      </div>
+    </div>
+
+    <!-- Changes bar -->
+    <div class="changes-bar hidden" id="changesBar">
+      <span class="ccount" id="changesCount"></span>
+      <span style="color:var(--muted)">image(s) marked for deletion</span>
+      <button class="btn danger" onclick="undoAllForProp()">Undo all for this property</button>
     </div>
   </div>
 </div>
 
 <!-- Lightbox -->
-<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+<div class="lightbox" id="lightbox">
   <div class="lightbox-close" onclick="closeLightbox()">✕</div>
-  <img id="lightboxImg" src="" alt="">
+  <span class="lightbox-nav prev" onclick="lbNav(-1)">‹</span>
+  <img id="lbImg" src="" alt="">
+  <div class="lightbox-ctrl">
+    <span class="lightbox-fn" id="lbFn"></span>
+    <button class="ovl-btn del" id="lbDelBtn" onclick="lbToggleDelete()">🗑 Mark delete</button>
+  </div>
+  <span class="lightbox-nav next" onclick="lbNav(1)">›</span>
 </div>
 
 <!-- Toast -->
@@ -163,317 +206,383 @@
 
 <script>
 // ── State ──────────────────────────────────────────────────────────────────
-let manifest = {};         // { ref: { name, photos, floorplans } }
-let propEntries = [];      // [ { ref, name, photos, floorplans } ]
-let keepRef = null;        // currently selected "canonical" ref
-let removeRef = null;      // currently selected "duplicate" ref
-let dupMap = {};           // { removeRef: keepRef }  — the output
+let manifest = null;          // raw loaded manifest (modified in-place)
+let propEntries = [];         // sorted [ { ref, name, photos[], floorplans[] } ]
+let currentRef = null;        // currently displayed property
+let deletions = {};           // { ref: Set<path> }  — paths marked for deletion
+let selected = new Set();     // paths currently multi-selected
+
+// Lightbox state
+let lbPaths = [];
+let lbIdx = 0;
 
 // ── Boot ───────────────────────────────────────────────────────────────────
 (async function init() {
-  // Try to load manifest.json relative to this file (served from tools/)
-  // Also try one level up (if opened directly from repo root)
   const paths = ['../data/images/manifest.json', 'data/images/manifest.json'];
-  let loaded = false;
   for (const p of paths) {
     try {
       const r = await fetch(p);
-      if (r.ok) { manifest = await r.json(); loaded = true; break; }
+      if (r.ok) { manifest = await r.json(); break; }
     } catch {}
   }
-  if (!loaded) {
-    document.getElementById('mainPanel').innerHTML = `
-      <div class="empty-state">
-        <div class="icon">⚠️</div>
-        <div style="color:var(--danger)">Could not load manifest.json</div>
-        <div style="font-size:0.8rem;max-width:380px;line-height:1.6">
-          This tool must be served over HTTP (not opened as file://).<br>
-          Run: <code style="background:var(--surface2);padding:0.1rem 0.4rem;border-radius:3px;">python -m http.server 8080</code>
-          from the repo root, then open <code>http://localhost:8080/tools/dedup_images.html</code>
-        </div>
+  if (!manifest) {
+    document.getElementById('emptyState').innerHTML = `
+      <div class="icon">⚠️</div>
+      <div style="color:var(--danger)">Could not load manifest.json</div>
+      <div style="font-size:0.8rem;max-width:380px;line-height:1.6">
+        Serve over HTTP from the repo root:<br>
+        <code>python -m http.server 8080</code><br>
+        then open <code>http://localhost:8080/tools/dedup_images.html</code>
       </div>`;
     return;
   }
 
   propEntries = Object.entries(manifest).map(([ref, v]) => ({
-    ref, name: v.name || ref, photos: v.photos || [], floorplans: v.floorplans || []
+    ref,
+    name: v.name && v.name !== ref ? v.name : ref,
+    photos: (v.photos || []).slice(),
+    floorplans: (v.floorplans || []).slice()
   })).sort((a, b) => a.name.localeCompare(b.name));
 
-  renderList();
-  showInstructions();
+  deletions = {};
+  propEntries.forEach(e => deletions[e.ref] = new Set());
+
+  renderPropList();
 })();
 
-// ── List rendering ─────────────────────────────────────────────────────────
-function renderList() {
-  const filter = document.getElementById('filterInput').value.toLowerCase();
-  const hideEmpty = document.getElementById('hideEmpty').checked;
-  const hideMarked = document.getElementById('hideMarked').checked;
-
-  const marked = new Set([...Object.keys(dupMap), ...Object.values(dupMap)]);
-
-  const filtered = propEntries.filter(e => {
-    if (filter && !e.name.toLowerCase().includes(filter) && !e.ref.includes(filter)) return false;
-    if (hideEmpty && e.photos.length === 0 && e.floorplans.length === 0) return false;
-    if (hideMarked && marked.has(e.ref)) return false;
-    return true;
-  });
-
-  document.getElementById('countBadge').textContent = `${filtered.length} / ${propEntries.length} entries`;
-
+// ── Property list ──────────────────────────────────────────────────────────
+function renderPropList() {
+  const filter = document.getElementById('propFilter').value.toLowerCase();
   const list = document.getElementById('propList');
-  // Keep section title
-  list.innerHTML = '<div class="section-title">Properties</div>';
+  list.innerHTML = '';
+
+  const filtered = propEntries.filter(e =>
+    !filter || e.name.toLowerCase().includes(filter) || e.ref.includes(filter)
+  );
 
   for (const e of filtered) {
-    const isKeep = e.ref === keepRef;
-    const isRemove = e.ref === removeRef;
-    const isDupRemove = dupMap[e.ref] !== undefined;
-    const isDupKeep = Object.values(dupMap).includes(e.ref);
-
-    const row = document.createElement('div');
-    row.className = 'prop-row' +
-      (isKeep ? ' selected-keep' : '') +
-      (isRemove ? ' selected-remove' : '') +
-      (isDupRemove ? ' is-dup' : '');
-    row.dataset.ref = e.ref;
-
-    let pill = '';
-    if (isDupRemove) pill = `<span class="pill dup-pill">dup→${dupMap[e.ref].slice(-6)}</span>`;
-    else if (isDupKeep) pill = `<span class="pill keep-pill">canonical</span>`;
-    else if (isKeep) pill = `<span class="pill keep-pill">KEEP</span>`;
-    else if (isRemove) pill = `<span class="pill dup-pill">REMOVE</span>`;
-
-    // First photo thumbnail
-    let thumbHtml = '';
-    if (e.photos.length > 0) {
-      thumbHtml = `<img class="thumb" src="../${e.photos[0]}" onerror="this.style.display='none'" alt="">`;
-    } else {
-      thumbHtml = `<div class="thumb-ph">${e.photos.length === 0 ? '—' : ''}</div>`;
-    }
-
-    row.innerHTML = `
-      ${thumbHtml}
-      <div style="flex:1;min-width:0">
-        <div class="name">${escHtml(e.name)}</div>
-        <div class="ref">${e.ref}</div>
-        <div class="meta">${e.photos.length} 📷 ${e.floorplans.length} 📐</div>
-      </div>
-      ${pill}`;
-
-    row.onclick = () => selectEntry(e.ref);
-    list.appendChild(row);
+    const dirty = deletions[e.ref] && deletions[e.ref].size > 0;
+    const total = e.photos.length + e.floorplans.length;
+    const div = document.createElement('div');
+    div.className = 'prop-item' + (e.ref === currentRef ? ' active' : '');
+    div.innerHTML = `
+      <div>${escHtml(e.name)}</div>
+      <div class="pref">${e.ref}</div>
+      <div class="pmeta">${e.photos.length} 📷 ${e.floorplans.length} 📐${dirty ? ` <span class="pdirty">· ${deletions[e.ref].size} to delete</span>` : ''}</div>`;
+    div.onclick = () => openProp(e.ref);
+    list.appendChild(div);
   }
-
-  updateDupCount();
 }
 
-// ── Selection logic ─────────────────────────────────────────────────────────
-function selectEntry(ref) {
-  if (keepRef === null || (keepRef !== null && removeRef !== null)) {
-    // Start fresh: this becomes the KEEP entry
-    keepRef = ref;
-    removeRef = null;
-    renderList();
-    renderDetail();
-    return;
-  }
-  if (ref === keepRef) {
-    // Deselect
-    keepRef = null;
-    removeRef = null;
-    renderList();
-    showInstructions();
-    return;
-  }
-  // Second click = REMOVE (duplicate)
-  removeRef = ref;
-  renderList();
-  renderDetail();
+// ── Open a property ─────────────────────────────────────────────────────────
+function openProp(ref) {
+  currentRef = ref;
+  selected.clear();
+  renderPropList();
+  renderImages();
 }
 
-// ── Detail panel ────────────────────────────────────────────────────────────
-function showInstructions() {
-  document.getElementById('mainPanel').innerHTML = `
-    <div class="instructions">
-      <strong>How to use:</strong><br>
-      1. Click a property in the left panel to select it as the <span style="color:var(--accent)">canonical (keep)</span> entry — the one whose images you want to keep.<br>
-      2. Click a second property to mark it as the <span style="color:var(--danger)">duplicate (remove)</span> — its image folder will be deleted.<br>
-      3. Review the images side-by-side, then click <strong>Mark as duplicate</strong> to record it.<br>
-      4. When all duplicates are marked, click <strong>Export dedup map</strong> and save the JSON file.<br>
-      5. Run <code style="background:var(--surface2);padding:0.1rem 0.4rem;border-radius:3px;">python scripts/dedupe_images.py dedup_map.json</code> to delete duplicate files and clean manifest.json.<br><br>
-      <strong>Tip:</strong> Enable "Hide empty" to focus on entries that actually have images to compare.
-    </div>
-    <div class="empty-state" style="height:auto;padding:2rem 0">
-      <div class="icon">👆</div>
-      <div>Select a property from the left panel to begin</div>
-    </div>`;
+function currentEntry() {
+  return propEntries.find(e => e.ref === currentRef);
 }
 
-function renderDetail() {
-  const panel = document.getElementById('mainPanel');
-  const keepEntry = propEntries.find(e => e.ref === keepRef);
-  const removeEntry = removeRef ? propEntries.find(e => e.ref === removeRef) : null;
+// Return visible (non-deleted) photos/floorplans for a ref
+function visiblePhotos(ref) {
+  const e = propEntries.find(x => x.ref === ref);
+  if (!e) return [];
+  const dels = deletions[ref] || new Set();
+  return e.photos.filter(p => !dels.has(p));
+}
+function visibleFloorplans(ref) {
+  const e = propEntries.find(x => x.ref === ref);
+  if (!e) return [];
+  const dels = deletions[ref] || new Set();
+  return e.floorplans.filter(p => !dels.has(p));
+}
 
-  if (!keepEntry) { showInstructions(); return; }
+function renderImages() {
+  const e = currentEntry();
+  if (!e) return;
 
-  let html = '';
+  document.getElementById('propToolbar').style.display = 'flex';
+  document.getElementById('ptitle').textContent = e.name;
+  document.getElementById('pref').textContent = e.ref;
+  const emptyEl = document.getElementById('emptyState');
+  if (emptyEl) emptyEl.style.display = 'none';
 
-  if (!removeEntry) {
-    // Single selection
-    html = `
-      <div class="instructions" style="margin-bottom:1rem">
-        <strong style="color:var(--accent)">KEEP selected:</strong> ${escHtml(keepEntry.name)} (${keepEntry.ref})<br>
-        Now click a second property in the left panel to mark it as a duplicate of this one.
-      </div>
-      <div>${renderCard(keepEntry, 'keep')}</div>`;
+  const dels = deletions[e.ref];
+  const photos = visiblePhotos(e.ref);
+  const floorplans = visibleFloorplans(e.ref);
+  const scroll = document.getElementById('imgScroll');
+
+  // Photos — only show non-deleted ones
+  let html = `<div class="section-label">Photos (${photos.length}${dels.size > 0 ? ` · <span style="color:var(--danger)">${dels.size} marked for deletion</span>` : ''})</div>`;
+  if (photos.length === 0 && e.photos.length === 0) {
+    html += `<div style="color:var(--muted);font-size:0.82rem">No photos in manifest</div>`;
+  } else if (photos.length === 0) {
+    html += `<div style="color:var(--muted);font-size:0.82rem">All photos marked for deletion</div>`;
   } else {
-    // Both selected — show comparison
-    html = `
-      <div class="compare-grid">
-        ${renderCard(keepEntry, 'keep')}
-        ${renderCard(removeEntry, 'remove')}
-      </div>
-      <div class="action-bar">
-        <p>Mark <strong style="color:var(--danger)">${escHtml(removeEntry.name)}</strong> as a duplicate of <strong style="color:var(--accent)">${escHtml(keepEntry.name)}</strong>? Its image folder will be deleted by the cleanup script.</p>
-        <button class="btn danger" onclick="markDuplicate()">✓ Mark as duplicate</button>
-        <button class="btn" onclick="swapKeepRemove()">⇄ Swap keep/remove</button>
-        <button class="btn" onclick="clearSelection()">✕ Clear</button>
-      </div>`;
+    html += `<div class="img-grid" id="photoGrid">`;
+    photos.forEach((path, i) => {
+      const sel = selected.has(path);
+      const pathId = 'p' + i + '_' + e.ref;
+      html += `
+        <div class="img-card${sel ? ' selected' : ''}" id="${pathId}">
+          <img src="/${escAttr(path)}" loading="lazy" alt="" draggable="false"
+               onclick="cardClickPhoto(event,${i})">
+          <div class="filename">${escHtml(basename(path))}</div>
+          <div class="img-overlay">
+            <button class="ovl-btn" onclick="openLightboxByIdx('photo',${i})">🔍 Zoom</button>
+            <button class="ovl-btn del" onclick="doDeleteIdx('photo',${i})">🗑 Delete</button>
+          </div>
+        </div>`;
+    });
+    html += `</div>`;
   }
 
-  // Show current dup list at bottom if any
-  if (Object.keys(dupMap).length > 0) {
-    html += renderDupList();
-  }
-
-  panel.innerHTML = html;
-
-  // Lazy-load thumbnails after render
-  panel.querySelectorAll('img[data-src]').forEach(img => {
-    img.src = img.dataset.src;
-    img.removeAttribute('data-src');
-  });
-}
-
-function renderCard(entry, role) {
-  const label = role === 'keep' ? '✅ KEEP (canonical)' : '🗑 REMOVE (duplicate)';
-  const cls = role === 'keep' ? 'card-keep' : 'card-remove';
-
-  let photosHtml = '';
-  if (entry.photos.length > 0) {
-    photosHtml = `<div class="section-label">Photos (${entry.photos.length})</div><div class="img-grid">` +
-      entry.photos.map(p => `<img src="../${p}" loading="lazy" alt="" onclick="openLightbox('../${p}')" onerror="this.style.opacity='0.3'">`).join('') +
-      `</div>`;
+  // Floorplans — only show non-deleted ones
+  html += `<div class="section-label" style="margin-top:1.5rem">Floorplans (${floorplans.length})</div>`;
+  if (floorplans.length === 0 && e.floorplans.length === 0) {
+    html += `<div style="color:var(--muted);font-size:0.82rem">No floorplans in manifest</div>`;
+  } else if (floorplans.length === 0) {
+    html += `<div style="color:var(--muted);font-size:0.82rem">All floorplans marked for deletion</div>`;
   } else {
-    photosHtml = `<div class="section-label">Photos</div><div class="no-images">No photos</div>`;
+    html += `<div class="fp-grid">`;
+    floorplans.forEach((path, i) => {
+      html += `
+        <div class="fp-card">
+          <img src="/${escAttr(path)}" loading="lazy" alt=""
+               onclick="openLightboxByIdx('fp',${i})">
+          <div class="filename">${escHtml(basename(path))}</div>
+          <div class="img-overlay">
+            <button class="ovl-btn" onclick="openLightboxByIdx('fp',${i})">🔍 Zoom</button>
+            <button class="ovl-btn del" onclick="doDeleteIdx('fp',${i})">🗑 Delete</button>
+          </div>
+        </div>`;
+    });
+    html += `</div>`;
   }
 
-  let fpsHtml = '';
-  if (entry.floorplans.length > 0) {
-    fpsHtml = `<div class="section-label">Floorplans (${entry.floorplans.length})</div><div class="fp-list">` +
-      entry.floorplans.map(p => `<img src="../${p}" loading="lazy" alt="" onclick="openLightbox('../${p}')" onerror="this.style.opacity='0.3'">`).join('') +
-      `</div>`;
+  scroll.innerHTML = html;
+
+  updateChangesBar();
+  updateSelBar();
+}
+
+function clearAllSelect() {
+  selected.clear();
+  renderImages();
+}
+
+function markSelectedDelete() {
+  const e = currentEntry();
+  if (!e) return;
+  selected.forEach(path => deletions[e.ref].add(path));
+  selected.clear();
+  renderImages();
+  renderPropList();
+  updateSaveBtn();
+}
+
+function zoomSelected() {
+  if (selected.size === 0) return;
+  const e = currentEntry();
+  if (!e) return;
+  const photos = visiblePhotos(e.ref);
+  const selPath = photos.find(p => selected.has(p));
+  if (selPath) { openLightboxByPath(selPath, 'photo'); return; }
+  const fps = visibleFloorplans(e.ref);
+  const selFp = fps.find(p => selected.has(p));
+  if (selFp) openLightboxByPath(selFp, 'fp');
+}
+
+function updateSelBar() {
+  const bar = document.getElementById('selBar');
+  if (selected.size === 0) { bar.classList.add('hidden'); return; }
+  bar.classList.remove('hidden');
+  document.getElementById('selCount').textContent = `${selected.size} selected`;
+}
+
+// ── Card click (plain click = zoom, shift/ctrl = select) ───────────────────
+function cardClickPhoto(event, idx) {
+  if (event.shiftKey || event.ctrlKey || event.metaKey) {
+    const e = currentEntry(); if (!e) return;
+    const path = visiblePhotos(e.ref)[idx];
+    if (!path) return;
+    if (selected.has(path)) selected.delete(path); else selected.add(path);
+    renderImages();
   } else {
-    fpsHtml = `<div class="section-label">Floorplans</div><div class="no-images">No floorplans</div>`;
+    openLightboxByIdx('photo', idx);
   }
-
-  return `
-    <div class="compare-card ${cls}">
-      <div class="card-label">${label}</div>
-      <h3>${escHtml(entry.name)}</h3>
-      <div class="ref-mono">${entry.ref}</div>
-      ${photosHtml}
-      ${fpsHtml}
-    </div>`;
 }
 
-function renderDupList() {
-  const rows = Object.entries(dupMap).map(([removeRef, keepRef]) => {
-    const rem = propEntries.find(e => e.ref === removeRef);
-    const kp  = propEntries.find(e => e.ref === keepRef);
-    return `<tr>
-      <td><span class="mono">${removeRef}</span><br>${escHtml(rem ? rem.name : '?')}</td>
-      <td>→</td>
-      <td><span class="mono">${keepRef}</span><br>${escHtml(kp ? kp.name : '?')}</td>
-      <td><button class="btn del-btn" onclick="removeDup('${removeRef}')">✕</button></td>
-    </tr>`;
-  }).join('');
-
-  return `
-    <div class="dup-section">
-      <h2>⚠ Marked duplicates (${Object.keys(dupMap).length})</h2>
-      <table class="dup-table">
-        <thead><tr><th>Remove (duplicate)</th><th></th><th>Keep (canonical)</th><th></th></tr></thead>
-        <tbody>${rows}</tbody>
-      </table>
-    </div>`;
+// ── Delete by visible index ────────────────────────────────────────────────
+function doDeleteIdx(type, idx) {
+  const e = currentEntry();
+  if (!e) return;
+  const paths = type === 'fp' ? visibleFloorplans(e.ref) : visiblePhotos(e.ref);
+  const path = paths[idx];
+  if (!path) return;
+  deletions[e.ref].add(path);
+  renderImages();
+  renderPropList();
+  updateSaveBtn();
 }
 
-// ── Actions ─────────────────────────────────────────────────────────────────
-function markDuplicate() {
-  if (!keepRef || !removeRef) return;
-  dupMap[removeRef] = keepRef;
-  toast(`Marked ${removeRef} as duplicate of ${keepRef}`);
-  keepRef = null;
-  removeRef = null;
-  renderList();
-  document.getElementById('mainPanel').innerHTML = renderDupList();
-  document.getElementById('exportBtn').disabled = false;
-  updateDupCount();
+function doDelete(path) {
+  const e = currentEntry();
+  if (!e) return;
+  deletions[e.ref].add(path);
+  renderImages();
+  renderPropList();
+  updateSaveBtn();
 }
 
-function swapKeepRemove() {
-  [keepRef, removeRef] = [removeRef, keepRef];
-  renderList();
-  renderDetail();
+function undoAllForProp() {
+  const e = currentEntry();
+  if (!e) return;
+  deletions[e.ref].clear();
+  renderImages();
+  renderPropList();
+  updateSaveBtn();
 }
 
-function clearSelection() {
-  keepRef = null;
-  removeRef = null;
-  renderList();
-  showInstructions();
+function updateChangesBar() {
+  const e = currentEntry();
+  if (!e) return;
+  const bar = document.getElementById('changesBar');
+  const n = deletions[e.ref] ? deletions[e.ref].size : 0;
+  if (n === 0) { bar.classList.add('hidden'); return; }
+  bar.classList.remove('hidden');
+  document.getElementById('changesCount').textContent = `${n}`;
 }
 
-function removeDup(ref) {
-  delete dupMap[ref];
-  if (Object.keys(dupMap).length === 0) document.getElementById('exportBtn').disabled = true;
-  renderList();
-  renderDetail();
-  updateDupCount();
+function updateSaveBtn() {
+  const total = Object.values(deletions).reduce((s, d) => s + d.size, 0);
+  document.getElementById('saveAllBtn').disabled = total === 0;
+  document.getElementById('globalStatus').textContent = total > 0 ? `${total} deletion(s) pending` : '';
 }
 
-function updateDupCount() {
-  const n = Object.keys(dupMap).length;
-  document.getElementById('dupCount').textContent = n > 0 ? `${n} dup${n===1?'':'s'} marked` : '';
-}
-
-function exportMap() {
-  const data = JSON.stringify(dupMap, null, 2);
-  const blob = new Blob([data], { type: 'application/json' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'dedup_map.json';
-  a.click();
-  URL.revokeObjectURL(url);
-  toast(`Exported dedup_map.json (${Object.keys(dupMap).length} entries)`);
-}
-
-// ── Lightbox ─────────────────────────────────────────────────────────────────
-function openLightbox(src) {
-  document.getElementById('lightboxImg').src = src;
+// ── Lightbox ──────────────────────────────────────────────────────────────
+function openLightboxByIdx(type, idx) {
+  const e = currentEntry();
+  if (!e) return;
+  lbPaths = type === 'fp' ? visibleFloorplans(e.ref) : visiblePhotos(e.ref);
+  lbIdx = idx;
+  if (lbIdx < 0) lbIdx = 0;
+  if (lbIdx >= lbPaths.length) lbIdx = lbPaths.length - 1;
+  lbShow();
   document.getElementById('lightbox').classList.add('open');
 }
+
+function openLightboxByPath(path, type) {
+  const e = currentEntry();
+  if (!e) return;
+  lbPaths = type === 'fp' ? visibleFloorplans(e.ref) : visiblePhotos(e.ref);
+  lbIdx = lbPaths.indexOf(path);
+  if (lbIdx < 0) lbIdx = 0;
+  lbShow();
+  document.getElementById('lightbox').classList.add('open');
+}
+
+function lbShow() {
+  if (lbIdx < 0) lbIdx = 0;
+  if (lbIdx >= lbPaths.length) lbIdx = lbPaths.length - 1;
+  const path = lbPaths[lbIdx];
+  // Use root-relative path — works regardless of which directory the page is served from
+  document.getElementById('lbImg').src = '/' + path;
+  document.getElementById('lbFn').textContent = `${basename(path)}  (${lbIdx+1} / ${lbPaths.length})`;
+
+  const e = currentEntry();
+  const markedDel = e && deletions[e.ref] && deletions[e.ref].has(path);
+  const btn = document.getElementById('lbDelBtn');
+  btn.textContent = markedDel ? '↩ Restore' : '🗑 Mark delete';
+  btn.className = markedDel ? 'ovl-btn keep' : 'ovl-btn del';
+}
+
+function lbNav(dir) {
+  lbIdx += dir;
+  if (lbIdx < 0) lbIdx = lbPaths.length - 1;
+  if (lbIdx >= lbPaths.length) lbIdx = 0;
+  lbShow();
+}
+
+function lbToggleDelete() {
+  const path = lbPaths[lbIdx];
+  const e = currentEntry();
+  if (!e) return;
+  const dels = deletions[e.ref];
+  if (dels.has(path)) {
+    dels.delete(path);
+  } else {
+    dels.add(path);
+    // Remove from lbPaths and advance so deleted image disappears from lightbox too
+    lbPaths.splice(lbIdx, 1);
+    if (lbPaths.length === 0) { closeLightbox(); renderImages(); renderPropList(); updateSaveBtn(); return; }
+    if (lbIdx >= lbPaths.length) lbIdx = lbPaths.length - 1;
+  }
+  renderImages();
+  renderPropList();
+  updateSaveBtn();
+  lbShow();
+}
+
 function closeLightbox() {
   document.getElementById('lightbox').classList.remove('open');
 }
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
-// ── Helpers ──────────────────────────────────────────────────────────────────
-function escHtml(s) {
-  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+document.addEventListener('keydown', e => {
+  if (!document.getElementById('lightbox').classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') lbNav(-1);
+  if (e.key === 'ArrowRight' || e.key === 'ArrowDown') lbNav(1);
+  if (e.key === 'Delete' || e.key === 'd') lbToggleDelete();
+});
+
+// ── Save all changes ───────────────────────────────────────────────────────
+// Writes two files via download:
+//   1. manifest.json  — with deleted paths removed from arrays
+//   2. delete_map.json — { ref: [paths...] } for the Python script to delete from disk
+function saveAll() {
+  const totalDels = Object.values(deletions).reduce((s, d) => s + d.size, 0);
+  if (totalDels === 0) return;
+
+  // Build delete map
+  const deleteMap = {};
+  for (const [ref, dels] of Object.entries(deletions)) {
+    if (dels.size > 0) deleteMap[ref] = [...dels];
+  }
+
+  // Build updated manifest
+  const updatedManifest = JSON.parse(JSON.stringify(manifest));
+  for (const [ref, dels] of Object.entries(deletions)) {
+    if (dels.size === 0 || !updatedManifest[ref]) continue;
+    updatedManifest[ref].photos     = (updatedManifest[ref].photos     || []).filter(p => !dels.has(p));
+    updatedManifest[ref].floorplans = (updatedManifest[ref].floorplans || []).filter(p => !dels.has(p));
+  }
+
+  // Download manifest.json
+  downloadJSON(updatedManifest, 'manifest.json');
+
+  // Download delete_map.json
+  downloadJSON(deleteMap, 'delete_map.json');
+
+  toast(`Downloaded manifest.json and delete_map.json — run: python scripts/dedupe_images.py delete_map.json`);
 }
+
+function downloadJSON(data, filename) {
+  const blob = new Blob([JSON.stringify(data, null, 2) + '\n'], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = filename; a.click();
+  URL.revokeObjectURL(url);
+}
+
+// ── Helpers ───────────────────────────────────────────────────────────────
+function basename(p) { return p.split('/').pop(); }
+function escHtml(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+function escAttr(s) { return String(s).replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+function stopProp(e) { e.stopPropagation(); }
 
 let toastTimer;
 function toast(msg) {
@@ -481,7 +590,7 @@ function toast(msg) {
   el.textContent = msg;
   el.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => el.classList.remove('show'), 2800);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 3500);
 }
 </script>
 </body>
