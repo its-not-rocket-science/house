@@ -2976,10 +2976,10 @@
       "london_car_mins": 210,
       "london_rail_mins": 195,
       "coast_car_mins": 15,
-      "coast_name": "Gower Peninsula beaches",
+      "coast_name": "Gower beaches — Rhossili Bay, Whiteford Sands, Llangennith",
       "hospital_car_mins": 20,
       "hospital_name": "Morriston Hospital, Swansea",
-      "nearest_town": "Gorseinon / Swansea"
+      "nearest_town": "Penclawdd (nearest village) / Gorseinon / Swansea"
     },
     "postcode": "SA4 3TH",
     "energy": {
