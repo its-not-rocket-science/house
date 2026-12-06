@@ -148,7 +148,10 @@ def crime_score(total_crimes, months_fetched):
 # ---------------------------------------------------------------------------
 def lookup_postcode(postcode):
     """Return dict with lat, lng, lsoa, country, and raw result for IMD lookup."""
-    r = _get(f"https://api.postcodes.io/postcodes/{postcode.replace(' ', '')}")
+    try:
+        r = _get(f"https://api.postcodes.io/postcodes/{postcode.replace(' ', '')}")
+    except Exception:
+        return None
     if not r or r.status_code != 200:
         return None
     result = r.json().get("result", {})
@@ -363,7 +366,10 @@ def get_amenities(lat, lng):
     Uses a single batch query; falls back to per-type queries if batch fails.
     """
     print(f"    Sending batch Overpass query...")
-    counts = _overpass_batch(lat, lng)
+    try:
+        counts = _overpass_batch(lat, lng)
+    except Exception:
+        counts = None
 
     if counts is None:
         print(f"    Batch query failed — Overpass unavailable")

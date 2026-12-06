@@ -10525,7 +10525,7 @@
   },
   "94600977": {
     "ref": "94600977",
-    "overall_pct": 0,
+    "overall_pct": 39,
     "scores": [
       {
         "cat": "Annexe",
@@ -10651,6 +10651,34 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (50/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "Could not fetch deprivation data",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 7)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
         "resolved": true
       }
     ],
@@ -12235,7 +12263,7 @@
   },
   "95558772": {
     "ref": "95558772",
-    "overall_pct": 0,
+    "overall_pct": 38,
     "scores": [
       {
         "cat": "Energy",
@@ -12264,12 +12292,40 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (44/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ]
   },
   "92834193": {
     "ref": "92834193",
-    "overall_pct": 0,
+    "overall_pct": 38,
     "scores": [
       {
         "cat": "Energy",
@@ -12298,12 +12354,40 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (16/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ]
   },
   "173937674": {
     "ref": "173937674",
-    "overall_pct": 0,
+    "overall_pct": 29,
     "scores": [
       {
         "cat": "Energy",
@@ -12332,12 +12416,40 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (4/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ]
   },
   "90403557": {
     "ref": "90403557",
-    "overall_pct": 0,
+    "overall_pct": 29,
     "scores": [
       {
         "cat": "Energy",
@@ -12366,12 +12478,40 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1090/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ]
   },
   "166698845": {
     "ref": "166698845",
-    "overall_pct": 0,
+    "overall_pct": 58,
     "scores": [
       {
         "cat": "Energy",
@@ -12400,12 +12540,40 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (926/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 10/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 10)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ]
   },
   "90124704": {
     "ref": "90124704",
-    "overall_pct": 0,
+    "overall_pct": 54,
     "scores": [
       {
         "cat": "Energy",
@@ -12434,12 +12602,40 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£5,000 = ~£13,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (5058/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 21)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 3,
+        "note": "6 GP/health centres within 3km",
+        "resolved": true
       }
     ]
   },
   "95157612": {
     "ref": "95157612",
-    "overall_pct": 0,
+    "overall_pct": 42,
     "scores": [
       {
         "cat": "Energy",
@@ -12467,6 +12663,34 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1302/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 8/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 21)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "1 GP/health centre within 3km",
         "resolved": true
       }
     ]
