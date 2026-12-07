@@ -2,100 +2,113 @@
 """
 enrich_comps_epc.py — Add EPC data (bedrooms, floor area, built form) to sold comps
 
-Reads data/sold_comps.json, looks up each comp in the local EPC CSV
-(data/lr_cache/epc_bcp.csv — downloaded from get-energy-performance-data.communities.gov.uk),
-matches on postcode + house number/name, and adds:
-  - beds:       number of habitable rooms (best proxy for bedrooms)
+Reads data/sold_comps.json, looks up each comp in local EPC CSV files downloaded from
+https://get-energy-performance-data.communities.gov.uk/, and adds:
+  - beds:       number of habitable rooms
   - floor_area: total floor area m²
   - built_form: Detached / Semi-Detached / Mid-Terrace / End-Terrace etc.
   - epc_type:   House / Flat / Bungalow / Maisonette / Park home
 
-No API calls — works entirely from the local CSV.
+No API calls — works entirely from local CSV files.
 
 Usage:
-    python scripts/enrich_comps_epc.py              # enrich all comps
-    python scripts/enrich_comps_epc.py 170609783    # single property ref
+    python scripts/enrich_comps_epc.py
+        → loads all data/lr_cache/epc_*.csv files
+
+    python scripts/enrich_comps_epc.py data/lr_cache/epc_all.csv
+        → loads a single combined CSV
+
+    python scripts/enrich_comps_epc.py file1.csv file2.csv ...
+        → loads multiple named CSVs
+
+    python scripts/enrich_comps_epc.py --ref 170609783
+        → enrich only one property ref (for testing)
+
+Download area CSVs from:
+    https://get-energy-performance-data.communities.gov.uk/
+    Select: Domestic EPC → filter by local authority → download
+    Save to data/lr_cache/ and add that folder to .gitignore
 """
 
 import csv
+import glob
 import json
 import re
 import sys
 from pathlib import Path
 from collections import defaultdict
 
-COMPS_PATH = Path("data/sold_comps.json")
-EPC_CSV    = Path("data/lr_cache/epc_bcp.csv")
-OUT_PATH   = Path("data/sold_comps.json")
+COMPS_PATH   = Path("data/sold_comps.json")
+EPC_CSV_GLOBS = [
+    "data/lr_cache/epc_*.csv",
+    "data/lr_cache/certificates-*.csv",
+]
+OUT_PATH     = Path("data/sold_comps.json")
 
 
 # ---------------------------------------------------------------------------
-# Load EPC CSV into a postcode index
+# Load EPC CSVs into a postcode index
 # ---------------------------------------------------------------------------
 
-def load_epc_index(csv_path: Path) -> dict:
+def load_epc_index(csv_paths: list[Path]) -> dict:
     """
     Returns dict keyed by normalised postcode (no spaces, upper) →
-    list of dicts with keys: address1, address2, beds, floor_area, built_form, epc_type
+    list of dicts with address1, address2, beds, floor_area, built_form, epc_type
     """
-    print(f"Loading EPC data from {csv_path} …")
     index = defaultdict(list)
-    with open(csv_path, newline="", encoding="utf-8") as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            pc = row.get("postcode", "").strip().replace(" ", "").upper()
-            if not pc:
-                continue
-            index[pc].append({
-                "address1":   row.get("address1", "").strip(),
-                "address2":   row.get("address2", "").strip(),
-                "beds":       row.get("number_habitable_rooms", "").strip(),
-                "floor_area": row.get("total_floor_area", "").strip(),
-                "built_form": row.get("built_form", "").strip(),
-                "epc_type":   row.get("property_type", "").strip(),
-            })
-    print(f"  Loaded {sum(len(v) for v in index.values()):,} EPC records across {len(index):,} postcodes")
+    total = 0
+    for csv_path in csv_paths:
+        count = 0
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                pc = row.get("postcode", "").strip().replace(" ", "").upper()
+                if not pc:
+                    continue
+                index[pc].append({
+                    "address1":   row.get("address1", "").strip(),
+                    "address2":   row.get("address2", "").strip(),
+                    "beds":       row.get("number_habitable_rooms", "").strip(),
+                    "floor_area": row.get("total_floor_area", "").strip(),
+                    "built_form": row.get("built_form", "").strip(),
+                    "epc_type":   row.get("property_type", "").strip(),
+                })
+                count += 1
+        print(f"  {csv_path.name}: {count:,} records")
+        total += count
+    print(f"  Total: {total:,} EPC records across {len(index):,} postcodes\n")
     return index
 
 
 # ---------------------------------------------------------------------------
-# PAON matching
+# PAON extraction and matching
 # ---------------------------------------------------------------------------
-
-def normalise_paon(paon: str) -> str:
-    """Lower, strip, collapse whitespace."""
-    return re.sub(r"\s+", " ", paon.lower().strip())
-
 
 def extract_paon_from_address(address: str) -> str:
     """
     Extract house number/name from a Land Registry address string.
     e.g. "6, TRAFALGAR ROAD, BOURNEMOUTH" → "6"
-         "FLAT 3, 10 HIGH STREET, ..." → "FLAT 3"
+         "FLAT 3, 10 HIGH STREET, ..."    → "FLAT 3"
     """
-    # Strip and split on comma
     parts = [p.strip() for p in address.split(",")]
-    if parts:
-        return parts[0]
-    return address.strip()
+    return parts[0] if parts else address.strip()
+
+
+def normalise(s: str) -> str:
+    return re.sub(r"\s+", " ", s.lower().strip())
 
 
 def extract_number(s: str) -> str | None:
-    """Extract leading digits from a string, e.g. '42A High St' → '42'."""
     m = re.match(r"(\d+)", s.strip())
     return m.group(1) if m else None
 
 
 def match_epc_row(epc_rows: list, paon: str) -> dict | None:
     """
-    Try to find the best matching EPC row for a given PAON (house number/name).
-    Match priority:
-      0 — exact match on address1 or address2
-      1 — numeric prefix match (paon number == address leading digits)
-      2 — contains match
-    Returns the best match or None.
+    Find the best matching EPC row for a given PAON.
+    Priority: exact (0) > numeric prefix (1) > contains (2)
     """
-    norm_paon = normalise_paon(paon)
+    norm_paon = normalise(paon)
     paon_num  = extract_number(norm_paon)
 
     best_score = 99
@@ -103,23 +116,17 @@ def match_epc_row(epc_rows: list, paon: str) -> dict | None:
 
     for row in epc_rows:
         for field in ("address1", "address2"):
-            addr = normalise_paon(row[field])
+            addr = normalise(row[field])
             if not addr:
                 continue
-
-            # Exact
             if addr == norm_paon:
-                return row  # can't do better
-
-            # Numeric prefix
+                return row  # exact — can't do better
             if paon_num and extract_number(addr) == paon_num:
                 score = 1
-            # Contains
             elif norm_paon and (norm_paon in addr or addr in norm_paon):
                 score = 2
             else:
                 continue
-
             if score < best_score:
                 best_score = score
                 best_row   = row
@@ -153,29 +160,52 @@ def extract_epc_fields(row: dict) -> dict:
 # ---------------------------------------------------------------------------
 
 def main():
-    if not EPC_CSV.exists():
-        print(f"ERROR: EPC CSV not found at {EPC_CSV}")
-        print("Download from: https://get-energy-performance-data.communities.gov.uk/")
-        print("Filter to Bournemouth, Christchurch and Poole, save as data/lr_cache/epc_bcp.csv")
+    # Parse args
+    ref_filter = None
+    csv_args = []
+    i = 1
+    while i < len(sys.argv):
+        if sys.argv[i] == "--ref" and i + 1 < len(sys.argv):
+            ref_filter = sys.argv[i + 1]
+            i += 2
+        else:
+            csv_args.append(sys.argv[i])
+            i += 1
+
+    # Find CSV files
+    if csv_args:
+        csv_paths = [Path(p) for p in csv_args]
+    else:
+        csv_paths = []
+        for pattern in EPC_CSV_GLOBS:
+            csv_paths.extend(Path(p) for p in sorted(glob.glob(pattern)))
+        csv_paths = sorted(set(csv_paths))
+
+    if not csv_paths:
+        print(f"ERROR: No EPC CSV files found.")
+        print(f"Download from https://get-energy-performance-data.communities.gov.uk/")
+        print(f"and save to data/lr_cache/epc_<area>.csv")
+        sys.exit(1)
+
+    missing = [p for p in csv_paths if not p.exists()]
+    if missing:
+        for p in missing:
+            print(f"ERROR: File not found: {p}")
         sys.exit(1)
 
     if not COMPS_PATH.exists():
         print(f"ERROR: {COMPS_PATH} not found — run fetch_sold_comps.py first")
         sys.exit(1)
 
-    # Optional: single ref filter
-    ref_filter = None
-    if len(sys.argv) > 1:
-        ref_filter = sys.argv[1]
-
-    epc_index = load_epc_index(EPC_CSV)
+    print(f"Loading EPC data from {len(csv_paths)} file(s):")
+    epc_index = load_epc_index(csv_paths)
 
     with open(COMPS_PATH) as f:
         data = json.load(f)
 
-    total_comps = 0
+    total_comps   = 0
     total_enriched = 0
-    total_props = 0
+    total_props   = 0
 
     for ref, prop in data.items():
         if ref_filter and ref != ref_filter:
@@ -190,9 +220,10 @@ def main():
 
         for comp in comps:
             total_comps += 1
-            pc = comp.get("postcode", "").replace(" ", "").upper()
+            pc      = comp.get("postcode", "").replace(" ", "").upper()
             address = comp.get("address", "")
-            paon = extract_paon_from_address(address) if address else comp.get("paon", "")
+            paon    = extract_paon_from_address(address) if address else comp.get("paon", "")
+
             if not pc or not paon:
                 continue
 
