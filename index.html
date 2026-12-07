@@ -3140,11 +3140,23 @@ function renderComps(ref) {
   if (!data || !data.comps) return `<div class="detail-body"><p class="comps-summary">No comparable sales data available. Run <code>scripts/fetch_sold_comps.py</code> to fetch.</p></div>`;
   const asking = data.asking_price;
   const comps = data.comps;
-  const typeLabel = {D:'Detached',S:'Semi-det',T:'Terraced',F:'Flat',O:'Other'};
+  const lrTypeLabel = {D:'Detached',S:'Semi-det',T:'Terraced',F:'Flat',O:'Other'};
   const pct = (c) => Math.round((c.price - asking) / asking * 100);
   const priceClass = (c) => { const d = pct(c); return d > 10 ? 'above' : d < -10 ? 'below' : 'close'; };
   const pctStr = (c) => { const d = pct(c); return (d >= 0 ? '+' : '') + d + '%'; };
   const tenureLabel = {F:'Freehold',L:'Leasehold'};
+  const hasEpc = comps.some(c => c.beds || c.floor_area || c.built_form);
+
+  // Build a compact property descriptor combining EPC and LR data
+  function propDesc(c) {
+    const parts = [];
+    if (c.beds) parts.push(`${c.beds}br`);
+    if (c.floor_area) parts.push(`${Math.round(c.floor_area)}m²`);
+    // Prefer EPC built_form; fall back to LR type code
+    const form = c.built_form || lrTypeLabel[c.prop_type] || c.prop_type;
+    if (form) parts.push(form);
+    return parts.join(' · ') || '—';
+  }
 
   const rows = comps.map(c => `
     <tr>
@@ -3152,7 +3164,7 @@ function renderComps(ref) {
       <td><div class="comps-addr">${c.address.toLowerCase().replace(/\b\w/g,l=>l.toUpperCase())}</div>
           <div style="font-size:11px;color:var(--color-muted)">${c.postcode}</div></td>
       <td class="comps-meta">${c.date.slice(0,7)}</td>
-      <td><span class="comps-type">${typeLabel[c.prop_type]||c.prop_type}</span></td>
+      <td style="font-size:var(--text-xs)">${propDesc(c)}</td>
       <td class="comps-meta">${tenureLabel[c.tenure]||c.tenure}</td>
     </tr>`).join('');
 
@@ -3164,14 +3176,15 @@ function renderComps(ref) {
     <div class="comps-asking">Asking price: <strong>£${asking.toLocaleString()}</strong></div>
     <div class="comps-summary">${comps.length} comparable sales within ±45% · ${data.years_back} years · district ${data.postcode?.split(' ')[0]}
       ${avg ? ` · avg comp £${avg.toLocaleString()} (asking is <strong>${avgStr}</strong> avg)` : ''}
+      ${!hasEpc ? ' · <em>Run enrich_comps_epc.py for bedrooms &amp; floor area</em>' : ''}
     </div>
     <table class="comps-table">
       <thead><tr>
-        <th>Price</th><th>Address</th><th>Date</th><th>Type</th><th>Tenure</th>
+        <th>Price</th><th>Address</th><th>Date</th><th>Property</th><th>Tenure</th>
       </tr></thead>
       <tbody>${rows}</tbody>
     </table>
-    <div style="font-size:11px;color:var(--color-muted);margin-top:8px">Source: HM Land Registry Price Paid Data · Fetched ${data.fetched}</div>
+    <div style="font-size:11px;color:var(--color-muted);margin-top:8px">Source: HM Land Registry Price Paid Data${hasEpc?' + EPC register':''} · Fetched ${data.fetched}</div>
   </div>`;
 }
 

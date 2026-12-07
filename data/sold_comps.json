@@ -1,7 +1,7 @@
 {
   "166496951": {
     "ref": "166496951",
-    "name": "Plassey Cres, Bournemouth — Chalet Bungalow",
+    "name": "Plassey Cres, Bournemouth \u2014 Chalet Bungalow",
     "asking_price": 375000,
     "postcode": "BH9 3NQ",
     "fetched": "2026-12-06",
@@ -14,7 +14,11 @@
         "price": 335000,
         "date": "2026-10-23",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 93.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "87, MAXWELL ROAD, BOURNEMOUTH",
@@ -22,7 +26,11 @@
         "price": 490000,
         "date": "2026-10-22",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 128.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "1, GUNVILLE CRESCENT, BOURNEMOUTH",
@@ -30,7 +38,11 @@
         "price": 265000,
         "date": "2026-10-19",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 55.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "7, MARKHAM ROAD, BOURNEMOUTH",
@@ -38,7 +50,11 @@
         "price": 376000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 151.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "50, PORTESHAM GARDENS, BOURNEMOUTH",
@@ -46,7 +62,11 @@
         "price": 375500,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 63.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "22, LUTHER ROAD, BOURNEMOUTH",
@@ -54,7 +74,11 @@
         "price": 325000,
         "date": "2026-10-09",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 97.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "37, THE AVENUE, BOURNEMOUTH",
@@ -62,7 +86,11 @@
         "price": 275000,
         "date": "2026-10-09",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 91.0,
+        "built_form": "Detached",
+        "epc_type": "Maisonette"
       },
       {
         "address": "85, VICTORIA PARK ROAD, BOURNEMOUTH",
@@ -70,7 +98,11 @@
         "price": 440000,
         "date": "2026-10-09",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 88.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "3, CLAREMONT ROAD, BOURNEMOUTH",
@@ -78,7 +110,11 @@
         "price": 380000,
         "date": "2026-10-02",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 103.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "3, SPETISBURY CLOSE, BOURNEMOUTH",
@@ -86,7 +122,11 @@
         "price": 360000,
         "date": "2026-10-02",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 88.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "14, LINDEN ROAD, BOURNEMOUTH",
@@ -94,7 +134,11 @@
         "price": 318000,
         "date": "2026-10-02",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 71.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "55, WITHERMOOR ROAD, BOURNEMOUTH",
@@ -102,7 +146,11 @@
         "price": 310000,
         "date": "2026-10-01",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 81.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "72, VICTORIA AVENUE, BOURNEMOUTH",
@@ -110,7 +158,11 @@
         "price": 379000,
         "date": "2026-10-01",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 85.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "142, THE GROVE, BOURNEMOUTH",
@@ -118,7 +170,11 @@
         "price": 509000,
         "date": "2026-10-01",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 113.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "48, PARKER ROAD, BOURNEMOUTH",
@@ -126,7 +182,11 @@
         "price": 325000,
         "date": "2026-09-30",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 89.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "14, GUNVILLE CRESCENT, BOURNEMOUTH",
@@ -134,7 +194,11 @@
         "price": 207000,
         "date": "2026-09-30",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 2,
+        "floor_area": 46.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "7, KING EDWARD AVENUE, BOURNEMOUTH",
@@ -142,7 +206,11 @@
         "price": 400000,
         "date": "2026-09-29",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 105.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "94, MALVERN ROAD, BOURNEMOUTH",
@@ -150,7 +218,11 @@
         "price": 275000,
         "date": "2026-09-29",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 58.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "460, WIMBORNE ROAD, BOURNEMOUTH",
@@ -166,13 +238,17 @@
         "price": 280000,
         "date": "2026-09-25",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 96.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       }
     ]
   },
   "89951784": {
     "ref": "89951784",
-    "name": "Pentrepiod Rd, Pontypool — Stone Det",
+    "name": "Pentrepiod Rd, Pontypool \u2014 Stone Det",
     "asking_price": 425000,
     "postcode": "NP4 8PH",
     "fetched": "2026-12-06",
@@ -514,7 +590,7 @@
   },
   "173348153": {
     "ref": "173348153",
-    "name": "Winterborne Stickland — 5-Bed Semi",
+    "name": "Winterborne Stickland \u2014 5-Bed Semi",
     "asking_price": 400000,
     "postcode": "DT11 0NQ",
     "fetched": "2026-12-06",
@@ -856,7 +932,7 @@
   },
   "94290375": {
     "ref": "94290375",
-    "name": "Middle Path, Crewkerne — 6-bed Det w/ Annexe",
+    "name": "Middle Path, Crewkerne \u2014 6-bed Det w/ Annexe",
     "asking_price": 425000,
     "postcode": "TA18 8BG",
     "fetched": "2026-12-06",
@@ -1027,7 +1103,7 @@
   },
   "87130665": {
     "ref": "87130665",
-    "name": "Wraxhill Rd, Yeovil — Det with Annexe",
+    "name": "Wraxhill Rd, Yeovil \u2014 Det with Annexe",
     "asking_price": 440000,
     "postcode": "BA22 8RR",
     "fetched": "2026-12-06",
@@ -1369,7 +1445,7 @@
   },
   "168243473": {
     "ref": "168243473",
-    "name": "Stroud Park Ave, Christchurch — Bungalow",
+    "name": "Stroud Park Ave, Christchurch \u2014 Bungalow",
     "asking_price": 425000,
     "postcode": "BH23 2NA",
     "fetched": "2026-12-06",
@@ -1382,7 +1458,11 @@
         "price": 280000,
         "date": "2026-10-26",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 58.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "28, CAMPBELL ROAD, CHRISTCHURCH",
@@ -1390,7 +1470,11 @@
         "price": 300000,
         "date": "2026-10-23",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 92.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "32, VINNEYS CLOSE, CHRISTCHURCH",
@@ -1398,7 +1482,11 @@
         "price": 285000,
         "date": "2026-10-23",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 74.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "14, CUNNINGHAM CLOSE, CHRISTCHURCH",
@@ -1406,7 +1494,11 @@
         "price": 425000,
         "date": "2026-10-21",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 67.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "66, SALISBURY ROAD, CHRISTCHURCH",
@@ -1414,7 +1506,11 @@
         "price": 522000,
         "date": "2026-10-19",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 120.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "47, CHESTNUT WAY, CHRISTCHURCH",
@@ -1422,7 +1518,11 @@
         "price": 277000,
         "date": "2026-10-19",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 72.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "5, BERNARDS CLOSE, CHRISTCHURCH",
@@ -1430,7 +1530,11 @@
         "price": 335000,
         "date": "2026-10-16",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 89.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "22, HOWARD CLOSE, CHRISTCHURCH",
@@ -1438,7 +1542,11 @@
         "price": 325000,
         "date": "2026-10-16",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 80.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 53, MONTAGU PARK, WATERFORD PLACE, CHRISTCHURCH",
@@ -1446,7 +1554,11 @@
         "price": 299950,
         "date": "2026-10-14",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 72.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "42, DE HAVILLAND WAY, CHRISTCHURCH",
@@ -1454,7 +1566,11 @@
         "price": 321000,
         "date": "2026-10-14",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 68.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "25, MARTINS HILL LANE, CHRISTCHURCH",
@@ -1462,7 +1578,11 @@
         "price": 360000,
         "date": "2026-10-13",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 72.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "8, MONKSHOOD CLOSE, CHRISTCHURCH",
@@ -1470,7 +1590,11 @@
         "price": 500000,
         "date": "2026-10-12",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 99.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "95, THE MEADWAY, CHRISTCHURCH",
@@ -1478,7 +1602,11 @@
         "price": 350000,
         "date": "2026-10-12",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 74.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Bungalow"
       },
       {
         "address": "6, MUDE GARDENS, CHRISTCHURCH",
@@ -1486,7 +1614,11 @@
         "price": 440000,
         "date": "2026-10-12",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 108.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "13, WINDSOR ROAD, CHRISTCHURCH",
@@ -1494,7 +1626,11 @@
         "price": 370000,
         "date": "2026-10-08",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 65.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "12, CLIVE ROAD, CHRISTCHURCH",
@@ -1502,7 +1638,11 @@
         "price": 405000,
         "date": "2026-10-08",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 55.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "21, TRESILLIAN CLOSE, CHRISTCHURCH",
@@ -1510,7 +1650,11 @@
         "price": 325000,
         "date": "2026-10-07",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 76.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "129, SOMERFORD ROAD, CHRISTCHURCH",
@@ -1526,7 +1670,11 @@
         "price": 495000,
         "date": "2026-10-06",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 90.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "79, STOUR ROAD, CHRISTCHURCH",
@@ -1534,13 +1682,17 @@
         "price": 350000,
         "date": "2026-10-02",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 89.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       }
     ]
   },
   "95593278": {
     "ref": "95593278",
-    "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
+    "name": "Rushton Crescent, Meyrick Park \u2014 9-Bed (Two Flats)",
     "asking_price": 475000,
     "postcode": "BH3 7AT",
     "fetched": "2026-12-06",
@@ -1553,7 +1705,11 @@
         "price": 600000,
         "date": "2026-09-04",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 11,
+        "floor_area": 315.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "76, ST LUKES ROAD, BOURNEMOUTH",
@@ -1561,7 +1717,11 @@
         "price": 350000,
         "date": "2026-08-14",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 120.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "22, DE LISLE ROAD, BOURNEMOUTH",
@@ -1569,7 +1729,11 @@
         "price": 562000,
         "date": "2026-07-31",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 140.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "13, ST LUKES ROAD, BOURNEMOUTH",
@@ -1577,7 +1741,11 @@
         "price": 682500,
         "date": "2026-07-30",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 197.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "THE COACH HOUSE, 11, ALYTH ROAD, BOURNEMOUTH",
@@ -1585,7 +1753,10 @@
         "price": 630000,
         "date": "2026-07-06",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "floor_area": 145.0,
+        "built_form": "Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "3, STOKEWOOD ROAD, BOURNEMOUTH",
@@ -1593,7 +1764,11 @@
         "price": 405000,
         "date": "2026-06-24",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 8,
+        "floor_area": 143.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "1, ALINGTON ROAD, BOURNEMOUTH",
@@ -1601,7 +1776,11 @@
         "price": 500000,
         "date": "2026-05-05",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 194.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "27, BELVEDERE ROAD, BOURNEMOUTH",
@@ -1609,7 +1788,11 @@
         "price": 460000,
         "date": "2026-05-01",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 151.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "41, KINGS ROAD, BOURNEMOUTH",
@@ -1617,7 +1800,11 @@
         "price": 483000,
         "date": "2026-03-26",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 179.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "89, KEITH ROAD, BOURNEMOUTH",
@@ -1625,7 +1812,11 @@
         "price": 590000,
         "date": "2026-03-23",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 147.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "37, GERALD ROAD, BOURNEMOUTH",
@@ -1633,7 +1824,11 @@
         "price": 505000,
         "date": "2026-03-19",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 157.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 3, OAKWOOD, 2, ROSLIN ROAD SOUTH, BOURNEMOUTH",
@@ -1641,7 +1836,11 @@
         "price": 327500,
         "date": "2026-03-02",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 90.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "4, KINGS ROAD, BOURNEMOUTH",
@@ -1649,7 +1848,11 @@
         "price": 345500,
         "date": "2026-02-11",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 118.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "3, FORTESCUE ROAD, BOURNEMOUTH",
@@ -1657,7 +1860,11 @@
         "price": 425000,
         "date": "2026-01-23",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 116.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 2, 1, BRYANSTONE ROAD, BOURNEMOUTH",
@@ -1665,7 +1872,10 @@
         "price": 303000,
         "date": "2026-01-23",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "floor_area": 62.0,
+        "built_form": "Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "20B, BELVEDERE ROAD, BOURNEMOUTH",
@@ -1673,7 +1883,11 @@
         "price": 300000,
         "date": "2026-01-15",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 86.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "81A, WIMBORNE ROAD, BOURNEMOUTH",
@@ -1681,7 +1895,11 @@
         "price": 651865,
         "date": "2025-12-24",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 93.0,
+        "built_form": "Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "25A, MEYRICK PARK CRESCENT, BOURNEMOUTH",
@@ -1689,7 +1907,11 @@
         "price": 370000,
         "date": "2025-12-18",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 138.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 2, 58, STIRLING ROAD, BOURNEMOUTH",
@@ -1697,7 +1919,11 @@
         "price": 275000,
         "date": "2025-12-12",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 76.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Maisonette"
       },
       {
         "address": "27A, EAST AVENUE, BOURNEMOUTH",
@@ -1705,13 +1931,17 @@
         "price": 340000,
         "date": "2025-12-05",
         "prop_type": "O",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 135.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       }
     ]
   },
   "94861176": {
     "ref": "94861176",
-    "name": "Church Cottage, Exton — 4-bed + Annexe Potential",
+    "name": "Church Cottage, Exton \u2014 4-bed + Annexe Potential",
     "asking_price": 400000,
     "postcode": "TA22 9JT",
     "fetched": "2026-12-06",
@@ -2395,7 +2625,7 @@
   },
   "89061840": {
     "ref": "89061840",
-    "name": "Oakfields, Ham — Stone Cottage 0.6ac",
+    "name": "Oakfields, Ham \u2014 Stone Cottage 0.6ac",
     "asking_price": 450000,
     "postcode": "TA20 3HP",
     "fetched": "2026-12-06",
@@ -2566,7 +2796,7 @@
   },
   "166698845": {
     "ref": "166698845",
-    "name": "Milton Hill, Weston-super-Mare — Victorian Cottage + Annexe",
+    "name": "Milton Hill, Weston-super-Mare \u2014 Victorian Cottage + Annexe",
     "asking_price": 450000,
     "postcode": "BS22 9RE",
     "fetched": "2026-12-06",
@@ -2953,7 +3183,11 @@
         "price": 370000,
         "date": "2026-10-08",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 80.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "21, ALLENS ROAD, POOLE",
@@ -2961,7 +3195,11 @@
         "price": 370000,
         "date": "2026-10-08",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 80.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "THE CROFT, ORGANFORD ROAD, POOLE",
@@ -3049,7 +3287,11 @@
         "price": 320000,
         "date": "2026-09-10",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 75.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "2, FRANKLYN CLOSE, POOLE",
@@ -3092,7 +3334,11 @@
         "price": 271000,
         "date": "2026-10-22",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 102.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "90, AVON ROAD, BOURNEMOUTH",
@@ -3100,7 +3346,11 @@
         "price": 352500,
         "date": "2026-10-21",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 109.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "11, MORTIMER ROAD, BOURNEMOUTH",
@@ -3108,7 +3358,11 @@
         "price": 560000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 159.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "53, BRAMSHAW GARDENS, BOURNEMOUTH",
@@ -3116,7 +3370,11 @@
         "price": 270000,
         "date": "2026-10-14",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 67.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "175, QUEENS PARK AVENUE, BOURNEMOUTH",
@@ -3124,7 +3382,11 @@
         "price": 525000,
         "date": "2026-10-12",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 149.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "1, AVON WALK, 86A, AVON ROAD, BOURNEMOUTH",
@@ -3132,7 +3394,11 @@
         "price": 300000,
         "date": "2026-10-09",
         "prop_type": "F",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 390.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "10, CHESILBOURNE GROVE, BOURNEMOUTH",
@@ -3140,7 +3406,11 @@
         "price": 410000,
         "date": "2026-10-02",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 73.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "24, HUNGERFORD ROAD, BOURNEMOUTH",
@@ -3148,7 +3418,11 @@
         "price": 355000,
         "date": "2026-10-01",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 72.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "30, BUCKLERS WAY, BOURNEMOUTH",
@@ -3156,7 +3430,11 @@
         "price": 410000,
         "date": "2026-10-01",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 107.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "35, HOPKINS CLOSE, BOURNEMOUTH",
@@ -3164,7 +3442,11 @@
         "price": 290000,
         "date": "2026-09-30",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 81.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "22, GREENWAYS AVENUE, BOURNEMOUTH",
@@ -3172,7 +3454,11 @@
         "price": 264000,
         "date": "2026-09-28",
         "prop_type": "S",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 100.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "26, SHAWFORD ROAD, BOURNEMOUTH",
@@ -3180,7 +3466,11 @@
         "price": 255000,
         "date": "2026-09-28",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 111.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "7, WORDSWORTH AVENUE, BOURNEMOUTH",
@@ -3188,7 +3478,11 @@
         "price": 430000,
         "date": "2026-09-25",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 144.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "1, RICHMOND MEWS, BOURNEMOUTH",
@@ -3196,7 +3490,11 @@
         "price": 343000,
         "date": "2026-09-25",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 99.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "26, AMPFIELD ROAD, BOURNEMOUTH",
@@ -3204,7 +3502,11 @@
         "price": 345000,
         "date": "2026-09-24",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 83.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "385, CHARMINSTER ROAD, BOURNEMOUTH",
@@ -3212,7 +3514,11 @@
         "price": 326250,
         "date": "2026-09-18",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 155.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "4, TWYFORD CLOSE, BOURNEMOUTH",
@@ -3220,7 +3526,11 @@
         "price": 330000,
         "date": "2026-09-18",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 77.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "18, CRAIGMOOR AVENUE, BOURNEMOUTH",
@@ -3228,7 +3538,11 @@
         "price": 450000,
         "date": "2026-09-18",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 75.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "15, CHESILBOURNE GROVE, BOURNEMOUTH",
@@ -3236,7 +3550,11 @@
         "price": 415000,
         "date": "2026-09-18",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 72.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "27, PARKWAY DRIVE, BOURNEMOUTH",
@@ -3244,13 +3562,17 @@
         "price": 460000,
         "date": "2026-09-11",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 115.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       }
     ]
   },
   "94952355": {
     "ref": "94952355",
-    "name": "St Ives Gardens, Meyrick Park — 5-Bed Townhouse",
+    "name": "St Ives Gardens, Meyrick Park \u2014 5-Bed Townhouse",
     "asking_price": 475000,
     "postcode": "BH2 6NS",
     "fetched": "2026-12-06",
@@ -3263,7 +3585,11 @@
         "price": 284000,
         "date": "2026-09-24",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 140.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 27, AVON HOUSE, 16A, WEST CLIFF ROAD, BOURNEMOUTH",
@@ -3271,7 +3597,11 @@
         "price": 352000,
         "date": "2026-09-17",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 95.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "2, THE TRIANGLE, BOURNEMOUTH",
@@ -3279,7 +3609,11 @@
         "price": 515000,
         "date": "2026-08-25",
         "prop_type": "O",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 54.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "12, WEST HILL ROAD, BOURNEMOUTH",
@@ -3287,7 +3621,11 @@
         "price": 285000,
         "date": "2026-08-21",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 97.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 12, CHINE COURT, 3, CHINE CRESCENT ROAD, BOURNEMOUTH",
@@ -3295,7 +3633,11 @@
         "price": 280000,
         "date": "2026-08-13",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 92.0,
+        "built_form": "Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "37, NORWICH ROAD, BOURNEMOUTH",
@@ -3303,7 +3645,11 @@
         "price": 337500,
         "date": "2026-08-03",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 143.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "10A, QUEENS ROAD, BOURNEMOUTH",
@@ -3311,7 +3657,11 @@
         "price": 275000,
         "date": "2026-07-29",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 5,
+        "floor_area": 122.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "Maisonette"
       },
       {
         "address": "2, SHAFTESBURY LODGE, 3, ST ANTHONYS ROAD, BOURNEMOUTH",
@@ -3319,7 +3669,10 @@
         "price": 342000,
         "date": "2026-07-20",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "floor_area": 104.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "27, CENTRAL PARK, 8, BRANKSOME WOOD ROAD, BOURNEMOUTH",
@@ -3327,7 +3680,10 @@
         "price": 280000,
         "date": "2026-07-10",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "floor_area": 59.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "41, NORWICH ROAD, BOURNEMOUTH",
@@ -3335,7 +3691,11 @@
         "price": 337500,
         "date": "2026-07-09",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 104.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 23, LYNDON GATE, 4, CHINE CRESCENT ROAD, BOURNEMOUTH",
@@ -3343,7 +3703,11 @@
         "price": 340000,
         "date": "2026-06-30",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 85.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 1, STAUNTON HOUSE, EXETER PARK ROAD, BOURNEMOUTH",
@@ -3351,7 +3715,11 @@
         "price": 385000,
         "date": "2026-06-19",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 144.0,
+        "built_form": "Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 26, BROMPTON COURT, ST STEPHENS ROAD, BOURNEMOUTH",
@@ -3359,7 +3727,11 @@
         "price": 375000,
         "date": "2026-06-19",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 83.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "15, ST IVES GARDENS, BOURNEMOUTH",
@@ -3367,7 +3739,11 @@
         "price": 310000,
         "date": "2026-06-19",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 110.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "14, 50, BRAIDLEY ROAD, BOURNEMOUTH",
@@ -3375,7 +3751,11 @@
         "price": 315000,
         "date": "2026-06-15",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 5,
+        "floor_area": 120.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "2 BUCKINGHAM ROW, 22, QUEENS ROAD, BOURNEMOUTH",
@@ -3383,7 +3763,11 @@
         "price": 360000,
         "date": "2026-06-12",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 91.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 1, 13, ST ANTHONYS ROAD, BOURNEMOUTH",
@@ -3391,7 +3775,11 @@
         "price": 437500,
         "date": "2026-06-08",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 5,
+        "floor_area": 122.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 15, POWERSCOURT, 10, CHINE CRESCENT ROAD, BOURNEMOUTH",
@@ -3399,7 +3787,11 @@
         "price": 580000,
         "date": "2026-05-29",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 140.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 18, LYNDON GATE, 4, CHINE CRESCENT ROAD, BOURNEMOUTH",
@@ -3407,7 +3799,11 @@
         "price": 295000,
         "date": "2026-05-20",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 94.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "21, NORWICH AVENUE, BOURNEMOUTH",
@@ -3415,13 +3811,17 @@
         "price": 538000,
         "date": "2026-05-19",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 2,
+        "floor_area": 33.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       }
     ]
   },
   "88803360": {
     "ref": "88803360",
-    "name": "Old House, Catcott — 6-bed Grade II + Barn PP",
+    "name": "Old House, Catcott \u2014 6-bed Grade II + Barn PP",
     "asking_price": 425000,
     "postcode": "TA7 9HQ",
     "fetched": "2026-12-06",
@@ -3592,7 +3992,7 @@
   },
   "168382466": {
     "ref": "168382466",
-    "name": "Brook Lane, Catcott ⚠ Flood",
+    "name": "Brook Lane, Catcott \u26a0 Flood",
     "asking_price": 440000,
     "postcode": "TA7 9AD",
     "fetched": "2026-12-06",
@@ -3934,7 +4334,7 @@
   },
   "94640706": {
     "ref": "94640706",
-    "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
+    "name": "St Helier, Bishops Nympton \u2014 4-bed Det EPC C",
     "asking_price": 450000,
     "postcode": "EX36 4NZ",
     "fetched": "2026-12-06",
@@ -4105,7 +4505,7 @@
   },
   "171625592": {
     "ref": "171625592",
-    "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
+    "name": "Merthyr Dyfan Road, Barry \u2014 4-bed Det Ground Floor Shower",
     "asking_price": 355000,
     "postcode": "CF62 6LS",
     "fetched": "2026-12-06",
@@ -4276,7 +4676,7 @@
   },
   "91892733": {
     "ref": "91892733",
-    "name": "Millhams Close, Kinson — 5-Bed Det with Annexe",
+    "name": "Millhams Close, Kinson \u2014 5-Bed Det with Annexe",
     "asking_price": 437500,
     "postcode": "BH10 7LW",
     "fetched": "2026-12-06",
@@ -4289,7 +4689,11 @@
         "price": 357000,
         "date": "2026-10-27",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 84.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "264B, KINSON ROAD, BOURNEMOUTH",
@@ -4297,7 +4701,10 @@
         "price": 335000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "floor_area": 61.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "7, HOOD CRESCENT, BOURNEMOUTH",
@@ -4305,7 +4712,11 @@
         "price": 376000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 89.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "180, HOWETH ROAD, BOURNEMOUTH",
@@ -4313,7 +4724,11 @@
         "price": 450000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 135.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "8, BROOK CLOSE, BOURNEMOUTH",
@@ -4321,7 +4736,11 @@
         "price": 323000,
         "date": "2026-10-12",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 71.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "160, HILL VIEW ROAD, BOURNEMOUTH",
@@ -4329,7 +4748,11 @@
         "price": 450000,
         "date": "2026-10-09",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 101.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "76, WESTERN AVENUE, BOURNEMOUTH",
@@ -4337,7 +4760,11 @@
         "price": 510000,
         "date": "2026-10-07",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 143.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "177, HOWETH ROAD, BOURNEMOUTH",
@@ -4345,7 +4772,11 @@
         "price": 436000,
         "date": "2026-09-25",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 7,
+        "floor_area": 153.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "57, BARNES ROAD, BOURNEMOUTH",
@@ -4353,7 +4784,10 @@
         "price": 392500,
         "date": "2026-09-25",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "floor_area": 54.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "5, BROCKLEY ROAD, BOURNEMOUTH",
@@ -4361,7 +4795,11 @@
         "price": 420000,
         "date": "2026-09-24",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 91.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "1, BROOK CLOSE, BOURNEMOUTH",
@@ -4369,7 +4807,11 @@
         "price": 390000,
         "date": "2026-09-23",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 98.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "4, MORELLO MEWS, BOURNEMOUTH",
@@ -4385,7 +4827,11 @@
         "price": 330000,
         "date": "2026-09-04",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 72.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "14, DOWLANDS ROAD, BOURNEMOUTH",
@@ -4393,7 +4839,11 @@
         "price": 318000,
         "date": "2026-09-01",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 54.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "75, PINE VALE CRESCENT, BOURNEMOUTH",
@@ -4401,7 +4851,11 @@
         "price": 425000,
         "date": "2026-08-28",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 100.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "76, HILL VIEW ROAD, BOURNEMOUTH",
@@ -4409,7 +4863,11 @@
         "price": 375000,
         "date": "2026-08-28",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 97.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "41, GLENVILLE ROAD, BOURNEMOUTH",
@@ -4417,7 +4875,11 @@
         "price": 370000,
         "date": "2026-08-28",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 86.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "4, FORSYTH GARDENS, BOURNEMOUTH",
@@ -4425,7 +4887,11 @@
         "price": 300000,
         "date": "2026-08-28",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 79.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "86, SANDY WAY, BOURNEMOUTH",
@@ -4433,7 +4899,11 @@
         "price": 322500,
         "date": "2026-08-26",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 72.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "16, WEYMANS AVENUE, BOURNEMOUTH",
@@ -4441,13 +4911,17 @@
         "price": 310000,
         "date": "2026-08-24",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 90.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Bungalow"
       }
     ]
   },
   "95880693": {
     "ref": "95880693",
-    "name": "Ringwood Road, Poole — 5-Bed Chalet Bungalow",
+    "name": "Ringwood Road, Poole \u2014 5-Bed Chalet Bungalow",
     "asking_price": 444950,
     "postcode": "BH14 0AA",
     "fetched": "2026-12-06",
@@ -4460,7 +4934,11 @@
         "price": 595000,
         "date": "2026-10-29",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 100.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "10, EARLHAM DRIVE, POOLE",
@@ -4468,7 +4946,11 @@
         "price": 420000,
         "date": "2026-10-26",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 123.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "3, CHURCH MEWS, 17, CHURCH ROAD, POOLE",
@@ -4476,7 +4958,11 @@
         "price": 475000,
         "date": "2026-10-23",
         "prop_type": "T",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 2,
+        "floor_area": 33.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "2, WYNFORD ROAD, POOLE",
@@ -4484,7 +4970,11 @@
         "price": 600000,
         "date": "2026-10-23",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 119.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "1, EARLHAM DRIVE, POOLE",
@@ -4492,7 +4982,11 @@
         "price": 375000,
         "date": "2026-10-23",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 92.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "29, CHATSWORTH ROAD, POOLE",
@@ -4500,7 +4994,11 @@
         "price": 480000,
         "date": "2026-10-16",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 104.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "132, FLORENCE ROAD, POOLE",
@@ -4508,7 +5006,11 @@
         "price": 350000,
         "date": "2026-10-16",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 81.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 6, HONEYWOOD HOUSE 28-30, ALINGTON ROAD, POOLE",
@@ -4516,7 +5018,11 @@
         "price": 592500,
         "date": "2026-10-02",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 118.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 1, LINTON HOUSE, 33, SANDECOTES ROAD, POOLE",
@@ -4524,7 +5030,11 @@
         "price": 256000,
         "date": "2026-10-02",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 58.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 5, WARWICK VIEW, 9, BELLE VUE ROAD, POOLE",
@@ -4532,7 +5042,10 @@
         "price": 425000,
         "date": "2026-10-02",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 67.0,
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 3, BARILLA, 4, WINDSOR ROAD, POOLE",
@@ -4540,7 +5053,11 @@
         "price": 437000,
         "date": "2026-10-02",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 97.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "MAISONETTE, 89, SALTERNS ROAD, POOLE",
@@ -4556,7 +5073,11 @@
         "price": 365000,
         "date": "2026-09-25",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 80.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "35, BRITANNIA ROAD, POOLE",
@@ -4564,7 +5085,11 @@
         "price": 415000,
         "date": "2026-09-24",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 79.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "2A, LODGE CLOSE, POOLE",
@@ -4572,7 +5097,11 @@
         "price": 265000,
         "date": "2026-09-24",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 107.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "10, CRESCENT ROAD, POOLE",
@@ -4580,7 +5109,11 @@
         "price": 600000,
         "date": "2026-09-23",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 8,
+        "floor_area": 161.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 12, HEATHSIDE, 27, AVALON, POOLE",
@@ -4588,7 +5121,11 @@
         "price": 520000,
         "date": "2026-09-22",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 4,
+        "floor_area": 132.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       },
       {
         "address": "FLAT 6, BIRCHDALE, 25, ST OSMUNDS ROAD, POOLE",
@@ -4596,7 +5133,10 @@
         "price": 390000,
         "date": "2026-09-22",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 90.0,
+        "epc_type": "Flat"
       },
       {
         "address": "5, VERULAM ROAD, POOLE",
@@ -4604,7 +5144,11 @@
         "price": 580000,
         "date": "2026-09-22",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 110.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "6A, BALMORAL ROAD, POOLE",
@@ -4612,13 +5156,17 @@
         "price": 267500,
         "date": "2026-09-21",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 5,
+        "floor_area": 96.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Flat"
       }
     ]
   },
   "145880918": {
     "ref": "145880918",
-    "name": "Southwood Ave, Christchurch — 5-Bed Chalet (Annexe Potential)",
+    "name": "Southwood Ave, Christchurch \u2014 5-Bed Chalet (Annexe Potential)",
     "asking_price": 439950,
     "postcode": "BH23 5LL",
     "fetched": "2026-12-06",
@@ -4631,7 +5179,11 @@
         "price": 280000,
         "date": "2026-10-26",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 58.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "28, CAMPBELL ROAD, CHRISTCHURCH",
@@ -4639,7 +5191,11 @@
         "price": 300000,
         "date": "2026-10-23",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 92.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "32, VINNEYS CLOSE, CHRISTCHURCH",
@@ -4647,7 +5203,11 @@
         "price": 285000,
         "date": "2026-10-23",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 74.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "14, CUNNINGHAM CLOSE, CHRISTCHURCH",
@@ -4655,7 +5215,11 @@
         "price": 425000,
         "date": "2026-10-21",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 67.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "66, SALISBURY ROAD, CHRISTCHURCH",
@@ -4663,7 +5227,11 @@
         "price": 522000,
         "date": "2026-10-19",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 6,
+        "floor_area": 120.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "47, CHESTNUT WAY, CHRISTCHURCH",
@@ -4671,7 +5239,11 @@
         "price": 277000,
         "date": "2026-10-19",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 72.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "5, BERNARDS CLOSE, CHRISTCHURCH",
@@ -4679,7 +5251,11 @@
         "price": 335000,
         "date": "2026-10-16",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 89.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "House"
       },
       {
         "address": "22, HOWARD CLOSE, CHRISTCHURCH",
@@ -4687,7 +5263,11 @@
         "price": 325000,
         "date": "2026-10-16",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 80.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "FLAT 53, MONTAGU PARK, WATERFORD PLACE, CHRISTCHURCH",
@@ -4695,7 +5275,11 @@
         "price": 299950,
         "date": "2026-10-14",
         "prop_type": "F",
-        "tenure": "L"
+        "tenure": "L",
+        "beds": 3,
+        "floor_area": 72.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Flat"
       },
       {
         "address": "42, DE HAVILLAND WAY, CHRISTCHURCH",
@@ -4703,7 +5287,11 @@
         "price": 321000,
         "date": "2026-10-14",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 68.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "25, MARTINS HILL LANE, CHRISTCHURCH",
@@ -4711,7 +5299,11 @@
         "price": 360000,
         "date": "2026-10-13",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 72.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "8, MONKSHOOD CLOSE, CHRISTCHURCH",
@@ -4719,7 +5311,11 @@
         "price": 500000,
         "date": "2026-10-12",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 99.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "95, THE MEADWAY, CHRISTCHURCH",
@@ -4727,7 +5323,11 @@
         "price": 350000,
         "date": "2026-10-12",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 74.0,
+        "built_form": "End-Terrace",
+        "epc_type": "Bungalow"
       },
       {
         "address": "6, MUDE GARDENS, CHRISTCHURCH",
@@ -4735,7 +5335,11 @@
         "price": 440000,
         "date": "2026-10-12",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 108.0,
+        "built_form": "Mid-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "13, WINDSOR ROAD, CHRISTCHURCH",
@@ -4743,7 +5347,11 @@
         "price": 370000,
         "date": "2026-10-08",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 65.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       },
       {
         "address": "12, CLIVE ROAD, CHRISTCHURCH",
@@ -4751,7 +5359,11 @@
         "price": 405000,
         "date": "2026-10-08",
         "prop_type": "S",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 55.0,
+        "built_form": "Semi-Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "21, TRESILLIAN CLOSE, CHRISTCHURCH",
@@ -4759,7 +5371,11 @@
         "price": 325000,
         "date": "2026-10-07",
         "prop_type": "T",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 4,
+        "floor_area": 76.0,
+        "built_form": "End-Terrace",
+        "epc_type": "House"
       },
       {
         "address": "129, SOMERFORD ROAD, CHRISTCHURCH",
@@ -4775,7 +5391,11 @@
         "price": 495000,
         "date": "2026-10-06",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 3,
+        "floor_area": 90.0,
+        "built_form": "Detached",
+        "epc_type": "Bungalow"
       },
       {
         "address": "79, STOUR ROAD, CHRISTCHURCH",
@@ -4783,13 +5403,17 @@
         "price": 350000,
         "date": "2026-10-02",
         "prop_type": "D",
-        "tenure": "F"
+        "tenure": "F",
+        "beds": 5,
+        "floor_area": 89.0,
+        "built_form": "Detached",
+        "epc_type": "House"
       }
     ]
   },
   "166782104": {
     "ref": "166782104",
-    "name": "Blossom Cottage, Milborne Port — 4/5-bed Stone Cottage",
+    "name": "Blossom Cottage, Milborne Port \u2014 4/5-bed Stone Cottage",
     "asking_price": 465000,
     "postcode": "DT9 5AQ",
     "fetched": "2026-12-06",
@@ -5131,7 +5755,7 @@
   },
   "93311922": {
     "ref": "93311922",
-    "name": "Norton Fitzwarren, Taunton — 4-bed Det w/ Orchard",
+    "name": "Norton Fitzwarren, Taunton \u2014 4-bed Det w/ Orchard",
     "asking_price": 450000,
     "postcode": "TA4 1DU",
     "fetched": "2026-12-06",
@@ -5302,7 +5926,7 @@
   },
   "89492775": {
     "ref": "89492775",
-    "name": "Bryncoed Terrace, Abertridwr — 4-bed Det Period",
+    "name": "Bryncoed Terrace, Abertridwr \u2014 4-bed Det Period",
     "asking_price": 450000,
     "postcode": "CF83 4FH",
     "fetched": "2026-12-06",
@@ -5473,7 +6097,7 @@
   },
   "172306556": {
     "ref": "172306556",
-    "name": "Cwmavon Road, Blaenavon — 5-bed Det 3-storey",
+    "name": "Cwmavon Road, Blaenavon \u2014 5-bed Det 3-storey",
     "asking_price": 389000,
     "postcode": "NP4 9AB",
     "fetched": "2026-12-06",
@@ -5644,7 +6268,7 @@
   },
   "94600977": {
     "ref": "94600977",
-    "name": "Waterloo Farmhouse, Chew Magna — 5-bed + Barns",
+    "name": "Waterloo Farmhouse, Chew Magna \u2014 5-bed + Barns",
     "asking_price": 425000,
     "postcode": "BS41 8RJ",
     "fetched": "2026-12-06",
@@ -5815,7 +6439,7 @@
   },
   "92231514": {
     "ref": "92231514",
-    "name": "Henstridge, Templecombe — 4-bed Det NO Central Heating",
+    "name": "Henstridge, Templecombe \u2014 4-bed Det NO Central Heating",
     "asking_price": 425000,
     "postcode": "BA8 0SP",
     "fetched": "2026-12-06",
@@ -5986,7 +6610,7 @@
   },
   "95558772": {
     "ref": "95558772",
-    "name": "Main Road, Westonzoyland — Georgian Detached",
+    "name": "Main Road, Westonzoyland \u2014 Georgian Detached",
     "asking_price": 295000,
     "postcode": "TA7 0ED",
     "fetched": "2026-12-06",
@@ -6157,7 +6781,7 @@
   },
   "92834193": {
     "ref": "92834193",
-    "name": "Merryfield Lane, Ilton — Eco House (Unfinished)",
+    "name": "Merryfield Lane, Ilton \u2014 Eco House (Unfinished)",
     "asking_price": 425000,
     "postcode": "TA19 9HA",
     "fetched": "2026-12-06",
@@ -6328,7 +6952,7 @@
   },
   "88684395": {
     "ref": "88684395",
-    "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
+    "name": "Ty Cwtch, Garndiffaith \u2014 5-bed Det Self-Build",
     "asking_price": 450000,
     "postcode": "NP4 8PY",
     "fetched": "2026-12-06",
@@ -6499,7 +7123,7 @@
   },
   "95361171": {
     "ref": "95361171",
-    "name": "Athelney, Bridgwater — 4-bed Det Ground Floor Bed+Shower",
+    "name": "Athelney, Bridgwater \u2014 4-bed Det Ground Floor Bed+Shower",
     "asking_price": 425000,
     "postcode": "TA7 0RA",
     "fetched": "2026-12-06",
@@ -6670,7 +7294,7 @@
   },
   "170609783": {
     "ref": "170609783",
-    "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
+    "name": "The Lynch, Llanmorlais \u2014 5-bed Det w/ Land",
     "asking_price": 450000,
     "postcode": "SA4 3TH",
     "fetched": "2026-12-06",
@@ -6841,7 +7465,7 @@
   },
   "154797173": {
     "ref": "154797173",
-    "name": "Sycamore House, Rhymney — 4-bed Det 2174sqft",
+    "name": "Sycamore House, Rhymney \u2014 4-bed Det 2174sqft",
     "asking_price": 425000,
     "postcode": "NP22 5HT",
     "fetched": "2026-12-06",
@@ -7012,7 +7636,7 @@
   },
   "172217144": {
     "ref": "172217144",
-    "name": "Courtenay Cottage, Washfield — 4-bed Det EPC E",
+    "name": "Courtenay Cottage, Washfield \u2014 4-bed Det EPC E",
     "asking_price": 425000,
     "postcode": "EX16 9PF",
     "fetched": "2026-12-06",
@@ -7183,7 +7807,7 @@
   },
   "89696274": {
     "ref": "89696274",
-    "name": "Combe Street Lane, Yeovil — 4-bed Det w/ Solar",
+    "name": "Combe Street Lane, Yeovil \u2014 4-bed Det w/ Solar",
     "asking_price": 465000,
     "postcode": "BA21 3QT",
     "fetched": "2026-12-06",
@@ -7354,7 +7978,7 @@
   },
   "93367545": {
     "ref": "93367545",
-    "name": "Triscombe Cottage, Quantock Hills — 4-bed Det",
+    "name": "Triscombe Cottage, Quantock Hills \u2014 4-bed Det",
     "asking_price": 450000,
     "postcode": "TA4 3HG",
     "fetched": "2026-12-06",
@@ -7525,7 +8149,7 @@
   },
   "173937674": {
     "ref": "173937674",
-    "name": "Cruwys Morchard, Pennymoor — Grade II Listed Sunday School",
+    "name": "Cruwys Morchard, Pennymoor \u2014 Grade II Listed Sunday School",
     "asking_price": 425000,
     "postcode": "EX16 8LD",
     "fetched": "2026-12-06",
@@ -7696,7 +8320,7 @@
   },
   "90403557": {
     "ref": "90403557",
-    "name": "Canal Hill, Tiverton — Warren Cottage + Annexe",
+    "name": "Canal Hill, Tiverton \u2014 Warren Cottage + Annexe",
     "asking_price": 440000,
     "postcode": "EX16 4HX",
     "fetched": "2026-12-06",
@@ -7867,7 +8491,7 @@
   },
   "174376790": {
     "ref": "174376790",
-    "name": "Tyn Y Bryn Farm, Tonyrefail — 4-bed Grade II Listed",
+    "name": "Tyn Y Bryn Farm, Tonyrefail \u2014 4-bed Grade II Listed",
     "asking_price": 339999,
     "postcode": "CF39 8HT",
     "fetched": "2026-12-06",
