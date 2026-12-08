@@ -2661,6 +2661,9 @@ function renderDetail(p) {
       <!-- HOME EDUCATION -->
       ${renderHomeEd(p)}
 
+      <!-- ALLOTMENTS -->
+      ${renderAllotments(p)}
+
       <!-- DELETE -->
       <div style="margin-top:20px;padding-top:14px;border-top:1px solid var(--color-border);display:flex;gap:8px;flex-wrap:wrap">
         <button onclick="showEditModal('${p.ref}')"
@@ -2721,6 +2724,7 @@ function renderDetail(p) {
       <!-- ALL: Journeys + Home Ed -->
       ${renderJourneys(p)}
       ${renderHomeEd(p)}
+      ${renderAllotments(p)}
 
       <!-- ALL: Sold Comps -->
       <div class="ds"><h3>£ Sold Comparables</h3></div>
@@ -3354,6 +3358,25 @@ function renderHomeEd(p) {
     ${he.notes?`<div class="detail-desc" style="margin-top:8px;color:var(--color-muted);font-style:italic">${he.notes}</div>`:''}`;
 }
 
+
+function renderAllotments(p) {
+  const sites = p.allotments;
+  if (!sites || !sites.length) return '';
+  const rows = sites.map(s => {
+    const dist = s.distance_km < 1
+      ? `${Math.round(s.distance_km * 1000)}m`
+      : `${s.distance_km.toFixed(1)}km`;
+    const op = s.operator ? `<span style="color:var(--color-muted);font-size:11px"> · ${s.operator}</span>` : '';
+    return `<div style="display:flex;align-items:baseline;gap:8px;padding:4px 0;border-bottom:1px solid var(--color-border)">
+      <span style="font-size:12px;font-weight:600;min-width:38px;color:var(--color-primary)">${dist}</span>
+      <span style="font-size:12px">${s.name}${op}</span>
+    </div>`;
+  }).join('');
+  return `
+    <div class="ds"><h3>Allotments nearby</h3></div>
+    <div style="margin-bottom:8px">${rows}</div>
+    <div style="font-size:11px;color:var(--color-muted)">Contact your local council to ask about waiting lists.</div>`;
+}
 
 function getPhotoSections(ref,imgs){if(!imgs.length)return{'':imgs.map((s,i)=>({src:s,idx:i}))};const ov=(notes.photoSections||{})[ref];if(ov){const secs={};imgs.forEach((src,i)=>{const cat=ov[i]||'Main house';if(!secs[cat])secs[cat]=[];secs[cat].push({src,idx:i});});return secs;}const p=window._currentProp;if(!p||p.annexe!=='confirmed'||imgs.length<6)return{'':imgs.map((s,i)=>({src:s,idx:i}))};const n=imgs.length,me=Math.round(n*.55),ae=Math.round(n*.78);const secs={'Main house':imgs.slice(0,me).map((s,i)=>({src:s,idx:i})),'Annexe':imgs.slice(me,ae).map((s,i)=>({src:s,idx:me+i})),'Garden & exterior':imgs.slice(ae).map((s,i)=>({src:s,idx:ae+i}))};Object.keys(secs).forEach(k=>{if(!secs[k].length)delete secs[k];});return secs;}
 function renderPhotoSections(ref,imgs){const secs=getPhotoSections(ref,imgs),labels=Object.keys(secs),multi=labels.length>1||(labels.length===1&&labels[0]!=='');return labels.map(label=>{const hdr=multi&&label?`<div class="photo-section-hdr">${label}</div>`:'';const thumbs=secs[label].map(({src,idx})=>`<img src="${src}" data-idx="${idx}" class="${idx===0?'active-thumb':''}" onerror="this.style.display='none'" onclick="pickPhoto(this,${idx})" alt="Photo ${idx+1}" tabindex="0" role="button" aria-label="Select photo ${idx+1}" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}">`).join('');return `${hdr}<div class="gallery-thumbs">${thumbs}</div>`;}).join('');}

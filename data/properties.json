@@ -64,7 +64,44 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "EPC C is good \u2014 well-insulated. Excellent solar candidate. ASHP viable but gas is already decent; worth doing for future-proofing."
     },
-    "overall_pct": 84
+    "overall_pct": 84,
+    "allotments": [
+      {
+        "name": "Slades Farm Community Garden",
+        "osm_id": 565550792,
+        "lat": 50.7457085,
+        "lng": -1.8941278,
+        "distance_km": 0.97
+      },
+      {
+        "name": "North Bournemouth Allotments",
+        "osm_id": 48818344,
+        "lat": 50.748704,
+        "lng": -1.9012572,
+        "distance_km": 1.29
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 184934452,
+        "lat": 50.7474677,
+        "lng": -1.9039592,
+        "distance_km": 1.5
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 26268719,
+        "lat": 50.7633548,
+        "lng": -1.8999416,
+        "distance_km": 1.78
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 123519397,
+        "lat": 50.7386839,
+        "lng": -1.9198449,
+        "distance_km": 2.92
+      }
+    ]
   },
   {
     "ref": "89951784",
@@ -141,7 +178,44 @@
       "ashp_net_cost_est": 5500,
       "energy_notes": "EPC C already good. Stone construction retains heat well. Solar viable; ASHP possible but gas already reasonable."
     },
-    "overall_pct": 73
+    "overall_pct": 73,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 896095569,
+        "lat": 51.7053629,
+        "lng": -3.0343028,
+        "distance_km": 0.34
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1102381556,
+        "lat": 51.7053304,
+        "lng": -3.031898,
+        "distance_km": 0.38
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 903051270,
+        "lat": 51.7049654,
+        "lng": -3.0389227,
+        "distance_km": 0.43
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 890980764,
+        "lat": 51.6936869,
+        "lng": -3.027585,
+        "distance_km": 1.07
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 989028488,
+        "lat": 51.6996403,
+        "lng": -3.0499756,
+        "distance_km": 1.11
+      }
+    ]
   },
   {
     "ref": "88185459",
@@ -204,7 +278,44 @@
       "hospital_name": "Morriston Hospital, Swansea",
       "nearest_town": "Swansea (2 mi)"
     },
-    "postcode": "SA1 7BG"
+    "postcode": "SA1 7BG",
+    "allotments": [
+      {
+        "name": "Frederick Place Allotments",
+        "osm_id": 374589455,
+        "lat": 51.6592555,
+        "lng": -3.8779832,
+        "distance_km": 2.19
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 116545288,
+        "lat": 51.6247442,
+        "lng": -3.9220603,
+        "distance_km": 2.73
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 130006605,
+        "lat": 51.6530528,
+        "lng": -3.9443019,
+        "distance_km": 3.56
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1347764459,
+        "lat": 51.6291706,
+        "lng": -3.9439898,
+        "distance_km": 3.68
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 510795886,
+        "lat": 51.6348629,
+        "lng": -3.9478207,
+        "distance_km": 3.72
+      }
+    ]
   },
   {
     "ref": "89401392",
@@ -468,7 +579,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Typical gas-heated detached \u2014 solar is worthwhile; ASHP viable once insulation confirmed at D."
     },
-    "overall_pct": 67
+    "overall_pct": 67,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 120540780,
+        "lat": 51.0094216,
+        "lng": -3.1061533,
+        "distance_km": 0.67
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 122241950,
+        "lat": 51.0235036,
+        "lng": -3.1162709,
+        "distance_km": 1.09
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 119566064,
+        "lat": 51.0094596,
+        "lng": -3.1252125,
+        "distance_km": 1.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 31747021,
+        "lat": 51.0244261,
+        "lng": -3.0926117,
+        "distance_km": 1.45
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 269512196,
+        "lat": 51.014455,
+        "lng": -3.1289428,
+        "distance_km": 1.5
+      }
+    ]
   },
   {
     "ref": "94290375",
@@ -530,7 +678,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "EPC D + gas CH \u2014 solid starting point. ASHP viable. Solar straightforward if no conservation area."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1571421740,
+        "lat": 50.882063,
+        "lng": -2.8009822,
+        "distance_km": 0.28
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 939248478,
+        "lat": 50.8792067,
+        "lng": -2.7965395,
+        "distance_km": 0.31
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1081680788,
+        "lat": 50.871314,
+        "lng": -2.7757512,
+        "distance_km": 1.91
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 252793993,
+        "lat": 50.8727691,
+        "lng": -2.76674,
+        "distance_km": 2.36
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1002606088,
+        "lat": 50.9045231,
+        "lng": -2.785431,
+        "distance_km": 2.63
+      }
+    ]
   },
   {
     "ref": "87130665",
@@ -617,7 +802,44 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "Solar already installed \u2014 major advantage. With solar in place, adding ASHP gives excellent low-cost heating. Best energy profile of gas properties."
     },
-    "overall_pct": 64
+    "overall_pct": 64,
+    "allotments": [
+      {
+        "name": "Goar Knap Allotments",
+        "osm_id": 61389885,
+        "lat": 50.9459733,
+        "lng": -2.6181342,
+        "distance_km": 0.37
+      },
+      {
+        "name": "Elizabeth Flats",
+        "osm_id": 529043912,
+        "lat": 50.9484276,
+        "lng": -2.6275509,
+        "distance_km": 0.43
+      },
+      {
+        "name": "Hill Crest",
+        "osm_id": 474036924,
+        "lat": 50.9500951,
+        "lng": -2.6260705,
+        "distance_km": 0.53
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 474036923,
+        "lat": 50.9509457,
+        "lng": -2.6293315,
+        "distance_km": 0.73
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 474036926,
+        "lat": 50.9509351,
+        "lng": -2.6149229,
+        "distance_km": 0.84
+      }
+    ]
   },
   {
     "ref": "90989973",
@@ -661,7 +883,8 @@
       "ashp_net_cost_est": 12000,
       "energy_notes": "Oil heating in rural Wales \u2014 excellent ASHP case. Welsh Nest/ECO4 may help with costs. D rating acceptable for ASHP."
     },
-    "overall_pct": 64
+    "overall_pct": 64,
+    "allotments": []
   },
   {
     "ref": "168243473",
@@ -728,7 +951,44 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "Bungalow roofs are great for solar (large area, easy install). Gas is acceptable; ASHP future-proof option."
     },
-    "overall_pct": 62
+    "overall_pct": 62,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 869074416,
+        "lat": 50.7336091,
+        "lng": -1.7897153,
+        "distance_km": 1.24
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 869073696,
+        "lat": 50.7404104,
+        "lng": -1.7510628,
+        "distance_km": 1.6
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 29087773,
+        "lat": 50.7499828,
+        "lng": -1.7902843,
+        "distance_km": 1.8
+      },
+      {
+        "name": "Merrivale Allotments",
+        "osm_id": 868916391,
+        "lat": 50.7298058,
+        "lng": -1.8001447,
+        "distance_km": 2.08
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 100832326,
+        "lat": 50.732843,
+        "lng": -1.8040335,
+        "distance_km": 2.23
+      }
+    ]
   },
   {
     "ref": "95593278",
@@ -834,7 +1094,16 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Oil CH \u2014 ASHP high priority. Exmoor NP may affect permitted development. EPC unknown."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 895842504,
+        "lat": 51.0410773,
+        "lng": -3.5488519,
+        "distance_km": 4.85
+      }
+    ]
   },
   {
     "ref": "apex27_885144",
@@ -901,7 +1170,8 @@
       "ashp_net_cost_est": 12000,
       "energy_notes": "Rural Wales \u2014 Nest/ECO4 scheme may apply instead of BUS grant. Oil/LPG makes ASHP upgrade highly beneficial."
     },
-    "overall_pct": 61
+    "overall_pct": 61,
+    "allotments": []
   },
   {
     "ref": "168359045",
@@ -978,7 +1248,44 @@
       "ashp_net_cost_est": 12500,
       "energy_notes": "EPC C good insulation. Gas heating adequate short-term. Solar is best upgrade priority here. Welsh BUS equivalent may apply."
     },
-    "overall_pct": 60
+    "overall_pct": 60,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 34307282,
+        "lat": 51.5667207,
+        "lng": -3.9911547,
+        "distance_km": 1.01
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 917383459,
+        "lat": 51.5782385,
+        "lng": -4.000661,
+        "distance_km": 1.45
+      },
+      {
+        "name": "Upper Norton Field Allotment",
+        "osm_id": 22741206,
+        "lat": 51.5780434,
+        "lng": -4.0022031,
+        "distance_km": 1.54
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 22741210,
+        "lat": 51.5766943,
+        "lng": -4.0033137,
+        "distance_km": 1.57
+      },
+      {
+        "name": "Acre Field Allotments",
+        "osm_id": 22741220,
+        "lat": 51.5779364,
+        "lng": -4.0034713,
+        "distance_km": 1.62
+      }
+    ]
   },
   {
     "ref": "174286715",
@@ -1040,7 +1347,44 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "Electric resistance heating is very expensive \u2014 ASHP would dramatically cut bills (3-4x efficiency). Buying both cottages gives full roof for solar. High priority upgrade."
     },
-    "overall_pct": 59
+    "overall_pct": 59,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 598408809,
+        "lat": 51.1410386,
+        "lng": -2.9120276,
+        "distance_km": 2.14
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 906917364,
+        "lat": 51.1069871,
+        "lng": -2.919677,
+        "distance_km": 2.6
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 151620964,
+        "lat": 51.1335609,
+        "lng": -2.9477718,
+        "distance_km": 3.77
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 403916587,
+        "lat": 51.0899438,
+        "lng": -2.8897975,
+        "distance_km": 3.9
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 910914610,
+        "lat": 51.1409168,
+        "lng": -2.8336442,
+        "distance_km": 4.68
+      }
+    ]
   },
   {
     "ref": "89061840",
@@ -1127,7 +1471,23 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "E rating means insulation upgrades (loft/cavity, ~\u00a32-4k) ideally first. Oil+LPG dual-fuel makes ASHP ROI excellent despite upfront cost."
     },
-    "overall_pct": 59
+    "overall_pct": 59,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 674301022,
+        "lat": 50.899755,
+        "lng": -2.9921038,
+        "distance_km": 2.2
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 904145935,
+        "lat": 50.8825338,
+        "lng": -2.9712957,
+        "distance_km": 4.2
+      }
+    ]
   },
   {
     "ref": "87890067",
@@ -1243,7 +1603,45 @@
       ],
       "asd_support": "Weston General Hospital CAMHS; North Somerset SEND team.",
       "notes": "Larger town with good access to Bristol services."
-    }
+    },
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 952700312,
+        "lat": 51.3663491,
+        "lng": -2.9506732,
+        "distance_km": 0.64
+      },
+      {
+        "name": "Redpits Allotments",
+        "operator": "Weston-super-Mare Town Council",
+        "osm_id": 1087833749,
+        "lat": 51.358318,
+        "lng": -2.9385609,
+        "distance_km": 0.9
+      },
+      {
+        "name": "Kewstoke Allotments",
+        "osm_id": 279471291,
+        "lat": 51.36497,
+        "lng": -2.9291502,
+        "distance_km": 1.59
+      },
+      {
+        "name": "Hutton Moor Allotments",
+        "osm_id": 95513749,
+        "lat": 51.3458389,
+        "lng": -2.9513742,
+        "distance_km": 1.64
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1312113206,
+        "lat": 51.3513495,
+        "lng": -2.9261095,
+        "distance_km": 2.01
+      }
+    ]
   },
   {
     "ref": "172902734",
@@ -1320,7 +1718,44 @@
       "ashp_net_cost_est": 5500,
       "energy_notes": "Large gas-heated detached. Solar is worthwhile given size. ASHP viable once insulation confirmed."
     },
-    "overall_pct": 57
+    "overall_pct": 57,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 199770382,
+        "lat": 51.3142725,
+        "lng": -2.2182255,
+        "distance_km": 0.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 199772472,
+        "lat": 51.3128143,
+        "lng": -2.2043618,
+        "distance_km": 0.63
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 109916208,
+        "lat": 51.3180109,
+        "lng": -2.2247274,
+        "distance_km": 1.01
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 131236979,
+        "lat": 51.2992131,
+        "lng": -2.2329651,
+        "distance_km": 1.99
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 131236977,
+        "lat": 51.2985846,
+        "lng": -2.2338143,
+        "distance_km": 2.08
+      }
+    ]
   },
   {
     "ref": "91146600",
@@ -1425,7 +1860,44 @@
       "hospital_name": "Salisbury District Hospital",
       "nearest_town": "Wilton (2 mi) / Salisbury (5 mi)"
     },
-    "postcode": "SP2 0QN"
+    "postcode": "SP2 0QN",
+    "allotments": [
+      {
+        "name": "Westwood Allotments",
+        "osm_id": 28145710,
+        "lat": 51.0802812,
+        "lng": -1.8368599,
+        "distance_km": 1.0
+      },
+      {
+        "name": "Fisherton Farm",
+        "osm_id": 28141728,
+        "lat": 51.0791306,
+        "lng": -1.8093589,
+        "distance_km": 1.09
+      },
+      {
+        "name": "Stratford Road Allotment Site",
+        "osm_id": 28180654,
+        "lat": 51.083414,
+        "lng": -1.807711,
+        "distance_km": 1.1
+      },
+      {
+        "name": "The Butts Allotments",
+        "osm_id": 28141737,
+        "lat": 51.0808661,
+        "lng": -1.8026981,
+        "distance_km": 1.47
+      },
+      {
+        "name": "Coldharbour Lane Allotment Site",
+        "osm_id": 28141724,
+        "lat": 51.0767004,
+        "lng": -1.8049638,
+        "distance_km": 1.49
+      }
+    ]
   },
   {
     "ref": "90124704",
@@ -1478,7 +1950,44 @@
       ],
       "asd_support": "Royal Bournemouth Hospital and Dorset NHS; urban area with better access to services.",
       "notes": "Urban location with reasonable access to support services and groups."
-    }
+    },
+    "allotments": [
+      {
+        "name": "Elizabeth Gardens Allotments",
+        "osm_id": 869075350,
+        "lat": 50.7304728,
+        "lng": -1.8520284,
+        "distance_km": 0.96
+      },
+      {
+        "name": "Slades Farm Community Garden",
+        "osm_id": 565550792,
+        "lat": 50.7457085,
+        "lng": -1.8941278,
+        "distance_km": 2.52
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 252341780,
+        "lat": 50.7557764,
+        "lng": -1.8316675,
+        "distance_km": 2.94
+      },
+      {
+        "name": "North Bournemouth Allotments",
+        "osm_id": 48818344,
+        "lat": 50.748704,
+        "lng": -1.9012572,
+        "distance_km": 3.12
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 184934452,
+        "lat": 50.7474677,
+        "lng": -1.9039592,
+        "distance_km": 3.24
+      }
+    ]
   },
   {
     "ref": "94952355",
@@ -1550,7 +2059,44 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Flat/conversion limits both solar and ASHP options. Gas is manageable. Energy upgrades harder here."
     },
-    "overall_pct": 51
+    "overall_pct": 51,
+    "allotments": [
+      {
+        "name": "Elizabeth Gardens Allotments",
+        "osm_id": 869075350,
+        "lat": 50.7304728,
+        "lng": -1.8520284,
+        "distance_km": 0.18
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 252341780,
+        "lat": 50.7557764,
+        "lng": -1.8316675,
+        "distance_km": 3.33
+      },
+      {
+        "name": "Bournemouth east allotment society",
+        "osm_id": 100818801,
+        "lat": 50.7341184,
+        "lng": -1.8053093,
+        "distance_km": 3.4
+      },
+      {
+        "name": "Slades Farm Community Garden",
+        "osm_id": 565550792,
+        "lat": 50.7457085,
+        "lng": -1.8941278,
+        "distance_km": 3.44
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 100832326,
+        "lat": 50.732843,
+        "lng": -1.8040335,
+        "distance_km": 3.47
+      }
+    ]
   },
   {
     "ref": "171958844",
@@ -1598,7 +2144,44 @@
       "hospital_name": "St Mary's Hospital, Newport IoW",
       "nearest_town": "Shanklin (3 mi)"
     },
-    "postcode": "PO36 9PH"
+    "postcode": "PO36 9PH",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 122430825,
+        "lat": 50.6508532,
+        "lng": -1.1726948,
+        "distance_km": 0.28
+      },
+      {
+        "name": "Sandown Allotments",
+        "osm_id": 409784990,
+        "lat": 50.6600251,
+        "lng": -1.149128,
+        "distance_km": 1.79
+      },
+      {
+        "name": "Hyde Destructor Allotments",
+        "osm_id": 430411925,
+        "lat": 50.6345953,
+        "lng": -1.1832161,
+        "distance_km": 2.23
+      },
+      {
+        "name": "Long Meadow Allotments",
+        "osm_id": 126559199,
+        "lat": 50.6250649,
+        "lng": -1.1831124,
+        "distance_km": 3.24
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 380243368,
+        "lat": 50.6782998,
+        "lng": -1.1402584,
+        "distance_km": 3.57
+      }
+    ]
   },
   {
     "ref": "88803360",
@@ -1632,7 +2215,44 @@
       "ashp_net_cost_est": 0,
       "energy_notes": "EPC F + Grade II listed = very constrained energy options. Full fabric-first renovation needed within listed building restrictions."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 598408809,
+        "lat": 51.1410386,
+        "lng": -2.9120276,
+        "distance_km": 1.43
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 458303492,
+        "lat": 51.1611603,
+        "lng": -2.9363619,
+        "distance_km": 3.12
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 892245015,
+        "lat": 51.168521,
+        "lng": -2.9297888,
+        "distance_km": 3.2
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 151620964,
+        "lat": 51.1335609,
+        "lng": -2.9477718,
+        "distance_km": 4.0
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 910914610,
+        "lat": 51.1409168,
+        "lng": -2.8336442,
+        "distance_km": 4.44
+      }
+    ]
   },
   {
     "ref": "168382466",
@@ -1761,7 +2381,16 @@
       "ashp_net_cost_est": 13000,
       "energy_notes": "E-rated oil farmhouse in rural Wales \u2014 highest energy upgrade priority. Welsh Nest scheme may subsidise heavily. Insulation first (cavity/loft ~\u00a32-4k) then ASHP gives dramatic savings."
     },
-    "overall_pct": 49
+    "overall_pct": 49,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 841497085,
+        "lat": 51.8250975,
+        "lng": -4.5935339,
+        "distance_km": 2.77
+      }
+    ]
   },
   {
     "ref": "173985596",
@@ -1902,7 +2531,44 @@
       "hospital_name": "Conquest Hospital, Hastings",
       "nearest_town": "Battle (3 mi) / Bexhill (5 mi)"
     },
-    "postcode": "TN33 0QA"
+    "postcode": "TN33 0QA",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1180703242,
+        "lat": 50.9142847,
+        "lng": 0.4914431,
+        "distance_km": 2.25
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 838556797,
+        "lat": 50.9329006,
+        "lng": 0.5361877,
+        "distance_km": 2.46
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 186000234,
+        "lat": 50.9187316,
+        "lng": 0.4863694,
+        "distance_km": 2.69
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 271032737,
+        "lat": 50.9252661,
+        "lng": 0.4871205,
+        "distance_km": 2.92
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 271032739,
+        "lat": 50.9211812,
+        "lng": 0.480583,
+        "distance_km": 3.16
+      }
+    ]
   },
   {
     "ref": "94640706",
@@ -1936,7 +2602,23 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "EPC C with oil CH \u2014 ASHP upgrade highly worthwhile. BUS grant \u00a37,500 applicable."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Community Allotments",
+        "osm_id": 70012389,
+        "lat": 51.0132072,
+        "lng": -3.8318195,
+        "distance_km": 2.64
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 620151908,
+        "lat": 51.0166066,
+        "lng": -3.8286421,
+        "distance_km": 2.87
+      }
+    ]
   },
   {
     "ref": "171625592",
@@ -2090,7 +2772,16 @@
       "notes": "Wales has stronger legal ASD framework than England. Rural isolation of Narberth area means community travel needed."
     },
     "rank": 26,
-    "postcode": "SA67 8PD"
+    "postcode": "SA67 8PD",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 159638954,
+        "lat": 51.792979,
+        "lng": -4.7488651,
+        "distance_km": 1.26
+      }
+    ]
   },
   {
     "ref": "95880693",
@@ -2162,7 +2853,45 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Gas-heated chalet bungalow. Solar is a strong choice. ASHP possible but not urgent with gas."
     },
-    "overall_pct": 46
+    "overall_pct": 46,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 123519397,
+        "lat": 50.7386839,
+        "lng": -1.9198449,
+        "distance_km": 2.18
+      },
+      {
+        "name": "Bushell Mill Allotments",
+        "osm_id": 123654564,
+        "lat": 50.7371411,
+        "lng": -1.9850031,
+        "distance_km": 2.55
+      },
+      {
+        "name": "Tatnam Organic Patch",
+        "osm_id": 4635245,
+        "lat": 50.7281881,
+        "lng": -1.9781943,
+        "distance_km": 2.58
+      },
+      {
+        "name": "Tatnam Farm Allotments",
+        "osm_id": 4635242,
+        "lat": 50.7285496,
+        "lng": -1.9788757,
+        "distance_km": 2.59
+      },
+      {
+        "name": "Whitecliff Allotments",
+        "operator": "Bournemouth, Christchurch and Poole Council",
+        "osm_id": 868922369,
+        "lat": 50.7171896,
+        "lng": -1.9609368,
+        "distance_km": 2.97
+      }
+    ]
   },
   {
     "ref": "145880918",
@@ -2234,7 +2963,45 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Standard 1930s detached gas property. Solar is a good investment. ASHP viable at D."
     },
-    "overall_pct": 44
+    "overall_pct": 44,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 869073696,
+        "lat": 50.7404104,
+        "lng": -1.7510628,
+        "distance_km": 0.45
+      },
+      {
+        "name": "Roeshot Hill Allotments",
+        "operator": "Highcliffe and Walkford Parish Council",
+        "osm_id": 91755565,
+        "lat": 50.7468461,
+        "lng": -1.7373022,
+        "distance_km": 1.38
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 29087773,
+        "lat": 50.7499828,
+        "lng": -1.7902843,
+        "distance_km": 2.53
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 869074416,
+        "lat": 50.7336091,
+        "lng": -1.7897153,
+        "distance_km": 2.59
+      },
+      {
+        "name": "Merrivale Allotments",
+        "osm_id": 868916391,
+        "lat": 50.7298058,
+        "lng": -1.8001447,
+        "distance_km": 3.44
+      }
+    ]
   },
   {
     "ref": "89444523",
@@ -2304,7 +3071,16 @@
       "hospital_name": "Bridport Community Hospital",
       "nearest_town": "Bridport (4 mi)"
     },
-    "postcode": "DT6 6JN"
+    "postcode": "DT6 6JN",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1007582300,
+        "lat": 50.7336101,
+        "lng": -2.792142,
+        "distance_km": 3.81
+      }
+    ]
   },
   {
     "ref": "88156767",
@@ -2362,7 +3138,44 @@
       "hospital_name": "Great Western Hospital Swindon / RUH Bath",
       "nearest_town": "Chippenham (town)"
     },
-    "postcode": "SN15 1AS"
+    "postcode": "SN15 1AS",
+    "allotments": [
+      {
+        "name": "Cricketts Lane Allotments",
+        "osm_id": 36277616,
+        "lat": 51.4496758,
+        "lng": -2.1015591,
+        "distance_km": 0.8
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 36214919,
+        "lat": 51.4551024,
+        "lng": -2.1305698,
+        "distance_km": 1.3
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1005921388,
+        "lat": 51.448623,
+        "lng": -2.1311384,
+        "distance_km": 1.37
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 556144646,
+        "lat": 51.4566388,
+        "lng": -2.1343897,
+        "distance_km": 1.6
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 35043779,
+        "lat": 51.4686275,
+        "lng": -2.1207539,
+        "distance_km": 1.91
+      }
+    ]
   },
   {
     "ref": "166782104",
@@ -2396,7 +3209,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Gas CH \u2014 solid starting point. EPC unknown. ASHP viable alongside gas backup."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 580865019,
+        "lat": 50.9669597,
+        "lng": -2.4704483,
+        "distance_km": 1.66
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 897192393,
+        "lat": 50.9555443,
+        "lng": -2.5120255,
+        "distance_km": 2.33
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 446412479,
+        "lat": 50.9576988,
+        "lng": -2.5143423,
+        "distance_km": 2.53
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 579365965,
+        "lat": 50.9558459,
+        "lng": -2.5169395,
+        "distance_km": 2.68
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1280032994,
+        "lat": 50.9423726,
+        "lng": -2.5288061,
+        "distance_km": 3.68
+      }
+    ]
   },
   {
     "ref": "89767338",
@@ -2507,7 +3357,45 @@
       ],
       "asd_support": "Cardiff & Vale UHB; Pontypridd has reasonable transport links to Cardiff services.",
       "notes": "Good rail links to Cardiff for specialist services. Welsh-medium options available locally."
-    }
+    },
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 944199591,
+        "lat": 51.6121504,
+        "lng": -3.329231,
+        "distance_km": 0.54
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1005049511,
+        "lat": 51.6092989,
+        "lng": -3.3274472,
+        "distance_km": 0.72
+      },
+      {
+        "name": "Taylor's Field Allotment",
+        "operator": "Trallwn Allotment Association",
+        "osm_id": 108987204,
+        "lat": 51.6075909,
+        "lng": -3.3283937,
+        "distance_km": 0.77
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992913,
+        "lat": 51.6110927,
+        "lng": -3.3249853,
+        "distance_km": 0.84
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992914,
+        "lat": 51.6031669,
+        "lng": -3.3510759,
+        "distance_km": 1.38
+      }
+    ]
   },
   {
     "ref": "93311922",
@@ -2541,7 +3429,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Fuel and EPC both unknown \u2014 ask agent. Character house may have solid walls."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Norton Fitzwarren Allotments",
+        "osm_id": 295974290,
+        "lat": 51.0289569,
+        "lng": -3.1582801,
+        "distance_km": 0.73
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 259319968,
+        "lat": 51.0167977,
+        "lng": -3.1392962,
+        "distance_km": 1.59
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 269512196,
+        "lat": 51.014455,
+        "lng": -3.1289428,
+        "distance_km": 2.18
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 122241950,
+        "lat": 51.0235036,
+        "lng": -3.1162709,
+        "distance_km": 2.33
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 136550935,
+        "lat": 51.0336863,
+        "lng": -3.1135969,
+        "distance_km": 2.44
+      }
+    ]
   },
   {
     "ref": "89492775",
@@ -2603,7 +3528,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "EPC D + mains gas \u2014 decent starting point. ASHP viable with BUS grant. Solar straightforward for a detached."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992905,
+        "lat": 51.6008477,
+        "lng": -3.2306925,
+        "distance_km": 0.88
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 895663216,
+        "lat": 51.5990776,
+        "lng": -3.2313175,
+        "distance_km": 0.94
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 882358877,
+        "lat": 51.6104571,
+        "lng": -3.2256085,
+        "distance_km": 1.18
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 890977551,
+        "lat": 51.611267,
+        "lng": -3.2249558,
+        "distance_km": 1.24
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 312903666,
+        "lat": 51.5941058,
+        "lng": -3.2004043,
+        "distance_km": 1.44
+      }
+    ]
   },
   {
     "ref": "172306556",
@@ -2637,7 +3599,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "EPC unknown \u2014 likely poor given 1911 property needing modernisation. Full upgrade budget needed."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 919067434,
+        "lat": 51.7379218,
+        "lng": -3.0664083,
+        "distance_km": 2.02
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 555496905,
+        "lat": 51.7338477,
+        "lng": -3.1266901,
+        "distance_km": 2.36
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1035813426,
+        "lat": 51.7252564,
+        "lng": -3.1189762,
+        "distance_km": 2.49
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 555496910,
+        "lat": 51.7326823,
+        "lng": -3.1295154,
+        "distance_km": 2.59
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1035813427,
+        "lat": 51.7250565,
+        "lng": -3.1211497,
+        "distance_km": 2.61
+      }
+    ]
   },
   {
     "ref": "94600977",
@@ -2671,7 +3670,45 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Fuel and EPC unknown \u2014 farmhouse likely oil or LPG. Full upgrade budget needed alongside modernisation."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 972127543,
+        "lat": 51.3668055,
+        "lng": -2.5834864,
+        "distance_km": 2.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 904153115,
+        "lat": 51.3806455,
+        "lng": -2.6691075,
+        "distance_km": 3.82
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 671708425,
+        "lat": 51.4030797,
+        "lng": -2.6073477,
+        "distance_km": 3.97
+      },
+      {
+        "name": "Molesworth Drive Allotments",
+        "osm_id": 525678051,
+        "lat": 51.4083356,
+        "lng": -2.6138706,
+        "distance_km": 4.49
+      },
+      {
+        "name": "Goulston Road Allotments",
+        "operator": "Bristol City Council",
+        "osm_id": 1138492681,
+        "lat": 51.4124158,
+        "lng": -2.6178316,
+        "distance_km": 4.94
+      }
+    ]
   },
   {
     "ref": "92231514",
@@ -2748,7 +3785,44 @@
       "hospital_name": "Derriford Hospital, Plymouth",
       "nearest_town": "Liskeard (town)"
     },
-    "postcode": "PL14 4LJ"
+    "postcode": "PL14 4LJ",
+    "allotments": [
+      {
+        "name": "Pengover Allotments",
+        "osm_id": 199406924,
+        "lat": 50.4583136,
+        "lng": -4.4560071,
+        "distance_km": 0.7
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 908942434,
+        "lat": 50.4627516,
+        "lng": -4.4723388,
+        "distance_km": 1.26
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 904876314,
+        "lat": 50.4409115,
+        "lng": -4.4757241,
+        "distance_km": 1.68
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 233574206,
+        "lat": 50.4799871,
+        "lng": -4.4609949,
+        "distance_km": 2.96
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 469120124,
+        "lat": 50.4399105,
+        "lng": -4.4082155,
+        "distance_km": 4.11
+      }
+    ]
   },
   {
     "ref": "95558772",
@@ -2795,7 +3869,44 @@
       "groups": [],
       "asd_support": "Somerset County Council SEND team.",
       "notes": "Small village \u2014 check local home-ed networks in Bridgwater/Taunton area."
-    }
+    },
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 906917364,
+        "lat": 51.1069871,
+        "lng": -2.919677,
+        "distance_km": 0.57
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 151620964,
+        "lat": 51.1335609,
+        "lng": -2.9477718,
+        "distance_km": 3.11
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 403916587,
+        "lat": 51.0899438,
+        "lng": -2.8897975,
+        "distance_km": 3.35
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 598408809,
+        "lat": 51.1410386,
+        "lng": -2.9120276,
+        "distance_km": 3.75
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 35786780,
+        "lat": 51.1281702,
+        "lng": -2.9881611,
+        "distance_km": 4.76
+      }
+    ]
   },
   {
     "ref": "92834193",
@@ -2842,7 +3953,30 @@
       "groups": [],
       "asd_support": "Somerset SEND team; nearest services in Taunton.",
       "notes": "Small community \u2014 check Ilminster/Taunton home-ed networks."
-    }
+    },
+    "allotments": [
+      {
+        "name": "Ilminster Allotments",
+        "osm_id": 88372375,
+        "lat": 50.9294968,
+        "lng": -2.911305,
+        "distance_km": 2.71
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1009369971,
+        "lat": 50.9620651,
+        "lng": -2.8744414,
+        "distance_km": 3.31
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 778451379,
+        "lat": 50.9546,
+        "lng": -2.8476282,
+        "distance_km": 5.04
+      }
+    ]
   },
   {
     "ref": "88684395",
@@ -2899,7 +4033,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "EPC C is the best in the list. Fuel type unknown \u2014 ask agent. If gas, decent starting point; if oil/LPG, ASHP upgrade worthwhile."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 919067434,
+        "lat": 51.7379218,
+        "lng": -3.0664083,
+        "distance_km": 0.28
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1102960164,
+        "lat": 51.7212107,
+        "lng": -3.0630268,
+        "distance_km": 1.7
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 896118144,
+        "lat": 51.7131472,
+        "lng": -3.0579097,
+        "distance_km": 2.65
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1102381557,
+        "lat": 51.7174945,
+        "lng": -3.0435536,
+        "distance_km": 2.7
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1102182706,
+        "lat": 51.7115589,
+        "lng": -3.0589495,
+        "distance_km": 2.8
+      }
+    ]
   },
   {
     "ref": "95361171",
@@ -2933,7 +4104,23 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Fuel and EPC unknown. Solid-wall construction may affect insulation retrofit options."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Heale Lane Allotment Association",
+        "osm_id": 462791447,
+        "lat": 51.0209419,
+        "lng": -2.8820122,
+        "distance_km": 3.51
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 166265465,
+        "lat": 51.0188708,
+        "lng": -2.9749775,
+        "distance_km": 4.8
+      }
+    ]
   },
   {
     "ref": "170609783",
@@ -2995,7 +4182,44 @@
       "ashp_net_cost_est": 7500,
       "energy_notes": "EPC F \u2014 poor insulation; oil boiler (4-5 years old, serviced). Significant works needed to upgrade. ASHP viable but insulation improvement required first. Land area makes ground-source heat pump (GSHP) a viable alternative."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 917383457,
+        "lat": 51.6488961,
+        "lng": -4.0363365,
+        "distance_km": 1.77
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 917383456,
+        "lat": 51.6469151,
+        "lng": -4.0818547,
+        "distance_km": 2.1
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 610916974,
+        "lat": 51.6674929,
+        "lng": -4.0515024,
+        "distance_km": 3.29
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 35692101,
+        "lat": 51.6691353,
+        "lng": -4.0326181,
+        "distance_km": 3.79
+      },
+      {
+        "name": "Swansea Community Farm",
+        "osm_id": 195865026,
+        "lat": 51.6486801,
+        "lng": -3.9851927,
+        "distance_km": 4.96
+      }
+    ]
   },
   {
     "ref": "154797173",
@@ -3052,7 +4276,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "EPC C \u2014 joint best in list alongside Ty Cwtch Garndiffaith. Fuel unknown \u2014 if gas, strong starting point. ASHP viable regardless."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1292519861,
+        "lat": 51.760368,
+        "lng": -3.2901843,
+        "distance_km": 0.19
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 591032941,
+        "lat": 51.7703406,
+        "lng": -3.2911228,
+        "distance_km": 0.93
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1231773814,
+        "lat": 51.7571959,
+        "lng": -3.2797534,
+        "distance_km": 0.94
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1115980546,
+        "lat": 51.7523755,
+        "lng": -3.2776072,
+        "distance_km": 1.41
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992895,
+        "lat": 51.7446509,
+        "lng": -3.2816428,
+        "distance_km": 2.03
+      }
+    ]
   },
   {
     "ref": "173219645",
@@ -3105,7 +4366,44 @@
       "hospital_name": "Poole Hospital",
       "nearest_town": "Upton / Poole (2 mi)"
     },
-    "postcode": "BH16 5PU"
+    "postcode": "BH16 5PU",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 190524508,
+        "lat": 50.7359135,
+        "lng": -2.0444338,
+        "distance_km": 2.25
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 239602421,
+        "lat": 50.7557948,
+        "lng": -1.9917125,
+        "distance_km": 2.29
+      },
+      {
+        "name": "Broadmoor Road Allotments",
+        "osm_id": 849809235,
+        "lat": 50.7757456,
+        "lng": -2.0270965,
+        "distance_km": 2.74
+      },
+      {
+        "name": "Bushell Mill Allotments",
+        "osm_id": 123654564,
+        "lat": 50.7371411,
+        "lng": -1.9850031,
+        "distance_km": 3.12
+      },
+      {
+        "name": "Tatnam Farm Allotments",
+        "osm_id": 4635242,
+        "lat": 50.7285496,
+        "lng": -1.9788757,
+        "distance_km": 4.02
+      }
+    ]
   },
   {
     "ref": "172217144",
@@ -3139,7 +4437,44 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "EPC E + oil CH \u2014 ASHP upgrade worthwhile. Standard broadband is a significant negative for home working."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Pinnex Allotments",
+        "osm_id": 132909904,
+        "lat": 50.9112027,
+        "lng": -3.4845955,
+        "distance_km": 3.41
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 176983352,
+        "lat": 50.9099569,
+        "lng": -3.4990206,
+        "distance_km": 3.46
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 53161454,
+        "lat": 50.91198,
+        "lng": -3.4744006,
+        "distance_km": 3.56
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1047641465,
+        "lat": 50.9080962,
+        "lng": -3.4795738,
+        "distance_km": 3.84
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 152595667,
+        "lat": 50.9063933,
+        "lng": -3.4791399,
+        "distance_km": 4.03
+      }
+    ]
   },
   {
     "ref": "89696274",
@@ -3173,7 +4508,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Solar already in place \u2014 big positive. Fuel and EPC unknown."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 474036923,
+        "lat": 50.9509457,
+        "lng": -2.6293315,
+        "distance_km": 1.13
+      },
+      {
+        "name": "Hill Crest",
+        "osm_id": 474036924,
+        "lat": 50.9500951,
+        "lng": -2.6260705,
+        "distance_km": 1.21
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 474036926,
+        "lat": 50.9509351,
+        "lng": -2.6149229,
+        "distance_km": 1.4
+      },
+      {
+        "name": "Elizabeth Flats",
+        "osm_id": 529043912,
+        "lat": 50.9484276,
+        "lng": -2.6275509,
+        "distance_km": 1.4
+      },
+      {
+        "name": "Goar Knap Allotments",
+        "osm_id": 61389885,
+        "lat": 50.9459733,
+        "lng": -2.6181342,
+        "distance_km": 1.78
+      }
+    ]
   },
   {
     "ref": "174415073",
@@ -3241,7 +4613,23 @@
       "hospital_name": "Dorchester County Hospital",
       "nearest_town": "Dorchester (8 mi)"
     },
-    "postcode": "DT2 7QL"
+    "postcode": "DT2 7QL",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1007583263,
+        "lat": 50.7560675,
+        "lng": -2.4492555,
+        "distance_km": 3.62
+      },
+      {
+        "name": "Greenwood Grange Allotments",
+        "osm_id": 547760698,
+        "lat": 50.7285423,
+        "lng": -2.3925563,
+        "distance_km": 4.41
+      }
+    ]
   },
   {
     "ref": "93367545",
@@ -3298,7 +4686,17 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "EPC D + oil \u2014 ASHP high priority. AONB may affect permitted development; check before solar/ASHP."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Bishops Lydeard Allotments",
+        "operator": "Bishops Lydeard Allotment Association",
+        "osm_id": 574625276,
+        "lat": 51.0614564,
+        "lng": -3.1860914,
+        "distance_km": 3.59
+      }
+    ]
   },
   {
     "ref": "173937674",
@@ -3351,7 +4749,8 @@
       ],
       "asd_support": "Royal Devon & Exeter Hospital; some distance away.",
       "notes": "Remote rural location \u2014 plan for significant travel to reach support services."
-    }
+    },
+    "allotments": []
   },
   {
     "ref": "88055244",
@@ -3399,7 +4798,44 @@
       "hospital_name": "St Mary's Hospital, Newport IoW",
       "nearest_town": "Ryde (town)"
     },
-    "postcode": "PO33 1JF"
+    "postcode": "PO33 1JF",
+    "allotments": [
+      {
+        "name": "Quarry Road Allotments",
+        "osm_id": 219506395,
+        "lat": 50.7229897,
+        "lng": -1.1591444,
+        "distance_km": 1.18
+      },
+      {
+        "name": "Mayfield Road Allotments",
+        "osm_id": 868908594,
+        "lat": 50.7245233,
+        "lng": -1.1739817,
+        "distance_km": 1.28
+      },
+      {
+        "name": "Alfred Street Allotments",
+        "osm_id": 473923788,
+        "lat": 50.7213592,
+        "lng": -1.1651533,
+        "distance_km": 1.35
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 868900014,
+        "lat": 50.7210826,
+        "lng": -1.1620826,
+        "distance_km": 1.37
+      },
+      {
+        "name": "Marlborough Road Allotments",
+        "osm_id": 20995800,
+        "lat": 50.7181191,
+        "lng": -1.145338,
+        "distance_km": 2.08
+      }
+    ]
   },
   {
     "ref": "90403557",
@@ -3500,7 +4936,30 @@
       "hospital_name": "Great Western Hospital, Swindon",
       "nearest_town": "Cricklade (town) / Swindon (8 mi)"
     },
-    "postcode": "SN6 6AU"
+    "postcode": "SN6 6AU",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 896097455,
+        "lat": 51.6395904,
+        "lng": -1.8655144,
+        "distance_km": 1.03
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 909184041,
+        "lat": 51.6316937,
+        "lng": -1.8570111,
+        "distance_km": 1.25
+      },
+      {
+        "name": "Tadpole Garden Village Allotments",
+        "osm_id": 841517351,
+        "lat": 51.609993,
+        "lng": -1.8166303,
+        "distance_km": 4.31
+      }
+    ]
   },
   {
     "ref": "174376790",
@@ -3534,7 +4993,44 @@
       "ashp_net_cost_est": 0,
       "energy_notes": "Grade II listed \u2014 almost all energy upgrades require listed building consent. Budget for high energy costs and restricted improvement options."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "Tyn-y-Bryn Allotment",
+        "osm_id": 1192167143,
+        "lat": 51.5780934,
+        "lng": -3.4368726,
+        "distance_km": 0.14
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 883458995,
+        "lat": 51.5741262,
+        "lng": -3.4304983,
+        "distance_km": 0.5
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 915499714,
+        "lat": 51.5808696,
+        "lng": -3.4303086,
+        "distance_km": 0.58
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1022608282,
+        "lat": 51.5823953,
+        "lng": -3.4288928,
+        "distance_km": 0.78
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992931,
+        "lat": 51.5701988,
+        "lng": -3.4312509,
+        "distance_km": 0.82
+      }
+    ]
   },
   {
     "ref": "91019079",
@@ -3555,7 +5051,44 @@
     "rightmove_url": "https://www.rightmove.co.uk/properties/91019079",
     "contact_url": "",
     "duplicate_refs": [],
-    "rank": 49
+    "rank": 49,
+    "allotments": [
+      {
+        "name": "Coldharbour Lane Allotment Site",
+        "osm_id": 28141724,
+        "lat": 51.0767004,
+        "lng": -1.8049638,
+        "distance_km": 1.14
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 306938099,
+        "lat": 51.0733353,
+        "lng": -1.7813476,
+        "distance_km": 1.16
+      },
+      {
+        "name": "Warres Acre Allotments",
+        "osm_id": 79415842,
+        "lat": 51.0589438,
+        "lng": -1.8082157,
+        "distance_km": 1.35
+      },
+      {
+        "name": "Tunnel Allotments",
+        "osm_id": 293414389,
+        "lat": 51.0782367,
+        "lng": -1.7849752,
+        "distance_km": 1.35
+      },
+      {
+        "name": "London Road Allotments",
+        "osm_id": 293414387,
+        "lat": 51.0776386,
+        "lng": -1.7824392,
+        "distance_km": 1.4
+      }
+    ]
   },
   {
     "ref": "87545469",
@@ -3625,7 +5158,16 @@
       "hospital_name": "Bridport Community Hospital",
       "nearest_town": "Bridport (4 mi)"
     },
-    "postcode": "SA8 3AN"
+    "postcode": "SA8 3AN",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1007582300,
+        "lat": 50.7336101,
+        "lng": -2.792142,
+        "distance_km": 3.81
+      }
+    ]
   },
   {
     "ref": "89784342",
