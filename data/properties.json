@@ -367,7 +367,23 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Oil boiler replacement with ASHP ideal \u2014 high oil costs make payback attractive. BUS grant \u00a37,500 applicable. EPC D with good solar/ASHP potential."
     },
-    "overall_pct": 70
+    "overall_pct": 70,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1581848492,
+        "lat": 51.7667495,
+        "lng": -2.5527686,
+        "distance_km": 2.9
+      },
+      {
+        "name": "Whitecroft Allotments",
+        "osm_id": 840236517,
+        "lat": 51.7518449,
+        "lng": -2.5576168,
+        "distance_km": 3.36
+      }
+    ]
   },
   {
     "ref": "173348153",
@@ -439,7 +455,23 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "Oil heating in rural Dorset \u2014 ASHP upgrade is a priority, strong ROI. Semi limits solar slightly."
     },
-    "overall_pct": 68
+    "overall_pct": 68,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1352099708,
+        "lat": 50.8388063,
+        "lng": -2.1441095,
+        "distance_km": 1.93
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 505644039,
+        "lat": 50.8630359,
+        "lng": -2.1517511,
+        "distance_km": 4.42
+      }
+    ]
   },
   {
     "ref": "169862942",
@@ -512,7 +544,24 @@
       "hospital_name": "Musgrove Park Hospital, Taunton",
       "nearest_town": "Taunton (5 mi)"
     },
-    "postcode": "TA4 3BJ"
+    "postcode": "TA4 3BJ",
+    "allotments": [
+      {
+        "name": "Bishops Lydeard Allotments",
+        "operator": "Bishops Lydeard Allotment Association",
+        "osm_id": 574625276,
+        "lat": 51.0614564,
+        "lng": -3.1860914,
+        "distance_km": 0.87
+      },
+      {
+        "name": "Norton Fitzwarren Allotments",
+        "osm_id": 295974290,
+        "lat": 51.0289569,
+        "lng": -3.1582801,
+        "distance_km": 4.55
+      }
+    ]
   },
   {
     "ref": "90443352",
@@ -1060,7 +1109,44 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Two-flat conversion limits energy upgrade options vs detached. Gas is manageable. Limited solar roof. Energy upgrades are achievable but constrained by building type."
     },
-    "overall_pct": 62
+    "overall_pct": 62,
+    "allotments": [
+      {
+        "name": "Elizabeth Gardens Allotments",
+        "osm_id": 869075350,
+        "lat": 50.7304728,
+        "lng": -1.8520284,
+        "distance_km": 0.33
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 252341780,
+        "lat": 50.7557764,
+        "lng": -1.8316675,
+        "distance_km": 2.88
+      },
+      {
+        "name": "Bournemouth east allotment society",
+        "osm_id": 100818801,
+        "lat": 50.7341184,
+        "lng": -1.8053093,
+        "distance_km": 3.01
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 100832326,
+        "lat": 50.732843,
+        "lng": -1.8040335,
+        "distance_km": 3.1
+      },
+      {
+        "name": "Merrivale Allotments",
+        "osm_id": 868916391,
+        "lat": 50.7298058,
+        "lng": -1.8001447,
+        "distance_km": 3.38
+      }
+    ]
   },
   {
     "ref": "94861176",
@@ -1550,7 +1636,44 @@
       "hospital_name": "Royal Glamorgan Hospital / Prince Charles Hospital Merthyr",
       "nearest_town": "Pontypridd (1 mi)"
     },
-    "postcode": "CF37 1PX"
+    "postcode": "CF37 1PX",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992917,
+        "lat": 51.593638,
+        "lng": -3.3483341,
+        "distance_km": 0.33
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992916,
+        "lat": 51.5943307,
+        "lng": -3.348514,
+        "distance_km": 0.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 520397112,
+        "lat": 51.5975379,
+        "lng": -3.3530207,
+        "distance_km": 0.87
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 51979847,
+        "lat": 51.5940029,
+        "lng": -3.3295847,
+        "distance_km": 1.15
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1026992914,
+        "lat": 51.6031669,
+        "lng": -3.3510759,
+        "distance_km": 1.38
+      }
+    ]
   },
   {
     "ref": "166698845",
@@ -1807,7 +1930,44 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Gas CH \u2014 ASHP would require radiator upgrades. BUS grant \u00a37,500 applicable. EPC unknown \u2014 verify before scoring energy category fully."
     },
-    "overall_pct": 56
+    "overall_pct": 56,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 190524508,
+        "lat": 50.7359135,
+        "lng": -2.0444338,
+        "distance_km": 1.3
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 4733698,
+        "lat": 50.7166688,
+        "lng": -2.0004236,
+        "distance_km": 2.89
+      },
+      {
+        "name": "Bushell Mill Allotments",
+        "osm_id": 123654564,
+        "lat": 50.7371411,
+        "lng": -1.9850031,
+        "distance_km": 2.89
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 239602421,
+        "lat": 50.7557948,
+        "lng": -1.9917125,
+        "distance_km": 3.19
+      },
+      {
+        "name": "Tatnam Farm Allotments",
+        "osm_id": 4635242,
+        "lat": 50.7285496,
+        "lng": -1.9788757,
+        "distance_km": 3.45
+      }
+    ]
   },
   {
     "ref": "170968559",
@@ -2319,7 +2479,44 @@
       "ashp_net_cost_est": 5500,
       "energy_notes": "Oil rural \u2014 good ASHP candidate, but ground-source units risky given flood risk. Air-source ASHP fine. Solar is excellent choice. Flood risk property overall."
     },
-    "overall_pct": 50
+    "overall_pct": 50,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 598408809,
+        "lat": 51.1410386,
+        "lng": -2.9120276,
+        "distance_km": 2.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 906917364,
+        "lat": 51.1069871,
+        "lng": -2.919677,
+        "distance_km": 2.64
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 403916587,
+        "lat": 51.0899438,
+        "lng": -2.8897975,
+        "distance_km": 3.72
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 151620964,
+        "lat": 51.1335609,
+        "lng": -2.9477718,
+        "distance_km": 4.03
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 910914610,
+        "lat": 51.1409168,
+        "lng": -2.8336442,
+        "distance_km": 4.53
+      }
+    ]
   },
   {
     "ref": "89491017",
@@ -2463,7 +2660,44 @@
       "hospital_name": "Bridgwater Community Hospital / Musgrove Park Taunton",
       "nearest_town": "Bridgwater (2 mi)"
     },
-    "postcode": "TA6 5DH"
+    "postcode": "TA6 5DH",
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 154409300,
+        "lat": 51.1297708,
+        "lng": -3.008319,
+        "distance_km": 0.55
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1546099765,
+        "lat": 51.1297687,
+        "lng": -3.0083212,
+        "distance_km": 0.55
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 155359780,
+        "lat": 51.1248547,
+        "lng": -3.0090333,
+        "distance_km": 0.65
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 154409298,
+        "lat": 51.1300725,
+        "lng": -3.010438,
+        "distance_km": 0.69
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 379935202,
+        "lat": 51.1260325,
+        "lng": -2.9896771,
+        "distance_km": 0.82
+      }
+    ]
   },
   {
     "ref": "88791255",
@@ -2652,7 +2886,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Fuel and EPC unknown \u2014 ask agent. Vale of Glamorgan location, likely mains gas available."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "St Pauls Allotments",
+        "osm_id": 929229200,
+        "lat": 51.4027666,
+        "lng": -3.2805665,
+        "distance_km": 1.38
+      },
+      {
+        "name": "New Beggarswell Allotments",
+        "osm_id": 263351144,
+        "lat": 51.4048401,
+        "lng": -3.2883005,
+        "distance_km": 1.54
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 284675243,
+        "lat": 51.3929685,
+        "lng": -3.2646982,
+        "distance_km": 1.56
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 952787263,
+        "lat": 51.3947338,
+        "lng": -3.2651997,
+        "distance_km": 1.57
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 284675244,
+        "lat": 51.3938202,
+        "lng": -3.2641966,
+        "distance_km": 1.61
+      }
+    ]
   },
   {
     "ref": "91892733",
@@ -2724,7 +2995,44 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Standard gas-heated detached. Solar worthwhile at D rating. ASHP viable but not urgent."
     },
-    "overall_pct": 46
+    "overall_pct": 46,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 26268719,
+        "lat": 50.7633548,
+        "lng": -1.8999416,
+        "distance_km": 0.77
+      },
+      {
+        "name": "North Bournemouth Allotments",
+        "osm_id": 48818344,
+        "lat": 50.748704,
+        "lng": -1.9012572,
+        "distance_km": 1.19
+      },
+      {
+        "name": "Slades Farm Community Garden",
+        "osm_id": 565550792,
+        "lat": 50.7457085,
+        "lng": -1.8941278,
+        "distance_km": 1.37
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 184934452,
+        "lat": 50.7474677,
+        "lng": -1.9039592,
+        "distance_km": 1.4
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 123519397,
+        "lat": 50.7386839,
+        "lng": -1.9198449,
+        "distance_km": 2.86
+      }
+    ]
   },
   {
     "ref": "167437883",
@@ -3299,7 +3607,49 @@
       "hospital_name": "Great Western Hospital, Swindon",
       "nearest_town": "Swindon (town)"
     },
-    "postcode": "SN3 3TY"
+    "postcode": "SN3 3TY",
+    "allotments": [
+      {
+        "name": "Monkton Close Allotments",
+        "operator": "Swindon Borough Council",
+        "osm_id": 143666985,
+        "lat": 51.5517849,
+        "lng": -1.7471143,
+        "distance_km": 0.34
+      },
+      {
+        "name": "Cranmore Avenue Allotments",
+        "operator": "Swindon Borough Council",
+        "osm_id": 143665624,
+        "lat": 51.5476505,
+        "lng": -1.7518705,
+        "distance_km": 0.77
+      },
+      {
+        "name": "Dawlish Road Allotments",
+        "operator": "Swindon Borough Council",
+        "osm_id": 143665785,
+        "lat": 51.5582722,
+        "lng": -1.7439788,
+        "distance_km": 0.79
+      },
+      {
+        "name": "Bisley Close Allotments",
+        "operator": "Swindon Borough Council",
+        "osm_id": 143663454,
+        "lat": 51.5561949,
+        "lng": -1.754828,
+        "distance_km": 1.03
+      },
+      {
+        "name": "Burghley Close Allotments",
+        "operator": "Swindon Borough Council",
+        "osm_id": 143662983,
+        "lat": 51.5597601,
+        "lng": -1.7564897,
+        "distance_km": 1.37
+      }
+    ]
   },
   {
     "ref": "95157612",
@@ -3742,7 +4092,23 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "EPC F + no central heating + single glazing = needs full energy overhaul. ASHP + insulation + double glazing all required. Significant budget item."
     },
-    "overall_pct": 0
+    "overall_pct": 0,
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 513652731,
+        "lat": 50.9747775,
+        "lng": -2.3971839,
+        "distance_km": 3.17
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 580865019,
+        "lat": 50.9669597,
+        "lng": -2.4704483,
+        "distance_km": 3.95
+      }
+    ]
   },
   {
     "ref": "174938813",
@@ -4888,7 +5254,44 @@
       ],
       "asd_support": "Royal Devon & Exeter Hospital; Tiverton has community SEND support.",
       "notes": "Mid-Devon market town with good access to Exeter services."
-    }
+    },
+    "allotments": [
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 972643384,
+        "lat": 50.9037433,
+        "lng": -3.4739975,
+        "distance_km": 0.5
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 152595667,
+        "lat": 50.9063933,
+        "lng": -3.4791399,
+        "distance_km": 0.95
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 1047641465,
+        "lat": 50.9080962,
+        "lng": -3.4795738,
+        "distance_km": 1.12
+      },
+      {
+        "name": "(unnamed allotment)",
+        "osm_id": 53161454,
+        "lat": 50.91198,
+        "lng": -3.4744006,
+        "distance_km": 1.36
+      },
+      {
+        "name": "Pinnex Allotments",
+        "osm_id": 132909904,
+        "lat": 50.9112027,
+        "lng": -3.4845955,
+        "distance_km": 1.61
+      }
+    ]
   },
   {
     "ref": "88318344",
@@ -5230,6 +5633,7 @@
       "hospital_name": "Morriston Hospital, Swansea",
       "nearest_town": "Pontardawe (town)"
     },
-    "postcode": "SA8 3AN"
+    "postcode": "SA8 3AN",
+    "allotments": []
   }
 ]

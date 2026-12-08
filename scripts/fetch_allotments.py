@@ -119,6 +119,7 @@ def main():
     radius_km = RADIUS_KM
     ref_filter = None
 
+    skip_existing = False
     args = sys.argv[1:]
     i = 0
     positional = []
@@ -126,6 +127,9 @@ def main():
         if args[i] == "--radius" and i + 1 < len(args):
             radius_km = float(args[i + 1])
             i += 2
+        elif args[i] == "--skip-existing":
+            skip_existing = True
+            i += 1
         else:
             positional.append(args[i])
             i += 1
@@ -145,6 +149,9 @@ def main():
     for prop in props:
         ref = str(prop.get("ref", ""))
         if ref_filter and ref != ref_filter:
+            continue
+
+        if skip_existing and prop.get("allotments") is not None:
             continue
 
         lat = prop.get("lat")
