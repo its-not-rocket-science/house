@@ -11,7 +11,7 @@ Options:
     --refresh   Re-download the Ofcom dataset even if cached
 """
 
-import csv, io, json, sys, urllib.request, zipfile
+import csv, re, io, json, sys, urllib.request, zipfile
 from pathlib import Path
 
 DRY_RUN = "--dry-run" in sys.argv
@@ -72,71 +72,93 @@ POSTCODES = {
     "89444523":      "DT6 6JN",   # Chideock
     "89236248":      "BA14 8SP",  # St Thomas Rd, Trowbridge
     "88318344":      "SN6 6AU",   # Thames Close, Cricklade
+    # Batch of 9 Dec 2026 (representative street-level postcodes)
+    "94082046":      "SA11 1JU",  # Cook Rees Avenue, Neath
+    "89760711":      "SA18 2TL",  # Kings Road, Llandybie
+    "172469471":     "SA18 2JL",  # Wernoleu Road, Betws
+    "92086398":      "SA2 9ES",   # Lon Bedwen, Sketty
+    "94729737":      "SA5 9DJ",   # Quarry Road, Treboeth
+    "92528316":      "SA4 6TW",   # Gwydr Place, Loughor
+    "92461308":      "SA4 9DR",   # Y Llanerch, Pontlliw
 }
 
+PC_DIR = CACHE_DIR / "ofcom_pc"   # every postcode-area CSV lands here
+PC_DIR.mkdir(exist_ok=True)
+
+def _extract_all(zbytes, depth=0):
+    """Recursively extract every postcode-level CSV (skips constituency 'pcon' files)."""
+    n = 0
+    with zipfile.ZipFile(io.BytesIO(zbytes)) as z:
+        for name in z.namelist():
+            low = name.lower()
+            if "pcon" in low:
+                continue
+            if low.endswith(".zip") and depth < 3:
+                n += _extract_all(z.read(name), depth + 1)
+            elif low.endswith(".csv"):
+                (PC_DIR / Path(name).name).write_bytes(z.read(name))
+                n += 1
+    return n
+
 def download_ofcom():
-    if CACHE_CSV.exists() and not REFRESH:
-        print(f"Using cached Ofcom data ({CACHE_CSV.stat().st_size//1024//1024}MB)")
+    have = list(PC_DIR.glob("*.csv"))
+    if have and not REFRESH:
+        print(f"Using cached Ofcom data ({len(have)} CSV files)")
         return True
-    print(f"Downloading Ofcom Connected Nations 2025 data...")
+    # Manual route: drop the Ofcom zip(s) or CSVs into .broadband_cache/ and re-run
+    manual = list(CACHE_DIR.glob("*.zip"))
     try:
-        req = urllib.request.Request(OFCOM_ZIP_URL, headers={
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
-                          "AppleWebKit/537.36 (KHTML, like Gecko) "
-                          "Chrome/124.0.0.0 Safari/537.36"
-        })
-        with urllib.request.urlopen(req, timeout=180) as r:
-            data = r.read()
-        print(f"  Downloaded {len(data)//1024//1024}MB")
-        with zipfile.ZipFile(io.BytesIO(data)) as z:
-            names = z.namelist()
-            print(f"  ZIP contents: {names}")
-            # The postcode file is 202507_fixed_pc_coverage_r01.zip (nested ZIP)
-            # 'pc' = postcode level; 'pcon' = parliamentary constituency — avoid pcon
-            pc_zip = next(
-                (n for n in names if n.endswith(".zip")
-                 and "_pc_" in n and "pcon" not in n), None)
-            if pc_zip:
-                print(f"  Found nested postcode ZIP: {pc_zip}")
-                inner_zip_bytes = z.read(pc_zip)
-                with zipfile.ZipFile(io.BytesIO(inner_zip_bytes)) as z2:
-                    inner_names = z2.namelist()
-                    print(f"  Inner ZIP contents: {inner_names}")
-                    target = next(
-                        (n for n in inner_names if n.endswith(".csv")), inner_names[0])
-                    print(f"  Extracting: {target}")
-                    CACHE_CSV.write_bytes(z2.read(target))
-            else:
-                # Fallback: look for a postcode CSV directly (not pcon)
-                target = next(
-                    (n for n in names if "_pc_" in n and n.endswith(".csv")
-                     and "pcon" not in n),
-                    next((n for n in names if n.endswith(".csv")), names[0])
-                )
-                print(f"  Extracting: {target}")
-                CACHE_CSV.write_bytes(z.read(target))
-        print(f"  Cached: {CACHE_CSV} ({CACHE_CSV.stat().st_size//1024//1024}MB)")
-        return True
+        if manual:
+            for zp in manual:
+                print(f"  Extracting manually supplied {zp.name}")
+                _extract_all(zp.read_bytes())
+        else:
+            print("Downloading Ofcom Connected Nations data...")
+            req = urllib.request.Request(OFCOM_ZIP_URL, headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                              "AppleWebKit/537.36 (KHTML, like Gecko) "
+                              "Chrome/124.0.0.0 Safari/537.36"})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                data = r.read()
+            print(f"  Downloaded {len(data)//1024//1024}MB")
+            _extract_all(data)
+        have = list(PC_DIR.glob("*.csv"))
+        print(f"  Cached {len(have)} postcode CSV files in {PC_DIR}")
+        return bool(have)
     except Exception as e:
         print(f"\nERROR downloading: {e}")
-        print(f"Download manually from Ofcom Connected Nations 2025 page")
-        print(f"and save the postcode CSV as:\n  {CACHE_CSV}")
+        print("Download the Ofcom fixed-coverage zip from ofcom.org.uk (Connected Nations > data downloads),")
+        print(f"save it (unextracted) into:\n  {CACHE_DIR}\nthen re-run with --refresh")
         return False
+
+def _open_csv(p):
+    for enc in ("utf-8-sig", "cp1252"):
+        try:
+            with open(p, encoding=enc, newline="") as f:
+                f.read(1 << 20)
+            return open(p, encoding=enc, newline="")
+        except UnicodeDecodeError:
+            continue
+    return open(p, encoding="cp1252", errors="replace", newline="")
 
 def load_index():
     print("Loading Ofcom index...")
     idx = {}
-    with open(CACHE_CSV, encoding="cp1252", errors="replace", newline="") as f:
-        reader = csv.DictReader(f)
-        cols = reader.fieldnames or []
-        print(f"  Columns: {cols[:10]}")
-        for row in reader:
-            pc = (row.get("postcode") or row.get("Postcode") or
-                  row.get("POSTCODE") or row.get("pcds") or
-                  row.get("pcd") or "").replace(" ", "").upper()
-            if pc:
-                idx[pc] = row
-    print(f"  {len(idx):,} postcodes loaded\n")
+    files = sorted(PC_DIR.glob("*.csv"))
+    # prefer non-residential-split files first; residential variants fill gaps only
+    for p in files:
+        with _open_csv(p) as f:
+            reader = csv.DictReader(f)
+            for row in reader:
+                pc = (row.get("postcode") or row.get("Postcode") or row.get("POSTCODE")
+                      or row.get("pcds") or row.get("pcd") or row.get("postcode_space") or "")
+                pc = pc.replace(" ", "").upper()
+                if pc and pc not in idx:
+                    idx[pc] = row
+    print(f"  {len(idx):,} postcodes from {len(files)} files")
+    areas = {re.match(r"[A-Z]+", k).group() for k in idx if re.match(r"[A-Z]+", k)}
+    print(f"  Postcode areas present: {len(areas)} (SA {'yes' if 'SA' in areas else 'MISSING'}, "
+          f"NP {'yes' if 'NP' in areas else 'MISSING'}, CF {'yes' if 'CF' in areas else 'MISSING'})\n")
     return idx
 
 def lookup(idx, postcode):

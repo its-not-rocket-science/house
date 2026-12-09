@@ -142,7 +142,7 @@ def main():
         print(f"ERROR: {PROPS_PATH} not found")
         sys.exit(1)
 
-    with open(PROPS_PATH) as f:
+    with open(PROPS_PATH, encoding="utf-8") as f:
         props = json.load(f)
 
     updated = 0
@@ -194,7 +194,7 @@ def main():
         updated += 1
 
         # Save after each property so progress isn't lost on error
-        with open(PROPS_PATH, "w") as f:
+        with open(PROPS_PATH, "w", encoding="utf-8") as f:
             json.dump(props, f, indent=2)
 
         time.sleep(SLEEP)
