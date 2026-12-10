@@ -127,6 +127,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 .ov-row input[type=checkbox]{width:13px;height:13px;cursor:pointer;accent-color:#2563eb;flex-shrink:0}
 .ov-swatch{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(0,0,0,.3);flex-shrink:0}
 .ov-row.ov-loading{opacity:.55}
+.ov-all{padding:4px 13px 4px;margin:0;border-bottom:1px solid #e5e7eb;font-weight:600;color:#333;border-radius:0}
+.ov-all.partial{color:#9ca3af}
+.ov-all.partial input{opacity:.55}
 #overlay-status{position:absolute;top:8px;left:50%;transform:translateX(-50%);z-index:800;
   background:rgba(0,0,0,.72);color:#fff;font-size:11px;padding:4px 12px;border-radius:12px;
   display:none;pointer-events:none;white-space:nowrap}
@@ -944,6 +947,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
       <div id="overlay-status"></div>
       <div id="overlay-panel">
         <div id="overlay-panel-hdr">🗂 Map Overlays</div>
+        <label class="ov-row ov-all" id="ov-all-row"><input type="checkbox" id="ov-all" onchange="toggleAllOverlays(this.checked)">Select all</label>
 
         <div class="ov-group">
           <div class="ov-group-label">⛏ Mining &amp; Ground Risk</div>
@@ -1550,6 +1554,30 @@ function toggleOverlayPanel() {
     if (document.getElementById('app').classList.contains('map-hidden')) toggleMap();
   }
 }
+
+async function toggleAllOverlays(on) {
+  const boxes = [...document.querySelectorAll('#overlay-panel .ov-group input[type=checkbox]')];
+  for (const b of boxes) {
+    if (b.checked !== on) {
+      b.checked = on;
+      await toggleOverlay(b.id.replace(/^ov-/, ''), on);
+    }
+  }
+  updateSelectAll();
+}
+function updateSelectAll() {
+  const boxes = [...document.querySelectorAll('#overlay-panel .ov-group input[type=checkbox]')];
+  const n = boxes.filter(b => b.checked).length;
+  const all = document.getElementById('ov-all');
+  if (!all) return;
+  all.checked = n === boxes.length;
+  all.indeterminate = n > 0 && n < boxes.length;
+  document.getElementById('ov-all-row').classList.toggle('partial', n < boxes.length);
+}
+document.addEventListener('change', e => {
+  if (e.target.matches && e.target.matches('#overlay-panel .ov-group input[type=checkbox]')) updateSelectAll();
+});
+updateSelectAll();
 
 async function toggleOverlay(id, on) {
   if (!map && on) {
