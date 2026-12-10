@@ -12869,7 +12869,7 @@
   },
   "89760711": {
     "ref": "89760711",
-    "overall_pct": 33,
+    "overall_pct": 32,
     "scores": [
       {
         "cat": "Annexe",
@@ -13014,16 +13014,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -13900,7 +13900,7 @@
   },
   "93437145": {
     "ref": "93437145",
-    "overall_pct": 55,
+    "overall_pct": 61,
     "scores": [
       {
         "cat": "Annexe",
@@ -14045,16 +14045,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 14)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "4 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -14221,16 +14221,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 11)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -14248,6 +14248,185 @@
       "No annexe — mum would share the main house (ground-floor bedroom + walk-in shower helps)",
       "EPC D — insulation/glazing upgrades likely",
       "Listed/conservation status not stated — check before offering"
+    ]
+  },
+  "95726256": {
+    "ref": "95726256",
+    "overall_pct": 47,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe. Detached garage with games room/playroom and store at the rear of the driveway — the only candidate for separate use.",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe; garage/games room conversion would need planning/building control (and AONB considerations)",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 2,
+        "note": "Ground-floor dining room can be the fifth bedroom per listing — confirm size and door widths",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "Ground-floor cloakroom only — no ground-floor shower mentioned",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Oil-fired central heating confirmed — higher running cost and carbon; ASHP upgrade plausible (1999 build)",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Mains drainage, but PUMPED from a unit in the garage/games room — pump age, servicing and failure/power-cut risk to confirm",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — check EA flood map for TA20 4QB",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not stated in listing; built 1999 so unlikely to be listed — property is in the Dorset AONB",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No forward chain",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£25–55k under £480k budget (guide £425k, open guide up to £450k) — some scope",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Detached garage/games room + two receptions + conservatory",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "oil — expensive fossil fuel; ASHP upgrade high priority",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 2,
+        "note": "EPC D — average — adequate for heat pump",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (10/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      }
+    ],
+    "questions": [
+      "Oil: tank size, age and position, last fill and annual oil cost? Boiler age and last service?",
+      "How big is the garden (approximate size/frontage and rear plot)? Is there room for growing space or a play area?",
+      "What does the sewage pump do: age, servicing, alarm, who maintains it, and what happens in a power cut?",
+      "Ground-floor shower: could the cloakroom or dining room take a wet room (mum's room)?",
+      "Open guide £425–450k: what price would the sellers accept, and why are they selling?",
+      "AONB: any planning restrictions that affect extending or converting the garage?",
+      "Broadband: actual speeds at the property (listing says standard up to 2Mbps, superfast up to 80Mbps)",
+      "Flood risk, listed/conservation status, council tax band F — confirm",
+      "Are there allotments or grazing land available in Thorncombe?"
+    ],
+    "red_flags": [
+      "OIL-FIRED heating — higher running costs than gas; tank maintenance",
+      "Garden size not stated and may be small for the plan",
+      "No annexe, and no ground-floor shower (cloakroom only)",
+      "Pumped drainage adds a failure point",
+      "Broadband may be slow (standard up to 2Mbps; superfast up to 80Mbps predicted)",
+      "Council tax band F is high"
     ]
   }
 }

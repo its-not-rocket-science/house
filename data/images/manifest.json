@@ -7845,5 +7845,50 @@
       "data/images/93437145/floorplan_01.jpeg",
       "data/images/93437145/floorplan_02.jpeg"
     ]
+  },
+  "95726256": {
+    "name": "Orchard Lane, Thorncombe — 5-bed Det (Holly House), Oil CH",
+    "photos": [
+      "data/images/95726256/photo_01.jpeg",
+      "data/images/95726256/photo_02.jpeg",
+      "data/images/95726256/photo_03.jpeg",
+      "data/images/95726256/photo_04.jpeg",
+      "data/images/95726256/photo_05.jpeg",
+      "data/images/95726256/photo_06.jpeg",
+      "data/images/95726256/photo_07.jpeg",
+      "data/images/95726256/photo_08.jpeg",
+      "data/images/95726256/photo_09.jpeg",
+      "data/images/95726256/photo_10.jpeg",
+      "data/images/95726256/photo_11.jpeg",
+      "data/images/95726256/photo_12.jpeg",
+      "data/images/95726256/photo_13.jpeg",
+      "data/images/95726256/photo_14.jpeg",
+      "data/images/95726256/photo_15.jpeg",
+      "data/images/95726256/photo_16.jpeg",
+      "data/images/95726256/photo_17.jpeg",
+      "data/images/95726256/photo_18.jpeg",
+      "data/images/95726256/photo_19.jpeg",
+      "data/images/95726256/photo_20.jpeg",
+      "data/images/95726256/photo_21.jpeg",
+      "data/images/95726256/photo_22.jpeg",
+      "data/images/95726256/photo_23.jpeg",
+      "data/images/95726256/photo_24.jpeg",
+      "data/images/95726256/photo_25.jpeg",
+      "data/images/95726256/photo_26.jpeg",
+      "data/images/95726256/photo_27.jpeg",
+      "data/images/95726256/photo_28.jpeg",
+      "data/images/95726256/photo_29.jpeg",
+      "data/images/95726256/photo_30.jpeg",
+      "data/images/95726256/photo_31.jpeg",
+      "data/images/95726256/photo_32.jpeg",
+      "data/images/95726256/photo_33.jpeg",
+      "data/images/95726256/photo_34.jpeg",
+      "data/images/95726256/photo_35.png",
+      "data/images/95726256/photo_36.png"
+    ],
+    "floorplans": [
+      "data/images/95726256/floorplan_01.jpeg",
+      "data/images/95726256/floorplan_02.jpeg"
+    ]
   }
 }
