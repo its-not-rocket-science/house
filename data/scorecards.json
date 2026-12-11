@@ -7447,195 +7447,6 @@
       "225 min from UB7 — longest journey of all candidates"
     ]
   },
-  "90989973": {
-    "ref": "90989973",
-    "overall_pct": 64,
-    "scores": [
-      {
-        "cat": "Annexe",
-        "label": "Annexe status",
-        "score": 3,
-        "note": "Fully self-contained 1-bed annexe with private entrance ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Independent entrance",
-        "score": 3,
-        "note": "Private entrance confirmed in listing ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Shower / wetroom",
-        "score": 3,
-        "note": "Walk-in shower en-suite in annexe confirmed ✓. Main bathroom also has walk-in shower cubicle.",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Kitchen",
-        "score": 3,
-        "note": "Annexe kitchen confirmed — gas hob, electric oven, dishwasher, fridge ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Planning / BC",
-        "score": 1,
-        "note": "No planning/BC info in listing — confirm with agent. Annexe appears purpose-built.",
-        "resolved": false
-      },
-      {
-        "cat": "Smoke",
-        "label": "Physical separation",
-        "score": 3,
-        "note": "Self-contained annexe with private entrance — fully separate ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Mobility",
-        "label": "Ground floor bedroom",
-        "score": 3,
-        "note": "Annexe bedroom is ground floor ✓. Main house: Bedroom 1 has French doors to garden — likely ground floor too.",
-        "resolved": true
-      },
-      {
-        "cat": "Mobility",
-        "label": "Walk-in shower",
-        "score": 3,
-        "note": "Walk-in shower in annexe en-suite ✓. Also in main bathroom.",
-        "resolved": true
-      },
-      {
-        "cat": "Heating",
-        "label": "Fuel type",
-        "score": 1,
-        "note": "Gas heating (Bertazzoni range, gas hob in annexe). Log burners. EPC D — no ASHP or heat pump. Higher running costs than heat pump properties.",
-        "resolved": true
-      },
-      {
-        "cat": "Heating",
-        "label": "Solar / Heat pump",
-        "score": 0,
-        "note": "No solar or heat pump mentioned. EPC D. Would benefit from ASHP installation.",
-        "resolved": true
-      },
-      {
-        "cat": "Drainage",
-        "label": "Drainage type",
-        "score": 3,
-        "note": "Mains water supply confirmed ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Risk",
-        "label": "Flood risk",
-        "score": 3,
-        "note": "Very low flood risk confirmed (NRW, SA3 1HD) — rivers, sea and surface water all <0.1%/yr ✓. Despite Loughor Estuary proximity.",
-        "resolved": true
-      },
-      {
-        "cat": "Risk",
-        "label": "Listed building",
-        "score": 3,
-        "note": "Not listed ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Transaction",
-        "label": "Chain",
-        "score": 0,
-        "note": "Chain status not mentioned in listing — confirm with agent.",
-        "resolved": false
-      },
-      {
-        "cat": "Transaction",
-        "label": "Budget headroom",
-        "score": 1,
-        "note": "£475k offers over — AT budget limit. Council Tax Band G adds ~£3,500/yr running costs. Gas heating adds further.",
-        "resolved": true
-      },
-      {
-        "cat": "Space",
-        "label": "Play room",
-        "score": 2,
-        "note": "3 beds in main + 1 in annexe. Lounge/diner large (22'1x11'0). Double garage could serve as play space.",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Heating fuel / system",
-        "score": 0,
-        "note": "oil — expensive fossil fuel; ASHP upgrade high priority",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Solar viability",
-        "score": 2,
-        "note": "Good solar viability — detached/suitable roof",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "EPC insulation rating",
-        "score": 2,
-        "note": "EPC D — average — adequate for heat pump",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Net upgrade cost (solar + heat pump)",
-        "score": 0,
-        "note": "Solar ~£9,000 + ASHP net ~£12,000 = ~£21,000 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (18/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 9/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Limited amenities — rural/suburban (weighted score 2)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      }
-    ],
-    "questions": [
-      "Has the annexe got planning permission and building control approval? Does it have its own council tax band?",
-      "Is there an onward chain?",
-      "What is the drainage — mains or private (septic/treatment plant)?",
-      "What is the flood risk for the specific plot — the estuary/salt marsh proximity?",
-      "Is there broadband — speeds and provider at SA3 1HD?",
-      "Would the vendors consider fitting an ASHP given the EPC D rating and lack of heat pump?",
-      "Can we arrange a viewing — note we have an existing relationship with Rebecca Turner for Pantygyfelia."
-    ],
-    "red_flags": [
-      "Gas heating only — EPC D. No ASHP or solar. Higher running costs; budget for ASHP upgrade.",
-      "Council Tax Band G — approximately £3,500/yr, significantly higher than other properties in search.",
-      "£475k offers over — at absolute budget limit. Gas heating + Band G council tax add significant running costs.",
-      "Drainage unknown — likely private in this rural hamlet location."
-    ]
-  },
   "91892733": {
     "ref": "91892733",
     "overall_pct": 46,
@@ -9811,201 +9622,6 @@
       "Council tax Band D (Caerphilly) — good, but Caerphilly CBC is a Welsh authority so council tax may differ from English equivalent"
     ]
   },
-  "154797173": {
-    "ref": "154797173",
-    "overall_pct": 33,
-    "scores": [
-      {
-        "cat": "Annexe",
-        "label": "Independent entrance",
-        "score": 1,
-        "note": "No annexe currently. Integral double garage (full length of house, storage above) explicitly marketed as annexe conversion potential — rear garden access door noted. Best garage-conversion candidate in the list.",
-        "resolved": false
-      },
-      {
-        "cat": "Annexe",
-        "label": "Shower / wetroom",
-        "score": 0,
-        "note": "No annexe yet — would need to be added in conversion",
-        "resolved": false
-      },
-      {
-        "cat": "Annexe",
-        "label": "Kitchen/kitchenette",
-        "score": 0,
-        "note": "No annexe yet — would need to be added in conversion",
-        "resolved": false
-      },
-      {
-        "cat": "Annexe",
-        "label": "Planning / building control",
-        "score": 0,
-        "note": "Garage conversion to annexe subject to planning — ask agent if any pre-app advice sought",
-        "resolved": false
-      },
-      {
-        "cat": "Smoke separation",
-        "label": "Physical separation",
-        "score": 1,
-        "note": "Integral garage — connected to house. Full separation would need building work",
-        "resolved": false
-      },
-      {
-        "cat": "Mobility",
-        "label": "Ground floor bedroom",
-        "score": 0,
-        "note": "No ground floor bedroom — all 4 beds upstairs",
-        "resolved": true
-      },
-      {
-        "cat": "Mobility",
-        "label": "Walk-in shower / wetroom",
-        "score": 1,
-        "note": "Ground floor WC only. En-suite upstairs has large walk-in shower but that is first floor",
-        "resolved": true
-      },
-      {
-        "cat": "Heating",
-        "label": "Fuel type",
-        "score": 0,
-        "note": "Heating type not stated — ask agent. Town property so gas likely but not confirmed",
-        "resolved": false
-      },
-      {
-        "cat": "Drainage",
-        "label": "Drainage type",
-        "score": 2,
-        "note": "Town centre Rhymney — mains drainage very likely; not confirmed in listing. Ask agent.",
-        "resolved": false
-      },
-      {
-        "cat": "Connectivity",
-        "label": "Broadband",
-        "score": 3,
-        "note": "NP22 5HT Rhymney: neighbouring postcodes NP22 5AF and 5DF both 100% gigabit. Very likely gigabit at this address ✓",
-        "resolved": false
-      },
-      {
-        "cat": "Risk",
-        "label": "Flood risk",
-        "score": 1,
-        "note": "Rhymney sits in a valley with the River Rhymney running through. Old Brewery Lane — check EA flood map for NP22 5HT carefully",
-        "resolved": false
-      },
-      {
-        "cat": "Risk",
-        "label": "Listed building",
-        "score": 3,
-        "note": "Not listed — detached family home, not period heritage building ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Transaction",
-        "label": "Chain",
-        "score": 0,
-        "note": "Chain status not stated — first sale in 40+ years; original owner likely. Ask agent.",
-        "resolved": false
-      },
-      {
-        "cat": "Transaction",
-        "label": "Budget headroom",
-        "score": 2,
-        "note": "£55k under budget at £425k. Reduced from £439,950 — may have scope to negotiate further",
-        "resolved": true
-      },
-      {
-        "cat": "Space",
-        "label": "Play room",
-        "score": 2,
-        "note": "Two large receptions (lounge 26'4\" x 13'7\") + kitchen/diner + utility — plenty of space to designate play area; no dedicated playroom named",
-        "resolved": true
-      },
-      {
-        "cat": "Heating",
-        "label": "Solar / Heat pump",
-        "score": 1,
-        "note": "EPC C — good base. Fuel unknown. ASHP viable (BUS grant £7,500). Solar viable on detached plot — check south aspect in valley.",
-        "resolved": false
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (620/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 0,
-        "note": "IMD decile 2/10 — most deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 19)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Heating fuel / system",
-        "score": 0,
-        "note": "Fuel type unknown (unknown) — confirm with agent",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Solar viability",
-        "score": 0,
-        "note": "Listed building — solar panels likely need Listed Building Consent",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "EPC insulation rating",
-        "score": 3,
-        "note": "EPC C — good insulation ✓",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Net upgrade cost (solar + heat pump)",
-        "score": 1,
-        "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
-        "resolved": true
-      }
-    ],
-    "questions": [
-      "What is the heating fuel — gas, oil, LPG, or electric?",
-      "Is the property on mains drainage?",
-      "Is there an onward chain?",
-      "Has any planning advice been sought for converting the garage to an annexe? What permitted development rights apply?",
-      "What is the flood risk — is Old Brewery Lane in the floodplain of the River Rhymney?",
-      "What broadband speeds are confirmed at NP22 5HT — is Virgin Media / gigabit cable available?",
-      "The property has been on the market with multiple agents and has been reduced — is there a specific reason it hasn't sold?",
-      "Is the garage accessed from inside the house, or only from outside? (Important for annexe separation)"
-    ],
-    "red_flags": [
-      "No annexe — garage conversion is the path; subject to planning and significant build cost",
-      "No ground floor bedroom — significant mobility gap",
-      "No ground floor shower — WC only on ground floor",
-      "Heating unknown — if oil/LPG, upgrade cost significant",
-      "Flood risk: River Rhymney valley — Old Brewery Lane name suggests former industrial site; check EA map carefully",
-      "Multiple agents, price reduced from £439,950 — worth understanding why it hasn't sold",
-      "Council tax Band F (Caerphilly CBC) — higher band for the area",
-      "Valley location may limit solar south-facing aspect — check at viewing",
-      "Chain status unknown despite first sale in 40+ years — probate sale? Ask agent"
-    ]
-  },
   "172306556": {
     "ref": "172306556",
     "overall_pct": 39,
@@ -10670,16 +10286,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 7)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -11384,181 +11000,6 @@
       "Heating and drainage both unknown",
       "Possible ground floor bedroom but not confirmed as dedicated bedroom",
       "EPC unknown — character house; check insulation"
-    ]
-  },
-  "88803360": {
-    "ref": "88803360",
-    "overall_pct": 50,
-    "scores": [
-      {
-        "cat": "Annexe",
-        "label": "Independent entrance",
-        "score": 3,
-        "note": "First-floor self-contained flat (bed, bath, secondary kitchen) previously used as flat; reached by secondary staircase OR main landing",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Shower / wetroom",
-        "score": 2,
-        "note": "First-floor flat has bathroom confirmed — shower/bath type unknown",
-        "resolved": false
-      },
-      {
-        "cat": "Annexe",
-        "label": "Kitchen/kitchenette",
-        "score": 3,
-        "note": "Secondary kitchen in first-floor flat confirmed",
-        "resolved": true
-      },
-      {
-        "cat": "Annexe",
-        "label": "Planning / building control",
-        "score": 1,
-        "note": "Previously used as flat — likely had approval; verify planning history. Barn has full PP for 2-3 bed dwelling (CIL paid).",
-        "resolved": false
-      },
-      {
-        "cat": "Mobility",
-        "label": "Ground floor bedroom",
-        "score": 2,
-        "note": "Ground floor bathroom mentioned; bedroom arrangement unclear in ~4,000 sqft house. Ask agent.",
-        "resolved": false
-      },
-      {
-        "cat": "Mobility",
-        "label": "Walk-in shower / wetroom",
-        "score": 0,
-        "note": "Not confirmed — needs clarifying in renovation context",
-        "resolved": false
-      },
-      {
-        "cat": "Heating",
-        "label": "Fuel type",
-        "score": 0,
-        "note": "Not stated — Aga mentioned (likely oil); Grade II listed restricts some options",
-        "resolved": false
-      },
-      {
-        "cat": "Drainage",
-        "label": "Drainage type",
-        "score": 3,
-        "note": "Mains drainage confirmed",
-        "resolved": true
-      },
-      {
-        "cat": "Connectivity",
-        "label": "Broadband",
-        "score": 2,
-        "note": "Catcott TA7 — rural Somerset; likely superfast available; confirm",
-        "resolved": false
-      },
-      {
-        "cat": "Risk",
-        "label": "Flood risk",
-        "score": 1,
-        "note": "Catcott TA7 on Somerset Levels — check EA flood map carefully; neighbouring property (ref 168382466, Brook Lane) has flood warning",
-        "resolved": false
-      },
-      {
-        "cat": "Risk",
-        "label": "Listed building",
-        "score": 0,
-        "note": "Grade II listed — severe restriction on all alterations, energy upgrades, solar, extensions",
-        "resolved": true
-      },
-      {
-        "cat": "Transaction",
-        "label": "Chain",
-        "score": 3,
-        "note": "Vacant possession on completion",
-        "resolved": true
-      },
-      {
-        "cat": "Transaction",
-        "label": "Budget headroom",
-        "score": 2,
-        "note": "Lot 1 offers over £425k; some headroom but renovation cost very significant",
-        "resolved": true
-      },
-      {
-        "cat": "Space",
-        "label": "Play room",
-        "score": 3,
-        "note": "~4,000 sqft, 6 beds — ample space for play room once renovated",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Heating fuel / system",
-        "score": 0,
-        "note": "Fuel type unknown (biomass/log) — confirm with agent",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Solar viability",
-        "score": 0,
-        "note": "Listed building — solar panels likely need Listed Building Consent",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "EPC insulation rating",
-        "score": 1,
-        "note": "EPC F — below average; insulation upgrades recommended before ASHP",
-        "resolved": true
-      },
-      {
-        "cat": "Energy",
-        "label": "Net upgrade cost (solar + heat pump)",
-        "score": 1,
-        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (36/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 7/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Limited amenities — rural/suburban (weighted score 5)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      }
-    ],
-    "questions": [
-      "Does first-floor flat have its own external staircase/entrance separate from main house?",
-      "Does the flat planning approval still stand? Ask for planning history.",
-      "Is there a ground floor bedroom?",
-      "Confirm heating fuel — is it oil Aga?",
-      "Confirm: if buying Lot 1 only, what access rights exist through Lot 2 (barn)?",
-      "Check EA flood risk map for TA7 9HQ specifically"
-    ],
-    "red_flags": [
-      "Grade II listed — SEVERE restriction on all alterations, energy upgrades, solar, windows",
-      "EPC F — worst possible rating; enormous energy upgrade cost constrained by listing",
-      "Needs full renovation — substantial budget required",
-      "Catcott TA7 — check flood risk carefully; neighbouring property has flood warning",
-      "Lot 1 access rights through Lot 2 if sold separately — clarify title"
     ]
   },
   "95361171": {
@@ -12511,13 +11952,13 @@
   },
   "166698845": {
     "ref": "166698845",
-    "overall_pct": 58,
+    "overall_pct": 71,
     "scores": [
       {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 1,
-        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "note": "Gas and electric (agent, 11 Dec): two Worcester combi boilers (main house + annexe), 7 years old, serviced annually. ASHP upgrade possible (BUS grant £7,500)",
         "resolved": true
       },
       {
@@ -12567,6 +12008,55 @@
         "label": "GP / healthcare access (3km)",
         "score": 2,
         "note": "2 GP/health centres within 3km",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 3,
+        "note": "Annexe has its own entrance (agent, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 3,
+        "note": "Annexe has its own kitchen (agent, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 2,
+        "note": "Level-access shower confirmed, but it is UPSTAIRS in the annexe (agent, 11 Dec) — need a ground-floor bedroom/shower for mobility",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 1,
+        "note": "Not yet confirmed — annexe shower is upstairs; ask whether the annexe or main house has a ground-floor bedroom",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 3,
+        "note": "Mains drainage (agent, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 3,
+        "note": "No history of flooding (agent, 11 Dec) — still check EA flood map",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No onward chain (agent, 11 Dec)",
         "resolved": true
       }
     ]
@@ -12697,7 +12187,7 @@
   },
   "94082046": {
     "ref": "94082046",
-    "overall_pct": 47,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Annexe",
@@ -12842,16 +12332,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 17)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -13041,7 +12531,7 @@
   },
   "172469471": {
     "ref": "172469471",
-    "overall_pct": 47,
+    "overall_pct": 45,
     "scores": [
       {
         "cat": "Annexe",
@@ -13186,16 +12676,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -13874,16 +13364,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 7)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -13900,7 +13390,7 @@
   },
   "93437145": {
     "ref": "93437145",
-    "overall_pct": 61,
+    "overall_pct": 55,
     "scores": [
       {
         "cat": "Annexe",
@@ -14045,16 +13535,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 14)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 3,
-        "note": "4 GP/health centres within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -14221,16 +13711,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 11)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -14427,6 +13917,358 @@
       "Pumped drainage adds a failure point",
       "Broadband may be slow (standard up to 2Mbps; superfast up to 80Mbps predicted)",
       "Council tax band F is high"
+    ]
+  },
+  "92673819": {
+    "ref": "92673819",
+    "overall_pct": 62,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 2,
+        "note": "Described as a self-contained 1-bed ground-floor annexe — separate external door not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 2,
+        "note": "Annexe has its own shower room; level access not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 1,
+        "note": "Own living space stated; kitchen/kitchenette NOT mentioned",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 1,
+        "note": "Not stated — ask for building regulations/planning for the annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Annexe bedroom is on the ground floor (1-bed annexe)",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 2,
+        "note": "Ground-floor shower room in main house plus the annexe shower room — level access not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not stated — urban Swindon, mains gas likely; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban location — mains drainage likely; not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — check EA flood map for SN3 4AN",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not stated; 20th-century suburban semi — unlikely to be listed",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No onward chain",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£70k under £480k budget (guide £410k, reduced 20 Nov)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Three reception rooms plus the annexe living space and a large enclosed garden",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 0,
+        "note": "Listed building — solar panels likely need Listed Building Consent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 3,
+        "note": "EPC C — good insulation ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1742/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 14)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 3,
+        "note": "9 GP/health centres within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Does the annexe have its own separate external door, and is there any internal door linking it to the main house?",
+      "Does the annexe have a kitchen or kitchenette, and is the annexe shower level-access/wet room?",
+      "Was the annexe built or converted with building regulations and planning permission? Please provide the certificates",
+      "What is the heating fuel and boiler age? What are the annual running costs?",
+      "Mains drainage? Any history of flooding?",
+      "Why was the price reduced on 20 Nov 2026, and how long has it been on the market? Is there room below £410k?",
+      "Does the annexe have its own utility meters? Can it be let (any covenants or mortgage restrictions)?",
+      "What is the annexe size, and are doorways wide enough for a wheelchair?"
+    ],
+    "red_flags": [
+      "Semi-detached rather than detached — shared wall",
+      "Annexe details thin: kitchen, separate entrance, level-access shower and building control all unconfirmed",
+      "Heating, drainage and flood status not stated",
+      "Busy-road/retail-park location — check road noise and Nythe Road traffic"
+    ]
+  },
+  "91829835": {
+    "ref": "91829835",
+    "overall_pct": 55,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe. Attic room + c.30ft attic bedroom could form a separate upper suite, but there is no separate entrance",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe; any conversion needs planning/building control",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Ground-floor family room/bedroom with its own shower room confirmed",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 2,
+        "note": "Ground-floor shower room (corner shower, vanity basin, WC) — level access not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 3,
+        "note": "Gas-fired boiler (utility room) for central heating and hot water",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Chippenham — mains drainage likely; not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — check EA flood map for SN14 0QL",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not stated; modern suburban semi — unlikely to be listed",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain status not stated — ask",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under £480k budget (guide £450k; on market since 10 Aug 2026)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Sitting room, conservatory/dining room, family room, large utility and attic room — plenty of space",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 1,
+        "note": "Mains gas — manageable; ASHP upgrade possible (BUS grant £7,500)",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC UNKNOWN — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£5,000 = ~£15,000 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1654/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 9/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 16)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 2,
+        "note": "3 GP/health centres within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Is there an onward chain, and have the sellers found a property to buy?",
+      "What is the EPC rating? When was the gas boiler last serviced and how old is it?",
+      "Ground-floor shower room: is the shower level-access, and could it become a wet room? Door widths?",
+      "Is the downstairs family room currently used as a bedroom? What are its dimensions?",
+      "It has been on the market since 10 Aug 2026 — why, and are the sellers flexible on the £450k guide?",
+      "Is the drainage mains, and any history of flooding or damp?",
+      "Attic: was the attic room/bedroom built with building regulations and a proper staircase? Any certificates?",
+      "Council tax band C — confirm; what broadband is available?"
+    ],
+    "red_flags": [
+      "No annexe — mum would share the main house (ground-floor bedroom + shower helps)",
+      "Chain status and EPC not stated",
+      "Attic bedroom conversion needs building regs sign-off — check",
+      "On the market since August — check why"
     ]
   }
 }
