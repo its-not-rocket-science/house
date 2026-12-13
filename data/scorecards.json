@@ -676,7 +676,7 @@
   },
   "87890067": {
     "ref": "87890067",
-    "overall_pct": 62,
+    "overall_pct": 65,
     "scores": [
       {
         "cat": "Annexe",
@@ -1332,21 +1332,21 @@
   },
   "168359045": {
     "ref": "168359045",
-    "overall_pct": 60,
+    "overall_pct": 69,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
-        "score": 0,
-        "note": "Not confirmed in listing",
-        "resolved": false
+        "score": 3,
+        "note": "Annexe has its own separate external entrance (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
-        "score": 2,
-        "note": "Shower likely in annexe — confirm type",
-        "resolved": false
+        "score": 1,
+        "note": "Separate shower CUBICLE, not a level-access wet room (agent, 11 Dec) — conversion needed",
+        "resolved": true
       },
       {
         "cat": "Annexe",
@@ -1366,15 +1366,15 @@
         "cat": "Smoke separation",
         "label": "Physical separation",
         "score": 1,
-        "note": "Attached annexe — smoke separation needs confirming",
+        "note": "Annexe built ONTO the external wall of the house — shared wall (agent); smoke separation to confirm",
         "resolved": false
       },
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 1,
-        "note": "Not confirmed — check annexe layout",
-        "resolved": false
+        "score": 3,
+        "note": "All annexe rooms on a single ground-floor level (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -1387,15 +1387,15 @@
         "cat": "Heating",
         "label": "Fuel type",
         "score": 3,
-        "note": "Gas CH confirmed. ~£165/month gas + £85/month electric = ~£3,000/yr. Well insulated. ✓",
+        "note": "Gas central heating confirmed (agent, 11 Dec)",
         "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Drainage type not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage confirmed (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -1422,8 +1422,8 @@
         "cat": "Transaction",
         "label": "Chain",
         "score": 1,
-        "note": "Chain status not confirmed",
-        "resolved": false
+        "note": "Sellers will be buying an onward property — chain (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -2022,7 +2022,7 @@
   },
   "173219645": {
     "ref": "173219645",
-    "overall_pct": 40,
+    "overall_pct": 35,
     "scores": [
       {
         "cat": "Annexe",
@@ -2484,7 +2484,7 @@
   },
   "174415073": {
     "ref": "174415073",
-    "overall_pct": 43,
+    "overall_pct": 37,
     "scores": [
       {
         "cat": "Annexe",
@@ -2760,7 +2760,7 @@
   },
   "88791255": {
     "ref": "88791255",
-    "overall_pct": 48,
+    "overall_pct": 41,
     "scores": [
       {
         "cat": "Annexe",
@@ -3091,7 +3091,7 @@
   },
   "89767338": {
     "ref": "89767338",
-    "overall_pct": 49,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Annexe",
@@ -3643,7 +3643,7 @@
   },
   "89784342": {
     "ref": "89784342",
-    "overall_pct": 36,
+    "overall_pct": 31,
     "scores": [
       {
         "cat": "Annexe",
@@ -3896,7 +3896,7 @@
   },
   "170968559": {
     "ref": "170968559",
-    "overall_pct": 55,
+    "overall_pct": 52,
     "scores": [
       {
         "cat": "Annexe",
@@ -4753,7 +4753,7 @@
   },
   "174938813": {
     "ref": "174938813",
-    "overall_pct": 56,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -5217,7 +5217,7 @@
   },
   "87545469": {
     "ref": "87545469",
-    "overall_pct": 38,
+    "overall_pct": 33,
     "scores": [
       {
         "cat": "Annexe",
@@ -5363,7 +5363,7 @@
   },
   "88055244": {
     "ref": "88055244",
-    "overall_pct": 52,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Annexe",
@@ -5507,7 +5507,7 @@
   },
   "171958844": {
     "ref": "171958844",
-    "overall_pct": 53,
+    "overall_pct": 46,
     "scores": [
       {
         "cat": "Annexe",
@@ -5657,7 +5657,7 @@
   },
   "167437883": {
     "ref": "167437883",
-    "overall_pct": 51,
+    "overall_pct": 47,
     "scores": [
       {
         "cat": "Annexe",
@@ -7057,7 +7057,7 @@
   },
   "91019079": {
     "ref": "91019079",
-    "overall_pct": 0,
+    "overall_pct": 33,
     "scores": [
       {
         "cat": "Energy",
@@ -7631,7 +7631,7 @@
   },
   "145880918": {
     "ref": "145880918",
-    "overall_pct": 44,
+    "overall_pct": 54,
     "scores": [
       {
         "cat": "Annexe",
@@ -7678,23 +7678,23 @@
       {
         "cat": "Mobility",
         "label": "Walk-in shower / wetroom",
-        "score": 2,
-        "note": "En suite shower on first floor — check ground floor shower",
-        "resolved": false
+        "score": 1,
+        "note": "Ground floor has a BATH only; shower is in the first-floor en-suite (Winkworth, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Heating",
         "label": "Fuel type",
-        "score": 0,
-        "note": "Main heating type not stated — open fire in lounge noted",
-        "resolved": false
+        "score": 3,
+        "note": "Mains gas central heating, combi boiler (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Drainage not mentioned",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -7706,9 +7706,9 @@
       {
         "cat": "Risk",
         "label": "Flood risk",
-        "score": 2,
-        "note": "BH23 coastal area — check flood risk for specific postcode",
-        "resolved": false
+        "score": 3,
+        "note": "No known flood risk (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Risk",
@@ -7720,9 +7720,9 @@
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 0,
-        "note": "Chain status unknown",
-        "resolved": false
+        "score": 1,
+        "note": "Onward chain — details 'yet to be determined' (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -7813,35 +7813,35 @@
   },
   "94952355": {
     "ref": "94952355",
-    "overall_pct": 51,
+    "overall_pct": 62,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
         "score": 1,
-        "note": "Former garage may have own door — not confirmed",
-        "resolved": false
+        "note": "Converted garage has an insulated external GARAGE DOOR and an internal door into the hallway — no separate pedestrian entrance (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
-        "score": 2,
-        "note": "Shower room in converted garage — level access unknown",
-        "resolved": false
+        "score": 1,
+        "note": "Shower room present but with a ~4-inch raised lip — not level-access (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Kitchen/kitchenette",
-        "score": 2,
-        "note": "Kitchenette in converted garage confirmed",
+        "score": 3,
+        "note": "Kitchenette + shower room + underfloor heating added by the owner (Mays, 11 Dec)",
         "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Planning / building control",
         "score": 0,
-        "note": "Planning/BC for garage conversion not mentioned",
-        "resolved": false
+        "note": "Approvals NOT verified — buyers' solicitors to check (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Smoke separation",
@@ -7867,9 +7867,9 @@
       {
         "cat": "Heating",
         "label": "Fuel type",
-        "score": 2,
-        "note": "Mains gas available — specific system not stated",
-        "resolved": false
+        "score": 3,
+        "note": "Gas boiler ~5 yrs old; underfloor heating ~4 yrs old; serviced by local firm (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Drainage",
@@ -7881,16 +7881,16 @@
       {
         "cat": "Connectivity",
         "label": "Broadband",
-        "score": 0,
-        "note": "Broadband speed not shown — check Ofcom for BH2",
-        "resolved": false
+        "score": 3,
+        "note": "Vendor reports 525 Mbps (top/middle floor), 250 Mbps (ground floor)",
+        "resolved": true
       },
       {
         "cat": "Risk",
         "label": "Flood risk",
-        "score": 2,
-        "note": "Bournemouth BH2 — central town, generally low flood risk",
-        "resolved": false
+        "score": 3,
+        "note": "Never flooded; road has surface-water drains (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Risk",
@@ -7902,9 +7902,9 @@
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 0,
-        "note": "Chain status unknown",
-        "resolved": false
+        "score": 3,
+        "note": "No chain — sellers will rent if they haven't found a purchase (Mays, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -8865,8 +8865,8 @@
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
-        "score": 1,
-        "note": "Shower in annexe not confirmed — former care home may have accessible facilities; confirm",
+        "score": 2,
+        "note": "Annexe has a full-sized bathroom (see plans) — shower type not confirmed (agent, 11 Dec)",
         "resolved": false
       },
       {
@@ -8880,22 +8880,22 @@
         "cat": "Annexe",
         "label": "Planning / building control",
         "score": 2,
-        "note": "Registered care home use — annexe likely has formal approval; confirm change of use to residential",
+        "note": "Agent sent a link to Somerset Council planning history — review it; care-home use likely formally approved",
         "resolved": false
       },
       {
         "cat": "Smoke separation",
         "label": "Physical separation",
         "score": 2,
-        "note": "Separate access confirmed — smoke separation likely good; confirm no internal connecting door",
-        "resolved": false
+        "note": "Interlocking door between annexe and main residence (agent, 11 Dec) — a connection exists, so smoke separation not clean",
+        "resolved": true
       },
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 2,
-        "note": "Former care home — accessible ground floor rooms very likely; confirm at viewing",
-        "resolved": false
+        "score": 1,
+        "note": "Annexe has CHANGES IN LEVEL (agent, 11 Dec) — mobility concern; confirm step-free route",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -8942,9 +8942,9 @@
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 1,
-        "note": "Chain status not confirmed — charity vendor",
-        "resolved": false
+        "score": 3,
+        "note": "No onward chain (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -9042,7 +9042,7 @@
   },
   "93367545": {
     "ref": "93367545",
-    "overall_pct": 32,
+    "overall_pct": 33,
     "scores": [
       {
         "cat": "Annexe",
@@ -9237,7 +9237,7 @@
   },
   "88684395": {
     "ref": "88684395",
-    "overall_pct": 37,
+    "overall_pct": 36,
     "scores": [
       {
         "cat": "Annexe",
@@ -9431,7 +9431,7 @@
   },
   "89492775": {
     "ref": "89492775",
-    "overall_pct": 40,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Annexe",
@@ -9472,8 +9472,8 @@
         "cat": "Mobility",
         "label": "Ground floor bedroom",
         "score": 0,
-        "note": "No ground floor bedroom mentioned — all 4 beds appear to be upstairs",
-        "resolved": false
+        "note": "Two receptions, NO ground-floor bedroom (Aktons, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -9492,9 +9492,9 @@
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Drainage not stated. Abertridwr is a village with mains infrastructure but confirm with agent",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage (Aktons, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -9506,8 +9506,8 @@
       {
         "cat": "Risk",
         "label": "Flood risk",
-        "score": 2,
-        "note": "Aber Valley — river in valley bottom. Bryncoed Terrace is elevated above village centre. Check EA flood map for CF83 4FH",
+        "score": 3,
+        "note": "On a hill — flood risk 'should be low' (agent); not formally checked",
         "resolved": false
       },
       {
@@ -9520,8 +9520,8 @@
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 3,
-        "note": "No onward chain confirmed ✓",
+        "score": 1,
+        "note": "No chain, BUT the sale awaits PROBATE (executor selling late uncle's house) — 'taking a lot of time'; cannot complete until granted (agent, 11 Dec)",
         "resolved": true
       },
       {
@@ -9624,14 +9624,14 @@
   },
   "172306556": {
     "ref": "172306556",
-    "overall_pct": 39,
+    "overall_pct": 52,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
         "score": 1,
-        "note": "Two-storey garage/gym with upper floor accessing rear lane — real conversion potential. No annexe currently.",
-        "resolved": false
+        "note": "Garage/gym is 'just storage at the moment but could be habitable if renovated' (M2, 12 Dec)",
+        "resolved": true
       },
       {
         "cat": "Annexe",
@@ -9657,30 +9657,30 @@
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 0,
-        "note": "No ground floor bedroom — 3 beds on first floor, 2 on second floor",
-        "resolved": true
+        "score": 2,
+        "note": "A spare reception room could be a ground-floor bedroom (agent, 12 Dec)",
+        "resolved": false
       },
       {
         "cat": "Mobility",
         "label": "Walk-in shower / wetroom",
         "score": 1,
-        "note": "Ground floor WC confirmed; no shower on ground floor",
-        "resolved": true
+        "note": "Could convert part of that room or the utility to a shower room — subject to planning (agent, 12 Dec)",
+        "resolved": false
       },
       {
         "cat": "Heating",
         "label": "Fuel type",
-        "score": 0,
-        "note": "Heating not stated — 1911 property needing modernisation; could be anything",
-        "resolved": false
+        "score": 3,
+        "note": "Mains gas (agent, 12 Dec); yearly cost depends on use",
+        "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Drainage not stated — Blaenavon town, mains likely but not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage (agent, 12 Dec)",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -9692,23 +9692,23 @@
       {
         "cat": "Risk",
         "label": "Flood risk",
-        "score": 2,
-        "note": "Elevated Blaenavon town position — check EA map; generally low flood risk",
-        "resolved": false
+        "score": 3,
+        "note": "Not in a flood zone; no previous flooding (agent, 12 Dec)",
+        "resolved": true
       },
       {
         "cat": "Risk",
         "label": "Listed building",
-        "score": 3,
-        "note": "Not listed",
+        "score": 2,
+        "note": "Not listed, but INSIDE the Blaenavon Industrial Landscape UNESCO World Heritage Site — external alterations/extensions/annexe heavily constrained (agent, 12 Dec)",
         "resolved": true
       },
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 0,
-        "note": "Chain status not stated",
-        "resolved": false
+        "score": 1,
+        "note": "Onward chain — sellers like a property that is still available (agent, 12 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -9796,7 +9796,7 @@
   },
   "174376790": {
     "ref": "174376790",
-    "overall_pct": 22,
+    "overall_pct": 21,
     "scores": [
       {
         "cat": "Annexe",
@@ -9968,14 +9968,14 @@
   },
   "94861176": {
     "ref": "94861176",
-    "overall_pct": 61,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
         "score": 2,
-        "note": "Agent explicitly says \"could easily be a self-contained annexe\" — separate section with conservatory opening to rear garden. Confirm if separate external door exists.",
-        "resolved": false
+        "note": "Annexe section has its OWN DOOR but is not currently self-contained from the rest of the property (GTH Minehead, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Annexe",
@@ -9994,9 +9994,9 @@
       {
         "cat": "Annexe",
         "label": "Planning / building control",
-        "score": 1,
-        "note": "Not confirmed as formally approved annexe — agent says \"could easily be\"; verify planning status and whether change of use required",
-        "resolved": false
+        "score": 0,
+        "note": "Never used as a separate dwelling; agent not aware of any planning approval (11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -10008,15 +10008,15 @@
       {
         "cat": "Mobility",
         "label": "Walk-in shower / wetroom",
-        "score": 1,
-        "note": "Annexe bathroom not described as walk-in. Confirm annexe bathroom type.",
+        "score": 0,
+        "note": "Annexe has a BATH (agent will confirm whether a shower is over it)",
         "resolved": false
       },
       {
         "cat": "Heating",
         "label": "Fuel type",
         "score": 0,
-        "note": "Oil-fired CH — expensive; ASHP upgrade priority",
+        "note": "Oil-fired CH; boiler age unknown, serviced this year; running costs to follow",
         "resolved": true
       },
       {
@@ -10051,8 +10051,8 @@
         "cat": "Transaction",
         "label": "Chain",
         "score": 0,
-        "note": "Chain not stated",
-        "resolved": false
+        "note": "Onward chain — sellers have NOT yet found a property (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -10315,7 +10315,7 @@
   },
   "89696274": {
     "ref": "89696274",
-    "overall_pct": 33,
+    "overall_pct": 38,
     "scores": [
       {
         "cat": "Annexe",
@@ -10487,7 +10487,7 @@
   },
   "166782104": {
     "ref": "166782104",
-    "overall_pct": 44,
+    "overall_pct": 41,
     "scores": [
       {
         "cat": "Annexe",
@@ -10659,42 +10659,42 @@
   },
   "94640706": {
     "ref": "94640706",
-    "overall_pct": 48,
+    "overall_pct": 62,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
-        "score": 0,
-        "note": "No annexe mentioned. Second reception could be repurposed but not self-contained.",
-        "resolved": true
+        "score": 2,
+        "note": "Separate REAR ENTRANCE could give independent access to a ground-floor suite (Stags, 11 Dec)",
+        "resolved": false
       },
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
-        "score": 0,
-        "note": "No annexe",
-        "resolved": true
+        "score": 2,
+        "note": "Ground-floor shower room exists (type/level access not confirmed)",
+        "resolved": false
       },
       {
         "cat": "Annexe",
         "label": "Kitchen/kitchenette",
-        "score": 0,
-        "note": "No annexe",
-        "resolved": true
+        "score": 1,
+        "note": "Large utility room could potentially become a kitchen (agent)",
+        "resolved": false
       },
       {
         "cat": "Annexe",
         "label": "Planning / building control",
-        "score": 0,
-        "note": "No annexe; single garage possible conversion subject to planning",
+        "score": 1,
+        "note": "Garage conversion 'subject to planning permission and building regulations'; ground-floor suite would need building work",
         "resolved": false
       },
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 0,
-        "note": "No ground floor bedroom — principal bed with walk-in wardrobe and en-suite on first floor",
-        "resolved": true
+        "score": 2,
+        "note": "Separate downstairs room (playroom/dining room) could be a bedroom; with ground-floor shower room, utility and rear entrance it could make self-contained ground-floor accommodation",
+        "resolved": false
       },
       {
         "cat": "Mobility",
@@ -10707,14 +10707,14 @@
         "cat": "Heating",
         "label": "Fuel type",
         "score": 0,
-        "note": "Oil-fired CH — upgrade to ASHP worthwhile; newly installed mini treatment plant",
+        "note": "Oil CH: ~1,000 litres/yr; boiler new 2021 (with the extension); wood burner in the lounge. ASHP upgrade worthwhile",
         "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 2,
-        "note": "Newly installed private mini treatment plant — compliant (better than old septic)",
+        "score": 3,
+        "note": "Septic tank NEW August 2026 (agent) ✓ — get the installation certificate",
         "resolved": true
       },
       {
@@ -10728,8 +10728,8 @@
         "cat": "Risk",
         "label": "Flood risk",
         "score": 3,
-        "note": "Edge of village, elevated — low flood risk likely",
-        "resolved": false
+        "note": "On top of a hill — not in a flood-risk zone; a leat runs under the drive and must be kept clear (agent)",
+        "resolved": true
       },
       {
         "cat": "Risk",
@@ -10832,7 +10832,7 @@
   },
   "93311922": {
     "ref": "93311922",
-    "overall_pct": 41,
+    "overall_pct": 39,
     "scores": [
       {
         "cat": "Annexe",
@@ -11180,7 +11180,7 @@
   },
   "92231514": {
     "ref": "92231514",
-    "overall_pct": 39,
+    "overall_pct": 38,
     "scores": [
       {
         "cat": "Annexe",
@@ -11529,7 +11529,7 @@
   },
   "171625592": {
     "ref": "171625592",
-    "overall_pct": 46,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Annexe",
@@ -11766,7 +11766,7 @@
   },
   "92834193": {
     "ref": "92834193",
-    "overall_pct": 38,
+    "overall_pct": 45,
     "scores": [
       {
         "cat": "Energy",
@@ -11823,6 +11823,104 @@
         "score": 0,
         "note": "No GP/health centres found within 3km",
         "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 1,
+        "note": "Annexe layout not confirmed — see brochure floorplan",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 1,
+        "note": "Unfinished eco build — check planning/building-regs status",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 1,
+        "note": "Ground floor state/layout unknown — floorplan in agent brochure",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Wood-burning stove for heating and hot water + solar PV (agent, 11 Dec); no central heating stated",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 1,
+        "note": "PRIVATE sewage treatment plant + PRIVATE spring-fed water supply (agent, 11 Dec) — mains electricity only; check compliance/testing",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Not confirmed — check EA flood map for TA19 9HA",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 2,
+        "note": "AUCTION sale — normally no chain but unconditional timescale (buyer fee/deposit; completion in ~28 days)",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£55k under £480k budget at £425k guide (auction — price can exceed guide)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "Not assessed",
+        "resolved": false
       }
     ]
   },
@@ -11885,12 +11983,110 @@
         "score": 0,
         "note": "No GP/health centres found within 3km",
         "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe; Grade II listed — any change needs consent",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "NO ground-floor bedroom (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "No ground-floor wet room, and steps on the ground floor (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 0,
+        "note": "Oil (energy assessment)",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 1,
+        "note": "Mains water, PRIVATE drainage (Seddons, 11 Dec) — confirm compliance",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 3,
+        "note": "No history of flooding (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 0,
+        "note": "Grade II listed",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "Vacant possession, no onward chain (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£55k under £480k budget (£425k)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 1,
+        "note": "Not assessed",
+        "resolved": false
       }
     ]
   },
   "90403557": {
     "ref": "90403557",
-    "overall_pct": 29,
+    "overall_pct": 47,
     "scores": [
       {
         "cat": "Energy",
@@ -11947,6 +12143,104 @@
         "score": 1,
         "note": "1 GP/health centre within 3km",
         "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 3,
+        "note": "Separate entrance for the annexe confirmed (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 1,
+        "note": "Annexe shower not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 1,
+        "note": "Annexe kitchen not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "Doorways at Warren Cottage are NOT wide enough for a wheelchair (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not confirmed (energy assessment: fuel unknown)",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 3,
+        "note": "Mains water and mains drainage confirmed (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 3,
+        "note": "No history of flooding (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 2,
+        "note": "Character cottage — listed status not stated; check",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "Vacant possession, no onward chain (Seddons, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£40k under £480k budget (£440k)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 1,
+        "note": "Not assessed",
+        "resolved": false
       }
     ]
   },
@@ -12063,7 +12357,7 @@
   },
   "90124704": {
     "ref": "90124704",
-    "overall_pct": 54,
+    "overall_pct": 52,
     "scores": [
       {
         "cat": "Energy",
@@ -12120,6 +12414,104 @@
         "score": 3,
         "note": "6 GP/health centres within 3km",
         "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe — detached house previously used as two NON-self-contained flats (Slades, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe (two kitchens may exist from flat use — confirm)",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe; flat layout may need conversion/regs",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 1,
+        "note": "Layout from former flats — ground-floor bedroom not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 1,
+        "note": "Not confirmed",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 2,
+        "note": "TWO boilers and TWO electricity supplies (agent, 11 Dec) — fuel type not stated (gas likely)",
+        "resolved": true
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Bournemouth — mains likely; not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 3,
+        "note": "No flooding issues known, 'quite far from any water' (agent, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "Not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "No forward chain (agent, 11 Dec)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£65k under £480k budget (now £415,000)",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "5 beds; layout from two flats — check reception space",
+        "resolved": false
       }
     ]
   },
@@ -12187,7 +12579,7 @@
   },
   "94082046": {
     "ref": "94082046",
-    "overall_pct": 44,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
@@ -12227,23 +12619,23 @@
       {
         "cat": "Mobility",
         "label": "Walk-in shower / wetroom",
-        "score": 0,
-        "note": "Downstairs cloakroom only — no ground-floor shower mentioned",
-        "resolved": true
+        "score": 1,
+        "note": "Agent: the playroom could take a ground-floor shower room ('yes to our knowledge') — would need building work",
+        "resolved": false
       },
       {
         "cat": "Heating",
         "label": "Fuel type",
-        "score": 2,
-        "note": "Combi boiler + gas hob + log burner — mains gas very likely; confirm",
-        "resolved": false
+        "score": 3,
+        "note": "Gas combi installed 2019 when the house was built; gas bill for 2026 to date approx £370 (agent, 11 Dec) ✓",
+        "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 2,
-        "note": "Suburban Neath — mains drainage very likely; not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage confirmed (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -12255,9 +12647,9 @@
       {
         "cat": "Risk",
         "label": "Flood risk",
-        "score": 2,
-        "note": "Not yet checked — check Natural Resources Wales flood map for SA11 1JU",
-        "resolved": false
+        "score": 3,
+        "note": "No known flooding (agent, 11 Dec) — still check NRW map for SA11 1JU",
+        "resolved": true
       },
       {
         "cat": "Risk",
@@ -12269,9 +12661,9 @@
       {
         "cat": "Transaction",
         "label": "Chain",
-        "score": 1,
-        "note": "Chain status not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "No onward chain (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Transaction",
@@ -13390,7 +13782,7 @@
   },
   "93437145": {
     "ref": "93437145",
-    "overall_pct": 55,
+    "overall_pct": 58,
     "scores": [
       {
         "cat": "Annexe",
@@ -13423,22 +13815,22 @@
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 2,
-        "note": "Ground-floor sitting room can serve as bedroom six per listing (3.86 x 3.66m) — confirm no steps and door widths",
-        "resolved": false
+        "score": 3,
+        "note": "Level access to ground-floor 'bedroom six' confirmed by agent (11 Dec). Door width unknown (Victorian house — likely narrow)",
+        "resolved": true
       },
       {
         "cat": "Mobility",
         "label": "Walk-in shower / wetroom",
-        "score": 2,
-        "note": "Fully tiled ground-floor shower room (2.62 x 1.60m) confirmed — level access/wheelchair turning space not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Ground-floor shower is level-access (agent, 11 Dec)",
+        "resolved": true
       },
       {
         "cat": "Heating",
         "label": "Fuel type",
         "score": 3,
-        "note": "Gas central heating stated; 16 solar panels + EV charger (mains gas, EPC B)",
+        "note": "Gas CH. Solar 4.3kW (16 x 250W installed 2013, overhauled 2024 with two 400W panels); sellers received £1,180 from eOn in the last year; c.12 yrs of the 25-yr guarantee remain; EV charger fitted Sept 2024",
         "resolved": true
       },
       {
@@ -13487,7 +13879,7 @@
         "cat": "Space",
         "label": "Play room",
         "score": 2,
-        "note": "Two/three receptions + brick workshop with power; no dedicated playroom",
+        "note": "Workshop: listing says lined with power, agent says NOT insulated (11 Dec) — scope to convert. Two/three receptions",
         "resolved": true
       },
       {
@@ -13600,7 +13992,7 @@
         "cat": "Mobility",
         "label": "Ground floor bedroom",
         "score": 3,
-        "note": "Ground-floor bedroom confirmed — dining room currently used as a bedroom",
+        "note": "Agent confirms the dining room can be used as dining, living or bedroom (11 Dec)",
         "resolved": true
       },
       {
@@ -13614,7 +14006,7 @@
         "cat": "Heating",
         "label": "Fuel type",
         "score": 3,
-        "note": "Gas-fired central heating stated; wholly owned solar panels supply electricity and hot water",
+        "note": "Gas CH; solar panels OWNED by the sellers, no lease (Morton New, 11 Dec) — size/output unknown, not known as an income stream",
         "resolved": true
       },
       {
