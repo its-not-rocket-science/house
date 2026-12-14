@@ -863,7 +863,7 @@
   {
     "ref": "87130665",
     "name": "Wraxhill Rd, Yeovil — Det with Annexe",
-    "rank": 24,
+    "rank": 25,
     "price": 440000,
     "price_display": "£440,000 (OIEO)",
     "location": "Yeovil, Somerset",
@@ -1062,7 +1062,7 @@
   {
     "ref": "168243473",
     "name": "Stroud Park Ave, Christchurch — Bungalow",
-    "rank": 20,
+    "rank": 21,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Christchurch, Dorset",
@@ -1238,7 +1238,7 @@
   {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 17,
+    "rank": 18,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -1347,7 +1347,7 @@
   {
     "ref": "94861176",
     "name": "Church Cottage, Exton — 4-bed + Annexe Potential",
-    "rank": 31,
+    "rank": 33,
     "price": 400000,
     "price_display": "Guide £400,000",
     "location": "Exton, Dulverton, Somerset, TA22",
@@ -1538,7 +1538,7 @@
       "asd_support": "Welsh IAS legal framework — stronger than English equivalent. Morriston Hospital 15 min. Swansea NAS branch with community activities.",
       "notes": "Already have 88 Gwyn St Alltwen in tracker — this is number 60, a larger property. Different listing."
     },
-    "rank": 21,
+    "rank": 22,
     "postcode": "SA8 3AN",
     "energy": {
       "epc": "D",
@@ -1715,7 +1715,7 @@
       "asd_support": "Musgrove Park CAMHS (Taunton, ~18 miles). Somerset Progressive School (West Hatch).",
       "notes": "Same cluster as Westonzoyland. Glastonbury accessible (~15 min drive)."
     },
-    "rank": 22,
+    "rank": 23,
     "postcode": "TA7 0AG",
     "energy": {
       "epc": "D",
@@ -1772,7 +1772,7 @@
   {
     "ref": "89061840",
     "name": "Oakfields, Ham — Stone Cottage 0.6ac",
-    "rank": 23,
+    "rank": 24,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Ham, Combe St Nicholas",
@@ -1875,7 +1875,7 @@
   {
     "ref": "172902734",
     "name": "Halfway Close, Trowbridge",
-    "rank": 27,
+    "rank": 28,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Trowbridge, Wiltshire",
@@ -1989,7 +1989,7 @@
   {
     "ref": "91146600",
     "name": "Allens Road, Upton, Poole",
-    "rank": 28,
+    "rank": 29,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Upton, Poole, Dorset",
@@ -2108,7 +2108,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 55,
-    "rank": 29,
+    "rank": 31,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -2225,7 +2225,7 @@
   {
     "ref": "90124704",
     "name": "Richmond Wood Road, Queens Park, Bournemouth",
-    "rank": 19,
+    "rank": 20,
     "price": 415000,
     "price_display": "£415,000",
     "location": "Queens Park, Bournemouth, BH8",
@@ -2346,7 +2346,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 53,
-    "rank": 32,
+    "rank": 34,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -2476,7 +2476,7 @@
   {
     "ref": "170968559",
     "name": "South Newton, Salisbury — New Chalet",
-    "rank": 35,
+    "rank": 37,
     "price": 425000,
     "price_display": "£425,000",
     "location": "South Newton, Wiltshire",
@@ -2701,7 +2701,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 50,
-    "rank": 36,
+    "rank": 38,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -2786,7 +2786,7 @@
       "asd_support": "Welsh IAS model. Glangwili Hospital Carmarthen has paediatric teams. Strong legal framework for ASD support in Wales.",
       "notes": "Remote rural location — community access requires transport. Japanese Knotweed caveat takes priority in assessment."
     },
-    "rank": 37,
+    "rank": 39,
     "postcode": "SA34 0DS",
     "energy": {
       "epc": "E",
@@ -2815,7 +2815,7 @@
   {
     "ref": "173985596",
     "name": "5-Bed Semi with 1-Bed Annexe",
-    "rank": 33,
+    "rank": 35,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Bridgwater, Somerset",
@@ -2926,7 +2926,7 @@
   {
     "ref": "94640706",
     "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
-    "rank": 18,
+    "rank": 19,
     "price": 450000,
     "price_display": "Guide £450,000",
     "location": "Bishops Nympton, South Molton, EX36",
@@ -3006,7 +3006,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 47,
-    "rank": 25,
+    "rank": 26,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -3083,7 +3083,7 @@
       "asd_support": "Welsh Integrated Autism Services (IAS) — legal right to assessment. Withybush Hospital Haverfordwest has paediatric services.",
       "notes": "Wales has stronger legal ASD framework than England. Rural isolation of Narberth area means community travel needed."
     },
-    "rank": 38,
+    "rank": 40,
     "postcode": "SA67 8PD",
     "allotments": [
       {
@@ -3099,14 +3099,14 @@
   {
     "ref": "171625592",
     "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
-    "rank": 46,
+    "rank": 16,
     "price": 355000,
     "price_display": "Guide £355,000",
     "location": "Barry, Vale of Glamorgan, CF62",
     "cluster": "South Wales",
     "agent": "Knights, Barry — 01446 508111",
     "annexe": "potential",
-    "caveat": "no annexe; heating/drainage unknown; EPC unknown; potential to extend STPP; cheapest in list",
+    "caveat": "no annexe; garage (power/plumbing/window in place) convertible to ground-floor bedroom; gas combi ~7yrs; EPC C; mains drainage; no mining legacy; potential to extend STPP; cheapest in list",
     "short_desc": "4-bed detached (1,314 sq ft) on own plot in Barry. Ground floor shower room confirmed. No chain. Field views to rear. Large gardens. Off-road parking + garage (3.58x4.9m). Living room (3.84x6.76m), kitchen/diner (4.39x3.84m), utility, shower room (ground floor). Upstairs: 4 beds + bathroom. Potential to extend STPP. Ready to move in, good condition. Cheapest property in list at £355k — £125k under budget.",
     "rightmove_url": "https://www.rightmove.co.uk/properties/171625592",
     "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F171625592&propertyId=171625592",
@@ -3128,7 +3128,7 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Fuel and EPC unknown — ask agent. Vale of Glamorgan location, likely mains gas available."
     },
-    "overall_pct": 44,
+    "overall_pct": 65,
     "allotments": [
       {
         "name": "St Pauls Allotments",
@@ -3170,7 +3170,7 @@
   {
     "ref": "91892733",
     "name": "Millhams Close, Kinson — 5-Bed Det with Annexe",
-    "rank": 40,
+    "rank": 42,
     "price": 437500,
     "price_display": "£425,000–£450,000",
     "location": "Kinson, Bournemouth",
@@ -3279,7 +3279,7 @@
   {
     "ref": "95880693",
     "name": "Ringwood Road, Poole — 5-Bed Chalet Bungalow",
-    "rank": 39,
+    "rank": 41,
     "price": 444950,
     "price_display": "£444,950",
     "location": "Poole, Dorset",
@@ -3389,7 +3389,7 @@
   {
     "ref": "89767338",
     "name": "Bibury Rd, Old Walcot, Swindon",
-    "rank": 44,
+    "rank": 46,
     "price": 440000,
     "price_display": "£440,000",
     "location": "Swindon, Wiltshire",
@@ -3515,7 +3515,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 45,
-    "rank": 42,
+    "rank": 44,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -3529,7 +3529,7 @@
   {
     "ref": "145880918",
     "name": "Southwood Ave, Christchurch — 5-Bed Chalet (Annexe Potential)",
-    "rank": 30,
+    "rank": 32,
     "price": 439950,
     "price_display": "£439,950",
     "location": "Walkford, Christchurch",
@@ -3639,7 +3639,7 @@
   {
     "ref": "88791255",
     "name": "Park Shaw, Sedlescombe",
-    "rank": 49,
+    "rank": 50,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Sedlescombe, East Sussex",
@@ -3745,7 +3745,7 @@
   {
     "ref": "166782104",
     "name": "Blossom Cottage, Milborne Port — 4/5-bed Stone Cottage",
-    "rank": 51,
+    "rank": 52,
     "price": 465000,
     "price_display": "Guide £465,000",
     "location": "Milborne Port, Sherborne, DT9",
@@ -3846,7 +3846,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 44,
-    "rank": 43,
+    "rank": 45,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -3918,7 +3918,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 41,
-    "rank": 48,
+    "rank": 49,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -3990,7 +3990,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 53,
-    "rank": 16,
+    "rank": 17,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -4032,7 +4032,7 @@
   {
     "ref": "95157612",
     "name": "Graigwen Road, Pontypridd",
-    "rank": 47,
+    "rank": 48,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Graigwen, Pontypridd, CF37 2HY",
@@ -4129,7 +4129,7 @@
   {
     "ref": "174938813",
     "name": "Willow Way, Liskeard, Cornwall",
-    "rank": 50,
+    "rank": 51,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Liskeard, Cornwall",
@@ -4210,7 +4210,7 @@
   {
     "ref": "93311922",
     "name": "Norton Fitzwarren, Taunton — 4-bed Det w/ Orchard",
-    "rank": 55,
+    "rank": 56,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Norton Fitzwarren, Taunton, TA4",
@@ -4281,7 +4281,7 @@
   {
     "ref": "89492775",
     "name": "Bryncoed Terrace, Abertridwr — 4-bed Det Period",
-    "rank": 45,
+    "rank": 47,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Abertridwr, Caerphilly, CF83",
@@ -4380,7 +4380,7 @@
   {
     "ref": "170609783",
     "name": "The Lynch, Llanmorlais — 5-bed Det w/ Land",
-    "rank": 53,
+    "rank": 54,
     "price": 450000,
     "price_display": "Offers Over £450,000",
     "location": "Llanmorlais, Swansea, SA4",
@@ -4479,7 +4479,7 @@
   {
     "ref": "172306556",
     "name": "Cwmavon Road, Blaenavon — 5-bed Det 3-storey",
-    "rank": 34,
+    "rank": 36,
     "price": 389000,
     "price_display": "£389,000",
     "location": "Blaenavon, Pontypool, NP4",
@@ -4550,7 +4550,7 @@
   {
     "ref": "94600977",
     "name": "Waterloo Farmhouse, Chew Magna — 5-bed + Barns",
-    "rank": 54,
+    "rank": 55,
     "price": 425000,
     "price_display": "Guide £425,000 (auction)",
     "location": "Chew Magna, Bristol, BS41",
@@ -4622,7 +4622,7 @@
   {
     "ref": "92231514",
     "name": "Henstridge, Templecombe — 4-bed Det NO Central Heating",
-    "rank": 58,
+    "rank": 59,
     "price": 425000,
     "price_display": "Guide £425,000",
     "location": "Henstridge, Templecombe, BA8",
@@ -4672,7 +4672,7 @@
   {
     "ref": "95558772",
     "name": "Main Road, Westonzoyland — Georgian Detached",
-    "rank": 57,
+    "rank": 58,
     "price": 295000,
     "price_display": "£295,000",
     "location": "Westonzoyland, Somerset",
@@ -4757,7 +4757,7 @@
   {
     "ref": "92834193",
     "name": "Merryfield Lane, Ilton — Eco House (Unfinished)",
-    "rank": 41,
+    "rank": 43,
     "price": 425000,
     "price_display": "£425,000 (guide, auction)",
     "location": "Ilton, Somerset",
@@ -4828,7 +4828,7 @@
   {
     "ref": "88684395",
     "name": "Ty Cwtch, Garndiffaith — 5-bed Det Self-Build",
-    "rank": 61,
+    "rank": 62,
     "price": 450000,
     "price_display": "Offers Over £450,000",
     "location": "Garndiffaith, Pontypool, NP4",
@@ -4922,7 +4922,7 @@
   {
     "ref": "88156767",
     "name": "Bramble Drive, Chippenham",
-    "rank": 52,
+    "rank": 53,
     "price": 470000,
     "price_display": "£470,000",
     "location": "Chippenham, Wiltshire",
@@ -5018,14 +5018,14 @@
   {
     "ref": "95361171",
     "name": "Athelney, Bridgwater — 4-bed Det Ground Floor Bed+Shower",
-    "rank": 62,
+    "rank": 30,
     "price": 425000,
     "price_display": "Offers Over £425,000",
     "location": "Athelney, Bridgwater, Somerset, TA7",
     "cluster": "Somerset West",
     "agent": "British Homesellers — 01727 222221",
     "annexe": "potential",
-    "caveat": "no annexe; heating/drainage unknown; £250 buyer processing fee; solid wall construction; Somerset Levels flood risk area",
+    "caveat": "no annexe; SOLID-FUEL eco boiler (~£1,860–2,000 per 6 months); septic tank; no fibre (wireless aerial); stone+brick walls; Somerset Levels but agent says low flood risk/never flooded; no chain; £250 processing fee + £2,000 exclusivity fee (refundable)",
     "short_desc": "4-bed detached in quiet Athelney village, Somerset Levels. Ground floor bedroom (office/playroom/bed4) and ground floor shower room confirmed — strong mobility double. Sunroom. Living room (7.72x3.6m), dining room, kitchen, utility. 3 beds upstairs + master en-suite. Mature garden. Solid-wall construction. TA7 location — Somerset Levels flood risk area, check EA map carefully.",
     "rightmove_url": "https://www.rightmove.co.uk/properties/95361171",
     "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F95361171&propertyId=95361171",
@@ -5047,7 +5047,7 @@
       "ashp_net_cost_est": 5000,
       "energy_notes": "Fuel and EPC unknown. Solid-wall construction may affect insulation retrofit options."
     },
-    "overall_pct": 35,
+    "overall_pct": 45,
     "allotments": [
       {
         "name": "Heale Lane Allotment Association",
@@ -5159,7 +5159,7 @@
   {
     "ref": "172217144",
     "name": "Courtenay Cottage, Washfield — 4-bed Det EPC E",
-    "rank": 67,
+    "rank": 66,
     "price": 425000,
     "price_display": "Guide £425,000",
     "location": "Washfield, Tiverton, EX16",
@@ -5230,7 +5230,7 @@
   {
     "ref": "89696274",
     "name": "Combe Street Lane, Yeovil — 4-bed Det w/ Solar",
-    "rank": 59,
+    "rank": 60,
     "price": 465000,
     "price_display": "£465,000",
     "location": "Yeovil, Somerset, BA21",
@@ -5331,7 +5331,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 32,
-    "rank": 68,
+    "rank": 67,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -5345,7 +5345,7 @@
   {
     "ref": "173937674",
     "name": "Cruwys Morchard, Pennymoor — Grade II Listed Sunday School",
-    "rank": 56,
+    "rank": 57,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Cruwys Morchard, Devon",
@@ -5400,7 +5400,7 @@
   {
     "ref": "90403557",
     "name": "Canal Hill, Tiverton — Warren Cottage + Annexe",
-    "rank": 26,
+    "rank": 27,
     "price": 440000,
     "price_display": "£440,000",
     "location": "Tiverton, Devon",
@@ -5491,7 +5491,7 @@
   {
     "ref": "174376790",
     "name": "Tyn Y Bryn Farm, Tonyrefail — 4-bed Grade II Listed",
-    "rank": 73,
+    "rank": 72,
     "price": 339999,
     "price_display": "£339,999",
     "location": "Tonyrefail, Porth, CF39",
@@ -5562,7 +5562,7 @@
   {
     "ref": "89444523",
     "name": "Linnet Cottage, Chideock — Grade II Thatched",
-    "rank": 60,
+    "rank": 61,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Chideock, Dorset",
@@ -5642,7 +5642,7 @@
   {
     "ref": "174415073",
     "name": "Killara, Piddletrenthide",
-    "rank": 70,
+    "rank": 69,
     "price": 400000,
     "price_display": "£400,000",
     "location": "Piddletrenthide, Dorset",
@@ -5727,7 +5727,7 @@
   {
     "ref": "171958844",
     "name": "Queen Bower, Sandown IoW ⚠ Ferry",
-    "rank": 71,
+    "rank": 70,
     "price": 465000,
     "price_display": "£465,000",
     "location": "Queen Bower, Isle of Wight",
@@ -5813,7 +5813,7 @@
   {
     "ref": "88055244",
     "name": "Victoria Place, Ryde IoW ⚠ Ferry",
-    "rank": 72,
+    "rank": 71,
     "price": 375000,
     "price_display": "£375,000",
     "location": "Ryde, Isle of Wight",
@@ -5899,7 +5899,7 @@
   {
     "ref": "88318344",
     "name": "Thames Close, Cricklade ⚠ PRC",
-    "rank": 69,
+    "rank": 68,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Cricklade, Wiltshire",
@@ -5987,7 +5987,7 @@
     "rightmove_url": "https://www.rightmove.co.uk/properties/91019079",
     "contact_url": "",
     "duplicate_refs": [],
-    "rank": 66,
+    "rank": 65,
     "allotments": [
       {
         "name": "Coldharbour Lane Allotment Site",
@@ -6030,7 +6030,7 @@
   {
     "ref": "87545469",
     "name": "Chideock DT6 (Duplicate listing)",
-    "rank": 74,
+    "rank": 73,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Chideock, Dorset",
@@ -6110,7 +6110,7 @@
   {
     "ref": "89784342",
     "name": "Gwyn St, Alltwen, Pontardawe",
-    "rank": 75,
+    "rank": 74,
     "price": 412500,
     "price_display": "£412,500",
     "location": "Pontardawe, South Wales",

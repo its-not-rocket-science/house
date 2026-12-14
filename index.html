@@ -453,6 +453,10 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   color:var(--color-primary);padding:4px 10px;border-radius:4px;cursor:pointer;margin-right:6px;
   margin-bottom:6px}
 .journey-route-btn:hover{background:#e0eaf8}
+.offer-box{margin:10px 0;padding:10px 12px;border:1px solid var(--color-border);border-left:4px solid var(--color-primary);border-radius:8px;background:var(--color-primary-bg)}
+.offer-head{font-weight:700;font-size:var(--text-sm)} .offer-conf{font-weight:400;font-size:var(--text-xs);color:var(--color-muted);margin-left:6px}
+.offer-nums{display:flex;gap:18px;margin:6px 0;flex-wrap:wrap} .offer-nums small{display:block;font-size:var(--text-xs);color:var(--color-muted)} .offer-nums b{font-size:1.1em}
+.offer-why{font-size:var(--text-xs);color:var(--color-muted)}
 .comps-table{width:100%;border-collapse:collapse;font-size:var(--text-sm);margin-top:8px}
 .comps-table th{font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.04em;color:var(--color-muted);
   font-weight:600;padding:4px 6px;border-bottom:2px solid var(--color-border);text-align:left;white-space:nowrap}
@@ -1613,7 +1617,7 @@ async function toggleOverlay(id, on) {
     await loadOverlay(id);
   } else {
     activeOverlays.delete(id);
-    if (ovLayers[id]) { ovLayers[id].clearLayers(); }
+    if (ovLayers[id]) { ovLayers[id].clearLayers(); if (id==='landslide') _bgsDrawn.clear(); }
   }
 }
 
@@ -1709,49 +1713,75 @@ function renderDMWFeatures(features, id) {
   });
 }
 
+async function bgsQuery(p) {
+  const url = `${BGS_HAZARDS_BASE}/2/query?where=1%3D1&geometry=${encodeURIComponent(propBbox(p))}&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&returnGeometry=true&f=geojson&resultRecordCount=50`;
+  let lastErr;
+  for (let attempt = 0; attempt < 3; attempt++) {
+    try {
+      const r = await fetch(url);
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const data = await r.json();
+      if (data.error) throw new Error(data.error.message || 'BGS error');
+      return data.features || [];
+    } catch (e) {
+      lastErr = e;
+      await new Promise(res => setTimeout(res, 600 * (attempt + 1)));
+    }
+  }
+  throw lastErr;
+}
+
 async function loadBGSForVisible(id) {
   if (!activeOverlays.has(id)) return;
   if (!ovLayers[id]) ovLayers[id] = L.layerGroup().addTo(map);
-  const props = filtered.length ? filtered : properties;
+  const props = (filtered.length ? filtered : properties).filter(p => p.lat && p.lng);
   setOverlayStatus('Loading landslide data…');
-  await Promise.allSettled(props.map(async p => {
-    const cacheKey = `${id}:${p.ref}`;
-    if (ovLiveCache[cacheKey]) {
-      renderBGSLandslides(ovLiveCache[cacheKey], id);
-      return;
+  // Small worker pool: firing ~75 simultaneous requests at BGS made some (e.g. Oakfields, Ham) fail silently.
+  const queue = props.slice();
+  let failed = 0, done = 0;
+  const worker = async () => {
+    while (queue.length) {
+      const p = queue.shift();
+      const cacheKey = `${id}:${p.ref}`;
+      try {
+        if (!ovLiveCache[cacheKey]) ovLiveCache[cacheKey] = await bgsQuery(p);
+        if (activeOverlays.has(id)) renderBGSLandslides(ovLiveCache[cacheKey], id);
+      } catch (e) { failed++; console.warn('BGS landslide query failed for', p.name, e); }
+      done++;
+      setOverlayStatus(`Loading landslide data… ${done}/${props.length}`);
     }
-    const bbox = propBbox(p);
-    const geomParam = encodeURIComponent(bbox);
-    const url = `${BGS_HAZARDS_BASE}/2/query?where=1%3D1&geometry=${geomParam}&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=*&f=geojson&resultRecordCount=50`;
-    try {
-      const r = await fetch(url);
-      const data = await r.json();
-      const features = data.features || [];
-      ovLiveCache[cacheKey] = features;
-      if (activeOverlays.has(id)) renderBGSLandslides(features, id);
-    } catch(e) {}
-  }));
-  setOverlayStatus(null);
+  };
+  await Promise.all(Array.from({length: 5}, worker));
+  setOverlayStatus(failed ? `Landslides: ${failed} of ${props.length} areas failed to load — toggle off/on to retry` : null);
+  if (failed) setTimeout(() => setOverlayStatus(null), 8000);
 }
 
+const _bgsDrawn = new Set();
 function renderBGSLandslides(features, id) {
   if (!ovLayers[id]) return;
   features.forEach(f => {
-    if (!f.geometry) return;
-    const [lng, lat] = f.geometry.coordinates;
-    const p = f.properties || {};
-    const type = p.MOVEMENTTYPE || p.movement_type || 'Landslide';
-    const name = p.LANDSLIDE_NAME ? `${p.LANDSLIDE_NAME} — ` : '';
-    const firstYear = p.FIRST_KNOWN_DATE_YEAR || '';
-    const lastYear  = p.LAST_KNOWN_DATE_YEAR  || '';
-    const yearStr = firstYear && lastYear && firstYear !== lastYear
-      ? `${firstYear}–${lastYear}`
-      : firstYear || lastYear || '';
-    const cm = L.circleMarker([lat, lng], {
-      radius: 8, color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.75
-    });
-    cm.bindTooltip(`<b>⚠ ${name}${type}</b>${yearStr ? '<br>Recorded: '+yearStr : ''}<br><small>BGS Recorded Landslides</small>`, {sticky:true});
-    ovLayers[id].addLayer(cm);
+    try {
+      if (!f.geometry) return;
+      const p = f.properties || {};
+      const key = id + ':' + (p.OBJECTID ?? p.objectid ?? JSON.stringify(f.geometry).slice(0, 80));
+      if (_bgsDrawn.has(key) && ovLayers[id].getLayers().length) return;
+      _bgsDrawn.add(key);
+      const type = p.MOVEMENTTYPE || p.movement_type || p.TYPE || 'Landslide';
+      const name = p.LANDSLIDE_NAME ? `${p.LANDSLIDE_NAME} — ` : '';
+      const firstYear = p.FIRST_KNOWN_DATE_YEAR || '';
+      const lastYear  = p.LAST_KNOWN_DATE_YEAR  || '';
+      const yearStr = firstYear && lastYear && firstYear !== lastYear ? `${firstYear}–${lastYear}` : firstYear || lastYear || '';
+      const tip = `<b>⚠ ${name}${type}</b>${yearStr ? '<br>Recorded: '+yearStr : ''}<br><small>BGS Recorded Landslides</small>`;
+      let layer;
+      if (f.geometry.type === 'Point') {
+        const [lng, lat] = f.geometry.coordinates;
+        layer = L.circleMarker([lat, lng], { radius: 8, color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.75 });
+      } else {
+        layer = L.geoJSON(f, { style: () => ({ color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.45 }) });
+      }
+      layer.bindTooltip(tip, {sticky:true});
+      ovLayers[id].addLayer(layer);
+    } catch (e) { console.warn('landslide feature skipped', e); }
   });
 }
 
@@ -2530,6 +2560,7 @@ function renderDetail(p) {
     <!-- BODY -->
     <div class="detail-body">
       <div id="dt-overview-${p.ref}" class="detail-section active">
+      ${renderOfferBox(p)}
       <div class="detail-rank-row">
         <div class="detail-rank" style="background:${col}">Rank #${p.rank}</div>
         ${renderVotes(p.ref)}
@@ -3167,6 +3198,55 @@ function journeyClass(mins, good, ok) {
   return mins <= good ? 'best' : mins <= ok ? 'ok' : 'slow';
 }
 
+
+// ── SUGGESTED OFFER ───────────────────────────────────────────────────────────
+// Transparent model. Edit these to taste.
+const OFFER_MARKET_DRIFT = -1.0;  // % expected UK price change by end-2027: Rightmove -1% (14 Dec 2026); Savills -1.5%; Nationwide +1%. Dec asking prices already fell 2.9%.
+const OFFER_COMP_WEIGHT  = 0.5;   // share of any "asking above comparable sales" gap to claw back
+const OFFER_MAX_DISCOUNT = 12;    // never suggest more than this % below asking
+function suggestOffer(p) {
+  const asking = p.price; if (!asking) return null;
+  const reasons = []; let disc = 0;
+  // 1. market drift
+  const drift = Math.abs(OFFER_MARKET_DRIFT); disc += drift;
+  reasons.push(`market outlook −${drift}%`);
+  // 2. comparable sales (similar type/size, last 3 yrs) vs asking
+  let conf = 'low', median = null, n = 0;
+  const cd = soldComps[p.ref];
+  if (cd && cd.comps && cd.comps.length) {
+    const nm = ((p.name||'')+' '+(p.short_desc||'')).toLowerCase();
+    const bedM = nm.match(/(\d)[- ]?bed/); const beds = bedM ? +bedM[1] : null;
+    const det = /\bdet\b|detached/.test(nm) && !/semi/.test(nm);
+    let pool = cd.comps.filter(c => (!beds || !c.beds || Math.abs(c.beds - beds) <= 1) && (!det || (c.built_form ? /Detached/i.test(c.built_form) && !/semi/i.test(c.built_form) : c.prop_type === 'D')));
+    if (pool.length < 3) pool = cd.comps;
+    const cutoff = new Date(); cutoff.setMonth(cutoff.getMonth() - 24);
+    const recent = pool.filter(c => new Date(c.date) >= cutoff); if (recent.length >= 3) pool = recent;
+    const px = pool.map(c => c.price).sort((a,b)=>a-b); n = px.length;
+    median = px.length % 2 ? px[(px.length-1)/2] : Math.round((px[px.length/2-1]+px[px.length/2])/2);
+    const gap = (asking - median) / median * 100;
+    if (gap > 0) { const d = Math.min(gap * OFFER_COMP_WEIGHT, 8); disc += d; reasons.push(`asking ${Math.round(gap)}% above median of ${n} comparable sales (£${median.toLocaleString()}) → −${d.toFixed(1)}%`); }
+    else reasons.push(`asking ${Math.abs(Math.round(gap))}% below median of ${n} comps (£${median.toLocaleString()}) — no comps discount`);
+    conf = n >= 8 ? 'medium' : 'low';
+  } else reasons.push('no comparable-sales data — market adjustment only');
+  // 3. condition / risk from caveat text
+  const cv = (p.caveat||'').toLowerCase();
+  if (/needs (modernis|refurb|work|renovat)|project|unfinished|no central heating|knotweed|probate/.test(cv)) { disc += 4; reasons.push('needs work / known issue −4%'); }
+  if (/\bauction\b/.test(cv)) reasons.push('auction: guide only — bid ceiling, not an offer');
+  if (/reduced/i.test(p.price_display||'')) { disc -= 1; reasons.push('already reduced +1%'); }
+  disc = Math.max(1, Math.min(OFFER_MAX_DISCOUNT, disc));
+  const r500 = v => Math.round(v/500)*500;
+  const open = r500(asking * (1 - disc/100));
+  const settle = r500(asking * (1 - disc/200));
+  return {asking, open, settle, disc: disc.toFixed(1), conf, reasons};
+}
+function renderOfferBox(p) {
+  const o = suggestOffer(p); if (!o) return '';
+  const f = v => '£' + v.toLocaleString();
+  return `<div class="offer-box"><div class="offer-head">💷 Suggested offer <span class="offer-conf">confidence: ${o.conf}</span></div>
+    <div class="offer-nums"><div><small>Open at</small><b>${f(o.open)}</b></div><div><small>Aim to settle ~</small><b>${f(o.settle)}</b></div><div><small>Asking</small><b>${f(o.asking)}</b></div></div>
+    <div class="offer-why">${o.disc}% below asking: ${o.reasons.join(' · ')}.<br><em>Guide only — based on Rightmove's forecast of a ~1% fall in 2027 (Savills −1.5%, Nationwide +1%) and Land Registry sales; not valuation advice.</em></div></div>`;
+}
+
 function renderComps(ref) {
   const data = soldComps[ref];
   if (!data || !data.comps) return `<div class="detail-body"><p class="comps-summary">No comparable sales data available. Run <code>scripts/fetch_sold_comps.py</code> to fetch.</p></div>`;
@@ -3205,6 +3285,7 @@ function renderComps(ref) {
   const avgStr = avgDiff >= 0 ? `${avgDiff}% above` : `${Math.abs(avgDiff)}% below`;
 
   return `<div class="detail-body">
+    ${renderOfferBox(properties.find(x=>x.ref===ref)||{})}
     <div class="comps-asking">Asking price: <strong>£${asking.toLocaleString()}</strong></div>
     <div class="comps-summary">${comps.length} comparable sales within ±45% · ${data.years_back} years · district ${data.postcode?.split(' ')[0]}
       ${avg ? ` · avg comp £${avg.toLocaleString()} (asking is <strong>${avgStr}</strong> avg)` : ''}

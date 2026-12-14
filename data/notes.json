@@ -196,8 +196,8 @@
       "date": "11/12/2026"
     },
     "95361171": {
-      "text": "ENQUIRY NOT COMPLETED (12/12/2026): British Homesellers (ksa@britishhomesellers.co.uk | 01727 861580) emailed to say the enquiry for Fernlea, Athelney TA7 0SE was not completed — click the link in their email to finish it, otherwise they will not reply.",
-      "date": "12/12/2026"
+      "text": "ENQUIRY NOT COMPLETED (12/12/2026): British Homesellers (ksa@britishhomesellers.co.uk | 01727 861580) emailed to say the enquiry for Fernlea, Athelney TA7 0SE was not completed — click the link in their email to finish it, otherwise they will not reply.\n\n---\nAGENT REPLY (14/12/2026)\nRenee Hill, Customer Services Coordinator, British Homesellers (renee.hill@britishhomesellers.co.uk | direct 01727 738357 | office 01727 861580)\n- Flood risk LOW; never flooded (owners since 1970s; previous owners none in living memory).\n- Broadband: no underground superfast; neighbours use an aerial picking up from the old pump station; people work from home.\n- £2,000 exclusivity fee refundable if sale falls through with no fault, and refunded on completion. (£250 processing fee — refundability not answered.)\n- Walls: stone and brick.\n- No onward chain.\n- Heating: Stratford Eco boiler heats water + 8 radiators, HETAS smokeless solid fuel (Homefire); ~£1,860–2,000 for 6 months at 24h/day. Serviced Feb/Mar; chimney swept; certificate supplied.\n- Drainage: septic tank and soakaway.",
+      "date": "14/12/2026"
     },
     "92724852": {
       "text": "AGENT REPLY (11-12/12/2026)\nGill Miller, Senior Negotiator, Morton New Gillingham (gillingham@mortonnew.co.uk | 01747 824 547)\n- Solar panels owned by the owners, NO lease. Size/output not known; believed for owners' use, not known as an income stream (will ask vendor).\n- Dining room fine as dining/living/bedroom.\n- Sellers moving because circumstances changed. Market 'stagnant', properties often months on the market; listed only in September.\n- Wants an IN-PERSON viewing; if you can't attend, someone must attend on your behalf (no video).\n- Asked for your position (sold / under offer / property to sell / renting). ACTION: reply with buying position.",
@@ -246,6 +246,10 @@
     "166698845": {
       "text": "AGENT REPLY (11/12/2026)\nEmily, Robin King Congresbury (emily@robin-king.com | 01934 876226)\n- Annexe: own entrance + kitchen; level-access shower upstairs.\n- Gas + electric; two Worcester combis (7 yrs). Mains drainage. No flood history. No chain.\n- OFFICE CLOSED 25-28 Dec and 31 Dec-3 Jan.",
       "date": "11/12/2026"
+    },
+    "171625592": {
+      "text": "AGENT REPLY (14/12/2026)\nGeorgia Farr, Sales Negotiator, Knights Estate Agents Barry (georgia@knights.uk.com | 01446 700222 ext 0252)\n- Garage: could be converted; power, plumbing and a window already in place. Extension may need planning permission.\n- EPC C.\n- Gas central heating; combi boiler ~7 years old. Running costs not estimated.\n- Mains drainage. Never flooded; not in a recognised flood risk zone.\n- No known mining legacy.\n- Scope for a ground-floor bedroom, especially by converting the garage.\n- Viewing offered — asked when convenient.",
+      "date": "14/12/2026"
     }
   },
   "visits": {},
@@ -303,7 +307,9 @@
     "90124704": "replied",
     "145880918": "replied",
     "94952355": "replied",
-    "166698845": "replied"
+    "166698845": "replied",
+    "171625592": "replied",
+    "95361171": "replied"
   },
   "agentStatusDate": {
     "87791562": "06/07/2026",
@@ -356,7 +362,9 @@
     "90124704": "11/12/2026",
     "145880918": "11/12/2026",
     "94952355": "11/12/2026",
-    "166698845": "11/12/2026"
+    "166698845": "11/12/2026",
+    "171625592": "14/12/2026",
+    "95361171": "14/12/2026"
   },
   "agentEmail": {
     "87791562": "chloe@kingstons.biz",
@@ -384,7 +392,7 @@
     "90403557": "tiverton@seddons.com",
     "173937674": "tiverton@seddons.com",
     "94640706": "southmolton@stags.co.uk",
-    "95361171": "ksa@britishhomesellers.co.uk",
+    "95361171": "renee.hill@britishhomesellers.co.uk",
     "168359045": "sales@melanieanderson.co.uk",
     "92724852": "gillingham@mortonnew.co.uk",
     "92231514": "sales@mortonnew.co.uk",
@@ -398,7 +406,8 @@
     "90124704": "dimitri.rangos@sladesproperty.co.uk",
     "145880918": "nrogers@winkworth.co.uk",
     "94952355": "louise@maysestateagents.com",
-    "166698845": "emily@robin-king.com"
+    "166698845": "emily@robin-king.com",
+    "171625592": "georgia@knights.uk.com"
   },
   "agentPhone": {
     "88055244": "01983 566244",
@@ -440,7 +449,9 @@
     "90124704": "01202 548855",
     "145880918": "01425 274444",
     "94952355": "02038702409",
-    "166698845": "01934 876226"
+    "166698845": "01934 876226",
+    "171625592": "01446 700222",
+    "95361171": "01727 738357"
   },
   "statusOverrides": {
     "87890067": "not-proceeding",
@@ -485,7 +496,8 @@
     "172306556": "chain",
     "90124704": "no_chain",
     "145880918": "chain",
-    "94952355": "no_chain"
+    "94952355": "no_chain",
+    "95361171": "no_chain"
   },
   "callStatus": {},
   "scorecardOverrides": {},
