@@ -1649,21 +1649,21 @@
   },
   "87130665": {
     "ref": "87130665",
-    "overall_pct": 64,
+    "overall_pct": 81,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
-        "score": 1,
-        "note": "Annexe accessed via main house — smoke separation risk",
+        "score": 3,
+        "note": "Annexe has its OWN front doors, reached via side gate to the main garden (Nest, 14 Dec) ✓",
         "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
-        "score": 2,
-        "note": "Shower likely in annexe — confirm type",
-        "resolved": false
+        "score": 3,
+        "note": "Annexe shower is a level-access wet room (Nest, 14 Dec) ✓",
+        "resolved": true
       },
       {
         "cat": "Annexe",
@@ -1682,16 +1682,16 @@
       {
         "cat": "Smoke separation",
         "label": "Physical separation",
-        "score": 1,
-        "note": "Attached annexe — smoke separation needs confirming",
+        "score": 2,
+        "note": "Agent 'believes so' there is full smoke/air separation (14 Dec) — separate entrance via side gate; verify at viewing",
         "resolved": false
       },
       {
         "cat": "Mobility",
         "label": "Ground floor bedroom",
-        "score": 1,
-        "note": "Not confirmed — check annexe layout",
-        "resolved": false
+        "score": 3,
+        "note": "All annexe rooms on a single ground-floor level (Nest, 14 Dec) ✓",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -1703,16 +1703,16 @@
       {
         "cat": "Heating",
         "label": "Fuel type",
-        "score": 0,
-        "note": "Heating type not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Gas central heating to both main house and annexe (Nest, 14 Dec) ✓",
+        "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Drainage type not confirmed",
-        "resolved": false
+        "score": 3,
+        "note": "Mains drainage (Nest, 14 Dec) ✓",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -1739,8 +1739,8 @@
         "cat": "Transaction",
         "label": "Chain",
         "score": 1,
-        "note": "Chain status not confirmed",
-        "resolved": false
+        "note": "Onward chain — vendors are downsizing (Nest, 14 Dec); they need a purchase",
+        "resolved": true
       },
       {
         "cat": "Transaction",

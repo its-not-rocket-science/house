@@ -106,7 +106,7 @@
   {
     "ref": "89951784",
     "name": "Pentrepiod Rd, Pontypool — Stone Det",
-    "rank": 6,
+    "rank": 7,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Pontypool, South Wales",
@@ -312,7 +312,7 @@
   {
     "ref": "89401392",
     "name": "Myrtle Cottage, Ellwood, Coleford",
-    "rank": 12,
+    "rank": 13,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Ellwood, Coleford, Gloucestershire",
@@ -380,7 +380,7 @@
   {
     "ref": "88185459",
     "name": "Pantygyfelia Farm, Bonymaen, Swansea",
-    "rank": 7,
+    "rank": 8,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Tydraw Road, Bonymaen, Swansea",
@@ -481,7 +481,7 @@
   {
     "ref": "173348153",
     "name": "Winterborne Stickland — 5-Bed Semi",
-    "rank": 3,
+    "rank": 4,
     "price": 400000,
     "price_display": "£400,000",
     "location": "Winterborne Stickland, Dorset",
@@ -616,7 +616,7 @@
       "asd_support": "Somerset Progressive School (West Hatch). North Hill House (Frome). Strong neurodiversity awareness in Taunton community. Musgrove Park Hospital CAMHS on doorstep.",
       "notes": "Excellent Somerset West cluster rating. Musgrove Park Hospital 5 minutes is an exceptional plus for mobility and CAMHS access."
     },
-    "rank": 5,
+    "rank": 6,
     "postcode": "TA1 4AJ",
     "energy": {
       "epc": "D",
@@ -673,7 +673,7 @@
   {
     "ref": "94290375",
     "name": "Middle Path, Crewkerne — 6-bed Det w/ Annexe",
-    "rank": 4,
+    "rank": 5,
     "price": 425000,
     "price_display": "Guide £425,000",
     "location": "Crewkerne, Somerset",
@@ -772,7 +772,7 @@
   {
     "ref": "169862942",
     "name": "Tithill, Bishops Lydeard",
-    "rank": 11,
+    "rank": 12,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Bishops Lydeard, Somerset",
@@ -863,7 +863,7 @@
   {
     "ref": "87130665",
     "name": "Wraxhill Rd, Yeovil — Det with Annexe",
-    "rank": 25,
+    "rank": 3,
     "price": 440000,
     "price_display": "£440,000 (OIEO)",
     "location": "Yeovil, Somerset",
@@ -945,7 +945,7 @@
       "ashp_net_cost_est": 4500,
       "energy_notes": "Solar already installed — major advantage. With solar in place, adding ASHP gives excellent low-cost heating. Best energy profile of gas properties."
     },
-    "overall_pct": 64,
+    "overall_pct": 81,
     "allotments": [
       {
         "name": "Goar Knap Allotments",
@@ -1017,7 +1017,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 62,
-    "rank": 10,
+    "rank": 11,
     "allotments": [
       {
         "name": "Nythe Community Allotments",
@@ -1062,7 +1062,7 @@
   {
     "ref": "168243473",
     "name": "Stroud Park Ave, Christchurch — Bungalow",
-    "rank": 21,
+    "rank": 22,
     "price": 425000,
     "price_display": "£425,000",
     "location": "Christchurch, Dorset",
@@ -1196,7 +1196,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 62,
-    "rank": 9,
+    "rank": 10,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -1238,7 +1238,7 @@
   {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 18,
+    "rank": 19,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -1390,7 +1390,7 @@
   {
     "ref": "87890067",
     "name": "Maesycoed, Pontypridd — Detached with Annexe",
-    "rank": 15,
+    "rank": 16,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Pontypridd, South Wales",
@@ -1538,7 +1538,7 @@
       "asd_support": "Welsh IAS legal framework — stronger than English equivalent. Morriston Hospital 15 min. Swansea NAS branch with community activities.",
       "notes": "Already have 88 Gwyn St Alltwen in tracker — this is number 60, a larger property. Different listing."
     },
-    "rank": 22,
+    "rank": 23,
     "postcode": "SA8 3AN",
     "energy": {
       "epc": "D",
@@ -1559,7 +1559,7 @@
   {
     "ref": "168359045",
     "name": "Highmead Ave, Newton, Swansea",
-    "rank": 13,
+    "rank": 14,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Newton, Swansea",
@@ -1715,7 +1715,7 @@
       "asd_support": "Musgrove Park CAMHS (Taunton, ~18 miles). Somerset Progressive School (West Hatch).",
       "notes": "Same cluster as Westonzoyland. Glastonbury accessible (~15 min drive)."
     },
-    "rank": 23,
+    "rank": 24,
     "postcode": "TA7 0AG",
     "energy": {
       "epc": "D",
@@ -1772,7 +1772,7 @@
   {
     "ref": "89061840",
     "name": "Oakfields, Ham — Stone Cottage 0.6ac",
-    "rank": 24,
+    "rank": 25,
     "price": 450000,
     "price_display": "£450,000",
     "location": "Ham, Combe St Nicholas",
@@ -2180,7 +2180,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 58,
-    "rank": 14,
+    "rank": 15,
     "allotments": [
       {
         "name": "Widdecombe Allotments",
@@ -2225,7 +2225,7 @@
   {
     "ref": "90124704",
     "name": "Richmond Wood Road, Queens Park, Bournemouth",
-    "rank": 20,
+    "rank": 21,
     "price": 415000,
     "price_display": "£415,000",
     "location": "Queens Park, Bournemouth, BH8",
@@ -2367,7 +2367,7 @@
   {
     "ref": "94952355",
     "name": "St Ives Gardens, Meyrick Park — 5-Bed Townhouse",
-    "rank": 8,
+    "rank": 9,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -2926,7 +2926,7 @@
   {
     "ref": "94640706",
     "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
-    "rank": 19,
+    "rank": 20,
     "price": 450000,
     "price_display": "Guide £450,000",
     "location": "Bishops Nympton, South Molton, EX36",
@@ -3099,7 +3099,7 @@
   {
     "ref": "171625592",
     "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
-    "rank": 16,
+    "rank": 17,
     "price": 355000,
     "price_display": "Guide £355,000",
     "location": "Barry, Vale of Glamorgan, CF62",
@@ -3990,7 +3990,7 @@
     "duplicate_refs": [],
     "coords_approx": true,
     "overall_pct": 53,
-    "rank": 17,
+    "rank": 18,
     "allotments": [
       {
         "name": "(unnamed allotment)",

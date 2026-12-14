@@ -2,7 +2,7 @@
   {
     "ref": "169862942",
     "name": "Tithill, Bishops Lydeard",
-    "rank": 11,
+    "rank": 12,
     "agent": "Wilkie May & Tuckwood, Taunton",
     "email": "Emmajayne.Briggs@wilkie.co.uk",
     "phone": "",
@@ -30,7 +30,7 @@
   {
     "ref": "89951784",
     "name": "Pentrepiod Rd, Pontypool — Stone Det",
-    "rank": 6,
+    "rank": 7,
     "agent": "haart, Pontypool",
     "email": "Lauren.Howells@haart.co.uk",
     "phone": "01633 222255",
@@ -53,7 +53,7 @@
   {
     "ref": "apex27_885144",
     "name": "60 Gwyn Street, Alltwen, Pontardawe",
-    "rank": 22,
+    "rank": 23,
     "agent": "Moving You (Andy O'Neill)",
     "email": "andy.oneill@moving-you.co.uk",
     "phone": "",
@@ -77,7 +77,7 @@
   {
     "ref": "90443352",
     "name": "Manor Road, Taunton",
-    "rank": 5,
+    "rank": 6,
     "agent": "Wilkie May & Tuckwood, Taunton",
     "email": "Emmajayne.Briggs@wilkie.co.uk",
     "phone": "",
@@ -99,7 +99,7 @@
   {
     "ref": "89061840",
     "name": "Oakfields, Ham — Stone Cottage 0.6ac",
-    "rank": 24,
+    "rank": 25,
     "agent": "Paul Fenton Estate Agents, Chard",
     "email": "zoe@paul-fenton.com",
     "phone": "01460 68222",
@@ -168,7 +168,7 @@
   {
     "ref": "88185459",
     "name": "Pantygyfelia Farm, Bonymaen, Swansea",
-    "rank": 7,
+    "rank": 8,
     "agent": "The Anderson Group, Swansea",
     "email": "",
     "phone": "07983 894745",
@@ -211,7 +211,7 @@
   {
     "ref": "173348153",
     "name": "Winterborne Stickland — 5-Bed Semi",
-    "rank": 3,
+    "rank": 4,
     "agent": "Connells, Blandford Forum",
     "email": "",
     "phone": "01258 452327",
@@ -257,7 +257,7 @@
   {
     "ref": "168359045",
     "name": "Highmead Ave, Newton, Swansea",
-    "rank": 13,
+    "rank": 14,
     "agent": "The Anderson Group, Swansea",
     "email": "sales@melanieanderson.co.uk",
     "phone": "",
@@ -360,7 +360,7 @@
   {
     "ref": "168243473",
     "name": "Stroud Park Ave, Christchurch — Bungalow",
-    "rank": 21,
+    "rank": 22,
     "agent": "Fox & Sons, Bournemouth",
     "email": "",
     "phone": "01202 512606",
@@ -460,7 +460,7 @@
   {
     "ref": "94952355",
     "name": "St Ives Gardens, Meyrick Park — 5-Bed Townhouse",
-    "rank": 8,
+    "rank": 9,
     "agent": "Mays Estate Agents, Poole",
     "email": "louise@maysestateagents.com",
     "phone": "02038702409",
@@ -580,11 +580,11 @@
   {
     "ref": "87130665",
     "name": "Wraxhill Rd, Yeovil — Det with Annexe",
-    "rank": 25,
+    "rank": 3,
     "agent": "Nest Associates Ltd",
-    "email": "",
+    "email": "tom.lawrence@nestassociates.co.uk",
     "phone": "",
-    "status": "not-contacted",
+    "status": "replied",
     "callStatus": "",
     "questions": [
       "Does the annexe have its own completely separate external entrance?",
@@ -598,8 +598,8 @@
     ],
     "flags": "",
     "annexe": "confirmed",
-    "contactFirstName": "",
-    "contactFullName": "",
+    "contactFirstName": "Tom",
+    "contactFullName": "Tom Lawrence",
     "agentLine": "Nest Associates Ltd"
   },
   {
@@ -849,7 +849,7 @@
   {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 18,
+    "rank": 19,
     "agent": "Roberts, Bournemouth",
     "email": "",
     "phone": "",
@@ -973,7 +973,7 @@
   },
   {
     "ref": "174286715",
-    "rank": 23,
+    "rank": 24,
     "name": "Goosegreen Cottages, Sutton Mallet",
     "agent": "Charles Dickens Estate Agents, Bridgwater",
     "phone": "01278 552711",
@@ -1040,7 +1040,7 @@
   {
     "ref": "93437145",
     "name": "Gladstone Road, Parkstone — 5-bed Det, Ground-Floor Bed + Shower",
-    "rank": 14,
+    "rank": 15,
     "agent": "Anthony David & Co, Poole",
     "email": "david@anthonydavid.co.uk",
     "phone": "01202 677444",
@@ -1056,7 +1056,7 @@
   {
     "ref": "94290375",
     "name": "Middle Path, Crewkerne — 6-bed Det w/ Annexe",
-    "rank": 4,
+    "rank": 5,
     "agent": "Woolley & Wallis, Shaftesbury — 01747 449948",
     "email": "B.Gower@w-w.co.uk",
     "phone": "01747 852242",
@@ -1072,7 +1072,7 @@
   {
     "ref": "94082046",
     "name": "Cook Rees Avenue, Neath — 5-bed Det EPC B",
-    "rank": 17,
+    "rank": 18,
     "agent": "Astleys, Neath",
     "email": "Neath@astleys.net",
     "phone": "01639 645407",
@@ -1120,7 +1120,7 @@
   {
     "ref": "94640706",
     "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
-    "rank": 19,
+    "rank": 20,
     "agent": "Stags, South Molton — 01769 612728",
     "email": "southmolton@stags.co.uk",
     "phone": "01769 572263",
@@ -1152,7 +1152,7 @@
   {
     "ref": "92724852",
     "name": "Ivy Cross, Shaftesbury — 5-bed Cottage, Ground-Floor Bed + Shower",
-    "rank": 9,
+    "rank": 10,
     "agent": "Morton New, Gillingham",
     "email": "gillingham@mortonnew.co.uk",
     "phone": "01747 824547",
@@ -1264,7 +1264,7 @@
   {
     "ref": "90124704",
     "name": "Richmond Wood Road, Queens Park, Bournemouth",
-    "rank": 20,
+    "rank": 21,
     "agent": "Slades, Winton Banks, 301 Wimborne Road, Bournemouth BH9 2AA",
     "email": "dimitri.rangos@sladesproperty.co.uk",
     "phone": "01202 548855",
@@ -1295,7 +1295,7 @@
   {
     "ref": "171625592",
     "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
-    "rank": 16,
+    "rank": 17,
     "agent": "Knights, Barry — 01446 508111",
     "email": "georgia@knights.uk.com",
     "phone": "01446 700222",
@@ -1306,6 +1306,38 @@
     "contactFirstName": "Georgia",
     "contactFullName": "Georgia Farr",
     "agentLine": "Knights, Barry — 01446 508111",
+    "status": "replied"
+  },
+  {
+    "ref": "91146600",
+    "name": "Allens Road, Upton, Poole",
+    "rank": 29,
+    "agent": "Greys Estate Agents, Upton",
+    "email": "hbanks@greysestateagents.co.uk",
+    "phone": "",
+    "questions": [],
+    "flags": "No answers — asked for date/time + buying position",
+    "annexe": "potential",
+    "callStatus": "",
+    "contactFirstName": "Hali",
+    "contactFullName": "Hali Banks",
+    "agentLine": "Greys Estate Agents, Upton",
+    "status": "replied"
+  },
+  {
+    "ref": "173219645",
+    "name": "Allens Rd, Upton, Poole",
+    "rank": 63,
+    "agent": "Greys Estate Agents, Upton",
+    "email": "hbanks@greysestateagents.co.uk",
+    "phone": "",
+    "questions": [],
+    "flags": "No answers — asked for date/time + buying position",
+    "annexe": "confirmed",
+    "callStatus": "",
+    "contactFirstName": "Hali",
+    "contactFullName": "Hali Banks",
+    "agentLine": "Greys Estate Agents, Upton",
     "status": "replied"
   }
 ]
