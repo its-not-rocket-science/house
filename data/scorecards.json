@@ -142,6 +142,20 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -151,13 +165,14 @@
       "What is the heating fuel — oil, gas, LPG, heat pump or electric? What are approximate annual costs?",
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
-      "Is there an onward chain on the vendor's side? If yes, have they found a property to buy — and if so, could they be flexible on timing (e.g. move into rented temporarily to speed up the sale)?"
+      "Is there an onward chain on the vendor's side? If yes, have they found a property to buy — and if so, could they be flexible on timing (e.g. move into rented temporarily to speed up the sale)?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
   "89061840": {
     "ref": "89061840",
-    "overall_pct": 59,
+    "overall_pct": 64,
     "scores": [
       {
         "cat": "Annexe",
@@ -307,10 +322,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Single-storey — toilet on the ground floor (presumed; confirm)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
-        "note": "Low (4/yr est.)",
+        "note": "Low (6/yr est.)",
         "resolved": true
       },
       {
@@ -355,7 +384,7 @@
   },
   "89444523": {
     "ref": "89444523",
-    "overall_pct": 38,
+    "overall_pct": 42,
     "scores": [
       {
         "cat": "Annexe",
@@ -496,6 +525,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -507,7 +550,8 @@
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
       "Are there any outstanding listed building consent issues or works carried out without consent? Has an LBC application been made for any works?",
-      "Is there an onward chain on the vendor's side? If yes, have they found a property to buy — and if so, could they be flexible on timing (e.g. move into rented temporarily to speed up the sale)?"
+      "Is there an onward chain on the vendor's side? If yes, have they found a property to buy — and if so, could they be flexible on timing (e.g. move into rented temporarily to speed up the sale)?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Grade II listed — ASHP, solar panels and annexe works all need Listed Building Consent (LBC)"
@@ -515,7 +559,7 @@
   },
   "169862942": {
     "ref": "169862942",
-    "overall_pct": 63,
+    "overall_pct": 68,
     "scores": [
       {
         "cat": "Annexe",
@@ -656,6 +700,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -676,7 +734,7 @@
   },
   "87890067": {
     "ref": "87890067",
-    "overall_pct": 65,
+    "overall_pct": 64,
     "scores": [
       {
         "cat": "Annexe",
@@ -803,6 +861,20 @@
         "score": 3,
         "note": "Solar ~£0 + ASHP net ~£5,000 = ~£5,000 — excellent position",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -812,13 +884,14 @@
       "Is there a walk-in or level-access shower — no step — accessible from the ground floor?",
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
   "173348153": {
     "ref": "173348153",
-    "overall_pct": 68,
+    "overall_pct": 74,
     "scores": [
       {
         "cat": "Annexe",
@@ -968,6 +1041,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
@@ -984,16 +1071,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -1139,7 +1226,7 @@
   },
   "89951784": {
     "ref": "89951784",
-    "overall_pct": 73,
+    "overall_pct": 76,
     "scores": [
       {
         "cat": "Annexe",
@@ -1289,10 +1376,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (1808/yr est.)",
+        "note": "Very high (1802/yr est.)",
         "resolved": true
       },
       {
@@ -1332,7 +1433,7 @@
   },
   "168359045": {
     "ref": "168359045",
-    "overall_pct": 69,
+    "overall_pct": 75,
     "scores": [
       {
         "cat": "Annexe",
@@ -1475,10 +1576,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 2,
-        "note": "Moderate (184/yr est.)",
+        "note": "Moderate (148/yr est.)",
         "resolved": true
       },
       {
@@ -1649,7 +1764,7 @@
   },
   "87130665": {
     "ref": "87130665",
-    "overall_pct": 81,
+    "overall_pct": 83,
     "scores": [
       {
         "cat": "Annexe",
@@ -1792,10 +1907,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (3456/yr est.)",
+        "note": "Very high (3594/yr est.)",
         "resolved": true
       },
       {
@@ -1836,7 +1965,7 @@
   },
   "172902734": {
     "ref": "172902734",
-    "overall_pct": 57,
+    "overall_pct": 65,
     "scores": [
       {
         "cat": "Annexe",
@@ -1979,10 +2108,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (3024/yr est.)",
+        "note": "Very high (2956/yr est.)",
         "resolved": true
       },
       {
@@ -2022,7 +2165,7 @@
   },
   "173219645": {
     "ref": "173219645",
-    "overall_pct": 35,
+    "overall_pct": 37,
     "scores": [
       {
         "cat": "Annexe",
@@ -2156,6 +2299,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -2167,13 +2324,14 @@
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
       "Has the property ever flooded? What is the Environment Agency flood risk designation?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
   "88185459": {
     "ref": "88185459",
-    "overall_pct": 73,
+    "overall_pct": 77,
     "scores": [
       {
         "cat": "Annexe",
@@ -2327,6 +2485,20 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
         "resolved": true
       }
     ],
@@ -2484,7 +2656,7 @@
   },
   "174415073": {
     "ref": "174415073",
-    "overall_pct": 37,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -2610,6 +2782,20 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
         "resolved": true
       }
     ],
@@ -2760,7 +2946,7 @@
   },
   "88791255": {
     "ref": "88791255",
-    "overall_pct": 41,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -2887,6 +3073,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -2905,7 +3105,7 @@
   },
   "168243473": {
     "ref": "168243473",
-    "overall_pct": 62,
+    "overall_pct": 68,
     "scores": [
       {
         "cat": "Annexe",
@@ -3048,10 +3248,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Single-storey — toilet on the ground floor (presumed; confirm)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (1400/yr est.)",
+        "note": "Very high (1440/yr est.)",
         "resolved": true
       },
       {
@@ -3091,7 +3305,7 @@
   },
   "89767338": {
     "ref": "89767338",
-    "overall_pct": 44,
+    "overall_pct": 45,
     "scores": [
       {
         "cat": "Annexe",
@@ -3225,6 +3439,20 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£5,000 = ~£15,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -3234,13 +3462,14 @@
       "What is the heating fuel — oil, gas, LPG, heat pump or electric? What are approximate annual costs?",
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
-      "Is there an onward chain on the vendor's side?"
+      "Is there an onward chain on the vendor's side?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
   "88156767": {
     "ref": "88156767",
-    "overall_pct": 40,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -3381,6 +3610,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -3643,7 +3886,7 @@
   },
   "89784342": {
     "ref": "89784342",
-    "overall_pct": 31,
+    "overall_pct": 37,
     "scores": [
       {
         "cat": "Annexe",
@@ -3756,6 +3999,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
       }
     ],
     "questions": [
@@ -3766,7 +4023,8 @@
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
       "Has the property ever flooded? What is the Environment Agency flood risk designation?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
@@ -3896,7 +4154,7 @@
   },
   "170968559": {
     "ref": "170968559",
-    "overall_pct": 52,
+    "overall_pct": 50,
     "scores": [
       {
         "cat": "Annexe",
@@ -4023,6 +4281,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -4032,13 +4304,14 @@
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
       "Has the property ever flooded? What is the Environment Agency flood risk designation?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": []
   },
   "88318344": {
     "ref": "88318344",
-    "overall_pct": 43,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
@@ -4186,6 +4459,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -4330,7 +4617,7 @@
   },
   "166496951": {
     "ref": "166496951",
-    "overall_pct": 84,
+    "overall_pct": 88,
     "scores": [
       {
         "cat": "Annexe",
@@ -4466,10 +4753,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (3112/yr est.)",
+        "note": "Very high (3252/yr est.)",
         "resolved": true
       },
       {
@@ -4753,7 +5054,7 @@
   },
   "174938813": {
     "ref": "174938813",
-    "overall_pct": 51,
+    "overall_pct": 54,
     "scores": [
       {
         "cat": "Annexe",
@@ -4873,13 +5174,28 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
       }
     ],
     "questions": [
       "The external steps down to the property are a serious concern for a family member with limited mobility — is there any level access route to the front door, or would a ramp be feasible?",
       "For the garage conversion: what is the current planning status — is it a standard residential garage or does it have any agricultural/commercial designation that would affect conversion consent?",
       "What are the approximate dimensions of the double garage?",
-      "Is there any ground floor shower or wetroom anywhere in the main house?"
+      "Is there any ground floor shower or wetroom anywhere in the main house?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "EXTERNAL STEPS DOWN to property — serious mobility barrier; potentially disqualifying for elderly relative",
@@ -4890,7 +5206,7 @@
   },
   "168382466": {
     "ref": "168382466",
-    "overall_pct": 50,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -5031,6 +5347,20 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£5,500 = ~£15,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
@@ -5217,7 +5547,7 @@
   },
   "87545469": {
     "ref": "87545469",
-    "overall_pct": 33,
+    "overall_pct": 38,
     "scores": [
       {
         "cat": "Annexe",
@@ -5344,6 +5674,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -5355,7 +5699,8 @@
       "Is the drainage mains or private (septic tank / sewage treatment plant)?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
       "Are there any outstanding listed building consent issues or works carried out without consent? Has an LBC application been made for any works?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Grade II listed — ASHP, solar panels and annexe works all need Listed Building Consent (LBC)"
@@ -5363,7 +5708,7 @@
   },
   "88055244": {
     "ref": "88055244",
-    "overall_pct": 44,
+    "overall_pct": 58,
     "scores": [
       {
         "cat": "Annexe",
@@ -5490,6 +5835,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
       }
     ],
     "questions": [
@@ -5507,7 +5866,7 @@
   },
   "171958844": {
     "ref": "171958844",
-    "overall_pct": 46,
+    "overall_pct": 45,
     "scores": [
       {
         "cat": "Annexe",
@@ -5641,6 +6000,20 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
@@ -5649,7 +6022,8 @@
       "Is there a walk-in or level-access shower — no step — accessible from the ground floor?",
       "What is the heating fuel — oil, gas, LPG, heat pump or electric? What are approximate annual costs?",
       "What broadband speeds are available — specifically upload as well as download? Is full fibre (FTTP) available?",
-      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?"
+      "Is there an onward chain on the vendor's side? Are the vendors already under offer elsewhere?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "FERRY DEPENDENCY — medical access, moving day and repeat visits all require ferry; significant ongoing cost and logistical complexity for elderly relative"
@@ -5657,7 +6031,7 @@
   },
   "167437883": {
     "ref": "167437883",
-    "overall_pct": 47,
+    "overall_pct": 49,
     "scores": [
       {
         "cat": "Annexe",
@@ -5777,6 +6151,20 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "Reception layout not stated — a 5-bed house normally has a second room; confirm",
+        "resolved": false
       }
     ],
     "questions": [
@@ -5789,7 +6177,9 @@
       "Is there an onward chain on the vendor's side? If yes, have they found a property to buy — and if so, could they be flexible on timing (e.g. move into rented temporarily to speed up the sale)?",
       "The annexe is listed as Bedroom 5 with its own entrance — does it have a kitchen or kitchenette, or just a bedroom and en-suite?",
       "Is the annexe on a single ground floor level with no internal stairs?",
-      "What is the heating for the annexe — same oil system as the main house, or its own independent heating?"
+      "What is the heating for the annexe — same oil system as the main house, or its own independent heating?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ],
     "red_flags": [
       "Oil heating — budget £10k–18k net for ASHP after £7,500 BUS grant"
@@ -5797,7 +6187,7 @@
   },
   "89491017": {
     "ref": "89491017",
-    "overall_pct": 48,
+    "overall_pct": 50,
     "scores": [
       {
         "cat": "Annexe",
@@ -5973,13 +6363,28 @@
         "score": 0,
         "note": "No GP/health centres found within 3km",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
     "questions": [
       "Is there a ground floor bedroom in the annexe?",
       "What is the drainage — mains or private (septic/sewage treatment)?",
       "Is there an onward chain?",
-      "We would like to arrange a viewing."
+      "We would like to arrange a viewing.",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Private drainage — confirm EA compliance; budget up to £20k if replacement needed",
@@ -6101,7 +6506,7 @@
   },
   "90443352": {
     "ref": "90443352",
-    "overall_pct": 65,
+    "overall_pct": 72,
     "scores": [
       {
         "cat": "Annexe",
@@ -6244,10 +6649,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (4148/yr est.)",
+        "note": "Very high (3986/yr est.)",
         "resolved": true
       },
       {
@@ -6286,7 +6705,7 @@
   },
   "apex27_885144": {
     "ref": "apex27_885144",
-    "overall_pct": 61,
+    "overall_pct": 71,
     "scores": [
       {
         "cat": "Annexe",
@@ -6415,10 +6834,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (448/yr est.)",
+        "score": 1,
+        "note": "High (360/yr est.)",
         "resolved": true
       },
       {
@@ -6431,16 +6864,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 12)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -6724,7 +7157,7 @@
   },
   "174286715": {
     "ref": "174286715",
-    "overall_pct": 59,
+    "overall_pct": 64,
     "scores": [
       {
         "cat": "Annexe",
@@ -6872,6 +7305,20 @@
         "score": 2,
         "note": "Solar ~£7,000 + ASHP net ~£4,500 = ~£11,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
@@ -7057,7 +7504,7 @@
   },
   "91019079": {
     "ref": "91019079",
-    "overall_pct": 33,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Energy",
@@ -7086,9 +7533,25 @@
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
       }
     ],
-    "questions": [],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
+    ],
     "red_flags": [
       "Rejected — 3-storey townhouse, no parking, city centre"
     ]
@@ -7449,7 +7912,7 @@
   },
   "91892733": {
     "ref": "91892733",
-    "overall_pct": 46,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -7592,10 +8055,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (2440/yr est.)",
+        "note": "Very high (2482/yr est.)",
         "resolved": true
       },
       {
@@ -7608,16 +8085,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 16)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "2 GP/health centres within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -7626,12 +8103,13 @@
       "Is the shower in the annexe level/walk-in or does it have a step?",
       "Does the annexe have planning permission and building control approval?",
       "What are the broadband speeds at BH10 7AY?",
-      "Is there an onward chain?"
+      "Is there an onward chain?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "145880918": {
     "ref": "145880918",
-    "overall_pct": 54,
+    "overall_pct": 67,
     "scores": [
       {
         "cat": "Annexe",
@@ -7774,10 +8252,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Ground-floor bath (WC presumed) — confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (1044/yr est.)",
+        "note": "Very high (1058/yr est.)",
         "resolved": true
       },
       {
@@ -7813,7 +8305,7 @@
   },
   "94952355": {
     "ref": "94952355",
-    "overall_pct": 62,
+    "overall_pct": 70,
     "scores": [
       {
         "cat": "Annexe",
@@ -7956,10 +8448,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "Reception layout not stated — a 5-bed house normally has a second room; confirm",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (7430/yr est.)",
+        "note": "Very high (7502/yr est.)",
         "resolved": true
       },
       {
@@ -7989,12 +8495,13 @@
       "Does it have planning permission and building control approval?",
       "Is the shower in the garage conversion level/walk-in?",
       "What is the broadband speed at BH2?",
-      "Is there an onward chain?"
+      "Is there an onward chain?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "95593278": {
     "ref": "95593278",
-    "overall_pct": 62,
+    "overall_pct": 55,
     "scores": [
       {
         "cat": "Annexe",
@@ -8137,10 +8644,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "Reception layout not stated — a 5-bed house normally has a second room; confirm",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (6198/yr est.)",
+        "note": "Very high (6312/yr est.)",
         "resolved": true
       },
       {
@@ -8170,12 +8691,14 @@
       "What is the structural condition (ex-rental)?",
       "What are the broadband speeds at BH3?",
       "What is the drainage type?",
-      "What is the chain situation?"
+      "What is the chain situation?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "95880693": {
     "ref": "95880693",
-    "overall_pct": 46,
+    "overall_pct": 58,
     "scores": [
       {
         "cat": "Annexe",
@@ -8318,10 +8841,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Single-storey — toilet on the ground floor (presumed; confirm)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (2148/yr est.)",
+        "note": "Very high (2124/yr est.)",
         "resolved": true
       },
       {
@@ -8352,11 +8889,12 @@
       "Is the shower in the main house level/walk-in?",
       "What are the broadband speeds at BH14?",
       "What is the drainage type?",
-      "Is there an onward chain?"
+      "Is there an onward chain?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "89401392": {
-    "overall_pct": 70,
+    "overall_pct": 75,
     "scores": [
       {
         "cat": "Annexe",
@@ -8467,10 +9005,24 @@
         "note": "Multiple rooms — playroom likely"
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
-        "note": "Low (0/yr est.)",
+        "note": "Low (58/yr est.)",
         "resolved": true
       },
       {
@@ -8484,15 +9036,15 @@
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
         "score": 1,
-        "note": "Limited amenities — rural/suburban (weighted score 3)",
-        "resolved": true
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "red_flags": [
@@ -8507,7 +9059,7 @@
     ]
   },
   "91146600": {
-    "overall_pct": 56,
+    "overall_pct": 68,
     "scores": [
       {
         "cat": "Annexe",
@@ -8618,10 +9170,24 @@
         "note": "Multiple rooms — playroom likely"
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
-        "note": "Very high (676/yr est.)",
+        "note": "Very high (672/yr est.)",
         "resolved": true
       },
       {
@@ -8655,12 +9221,13 @@
       "Would the ground floor rooms be suitable as a self-contained annexe — what works and planning would be needed?",
       "What broadband speeds are available (BH16 5BX)?",
       "Is the garage integral or detached — could it contribute to annexe conversion?",
-      "Is there any reason for the recent price reduction?"
+      "Is there any reason for the recent price reduction?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "170609783": {
     "ref": "170609783",
-    "overall_pct": 40,
+    "overall_pct": 42,
     "scores": [
       {
         "cat": "Annexe",
@@ -8775,34 +9342,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 2,
-        "note": "Moderate (186/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 9/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -8829,6 +9368,48 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£7,500 = ~£17,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 2,
+        "note": "Moderate (186/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 9/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -8840,7 +9421,8 @@
       "Is there an onward chain on the vendor's side?",
       "What work does the property need — has the vendor had any surveys or obtained quotes?",
       "What are the dimensions and condition of the barn and kennel structure? Has any planning enquiry been made for conversion?",
-      "We would like to arrange a viewing — what dates are available?"
+      "We would like to arrange a viewing — what dates are available?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "EPC F — significant insulation and heating upgrade required; budget accordingly",
@@ -8853,7 +9435,7 @@
   },
   "94290375": {
     "ref": "94290375",
-    "overall_pct": 65,
+    "overall_pct": 62,
     "scores": [
       {
         "cat": "Annexe",
@@ -8968,34 +9550,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (458/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 5/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 14)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 1,
@@ -9022,6 +9576,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (518/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 14)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9032,7 +9628,8 @@
       "Is Crewkerne town centre a conservation area — and if so, are there any restrictions on solar panels at this address?",
       "Is there an onward chain?",
       "What is the flood risk designation for TA18 8BG?",
-      "What work has been done since it ceased operating as a care home — have institutional fittings been removed?"
+      "What work has been done since it ceased operating as a care home — have institutional fittings been removed?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Former registered care home (Autism Unlimited) — may have institutional layout, fittings, or planning history to resolve",
@@ -9042,7 +9639,7 @@
   },
   "88684395": {
     "ref": "88684395",
-    "overall_pct": 36,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
@@ -9157,34 +9754,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (482/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 6/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 13)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "2 GP/health centres within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -9211,6 +9780,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (574/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 6/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 13)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9236,7 +9847,7 @@
   },
   "89492775": {
     "ref": "89492775",
-    "overall_pct": 44,
+    "overall_pct": 61,
     "scores": [
       {
         "cat": "Annexe",
@@ -9351,34 +9962,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (680/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 0,
-        "note": "IMD decile 2/10 — most deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 3,
-        "note": "5 GP/health centres within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 1,
@@ -9405,6 +9988,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (806/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 0,
+        "note": "IMD decile 2/10 — most deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 3,
+        "note": "5 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9429,7 +10054,7 @@
   },
   "172306556": {
     "ref": "172306556",
-    "overall_pct": 52,
+    "overall_pct": 66,
     "scores": [
       {
         "cat": "Annexe",
@@ -9530,34 +10155,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (0/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 1,
-        "note": "IMD decile 3/10 — below average",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "2 GP/health centres within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -9584,6 +10181,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (0/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 3/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9601,7 +10240,7 @@
   },
   "174376790": {
     "ref": "174376790",
-    "overall_pct": 21,
+    "overall_pct": 39,
     "scores": [
       {
         "cat": "Annexe",
@@ -9702,34 +10341,6 @@
         "resolved": false
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (630/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 0,
-        "note": "IMD decile 1/10 — most deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -9756,6 +10367,48 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (630/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 0,
+        "note": "IMD decile 1/10 — most deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -9874,34 +10527,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (0/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 1,
-        "note": "IMD decile 3/10 — below average",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -9928,6 +10553,48 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (0/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 3/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -9935,7 +10602,8 @@
       "Has the annexe section been used as a separate dwelling? Any planning approval?",
       "Is the annexe bathroom a walk-in shower or bath?",
       "Confirm chain situation",
-      "Is property within Exmoor National Park boundary (affects PD rights)?"
+      "Is property within Exmoor National Park boundary (affects PD rights)?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Needs refurbishment throughout — budget carefully alongside annexe conversion costs",
@@ -9946,7 +10614,7 @@
   },
   "94600977": {
     "ref": "94600977",
-    "overall_pct": 39,
+    "overall_pct": 55,
     "scores": [
       {
         "cat": "Annexe",
@@ -10075,6 +10743,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
@@ -10091,16 +10773,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 7)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -10120,7 +10802,7 @@
   },
   "89696274": {
     "ref": "89696274",
-    "overall_pct": 38,
+    "overall_pct": 55,
     "scores": [
       {
         "cat": "Annexe",
@@ -10221,34 +10903,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (974/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 6/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 11)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 3,
-        "note": "4 GP/health centres within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -10275,6 +10929,48 @@
         "score": 3,
         "note": "Solar ~£0 + ASHP net ~£5,000 = ~£5,000 — excellent position",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1242/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 6/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 11)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 3,
+        "note": "4 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -10292,7 +10988,7 @@
   },
   "166782104": {
     "ref": "166782104",
-    "overall_pct": 41,
+    "overall_pct": 55,
     "scores": [
       {
         "cat": "Annexe",
@@ -10393,34 +11089,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (0/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 9/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "2 GP/health centres within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 1,
@@ -10447,13 +11115,56 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (2/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 9/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
       "Confirm drainage type",
       "Confirm broadband speed for DT9 5AQ",
       "Why has price been reduced? Any issues?",
-      "Could the detached garage be converted to annexe (planning)?"
+      "Could the detached garage be converted to annexe (planning)?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ],
     "red_flags": [
       "OVER BUDGET — £465k guide is £15k above ceiling",
@@ -10464,7 +11175,7 @@
   },
   "94640706": {
     "ref": "94640706",
-    "overall_pct": 62,
+    "overall_pct": 71,
     "scores": [
       {
         "cat": "Annexe",
@@ -10565,34 +11276,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (0/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 1,
-        "note": "IMD decile 4/10 — below average",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -10619,6 +11302,48 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (0/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -10637,7 +11362,7 @@
   },
   "93311922": {
     "ref": "93311922",
-    "overall_pct": 39,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
@@ -10738,34 +11463,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 1,
-        "note": "High (338/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 7/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -10792,6 +11489,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (426/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -10809,7 +11548,7 @@
   },
   "95361171": {
     "ref": "95361171",
-    "overall_pct": 45,
+    "overall_pct": 64,
     "scores": [
       {
         "cat": "Annexe",
@@ -10910,34 +11649,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (10/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 5/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 1)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -10964,6 +11675,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (10/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -10985,7 +11738,7 @@
   },
   "92231514": {
     "ref": "92231514",
-    "overall_pct": 38,
+    "overall_pct": 54,
     "scores": [
       {
         "cat": "Annexe",
@@ -11086,34 +11839,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (62/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 5/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -11140,6 +11865,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (74/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -11160,7 +11927,7 @@
   },
   "172217144": {
     "ref": "172217144",
-    "overall_pct": 33,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Annexe",
@@ -11261,34 +12028,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (6/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 5/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 0)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -11315,13 +12054,56 @@
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£6,500 = ~£16,500 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (6/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
       "When is superfast broadband planned for EX16 9PF? Check Openreach/DCMS plans.",
       "Clarify shared private drainage — who maintains it, who is liable for repairs?",
       "Confirm flood risk for EX16 9PF via EA map",
-      "Is garage/workshop large enough for annexe conversion?"
+      "Is garage/workshop large enough for annexe conversion?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ],
     "red_flags": [
       "Standard broadband only — NOT superfast; major issue for home working/schooling",
@@ -11334,7 +12116,7 @@
   },
   "171625592": {
     "ref": "171625592",
-    "overall_pct": 65,
+    "overall_pct": 72,
     "scores": [
       {
         "cat": "Annexe",
@@ -11435,34 +12217,6 @@
         "resolved": true
       },
       {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (952/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 10/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 17)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
-      },
-      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 1,
@@ -11489,6 +12243,48 @@
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (952/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 10/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -11496,7 +12292,8 @@
       "Confirm broadband speed for CF62 6LS",
       "Check EA flood risk for Barry coastal area",
       "Can garage (3.58x4.9m) be converted to annexe? Planning prospects?",
-      "EPC rating?"
+      "EPC rating?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ],
     "red_flags": [
       "No annexe — no path to self-contained accommodation for mum without significant extension/conversion",
@@ -11509,7 +12306,7 @@
   },
   "95558772": {
     "ref": "95558772",
-    "overall_pct": 38,
+    "overall_pct": 46,
     "scores": [
       {
         "cat": "Energy",
@@ -11540,10 +12337,24 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
-        "note": "Low (44/yr est.)",
+        "note": "Low (74/yr est.)",
         "resolved": true
       },
       {
@@ -11567,11 +12378,14 @@
         "note": "No GP/health centres found within 3km",
         "resolved": true
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "92834193": {
     "ref": "92834193",
-    "overall_pct": 45,
+    "overall_pct": 50,
     "scores": [
       {
         "cat": "Energy",
@@ -11599,34 +12413,6 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (16/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 1,
-        "note": "IMD decile 4/10 — below average",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 1)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
         "resolved": true
       },
       {
@@ -11726,12 +12512,57 @@
         "score": 2,
         "note": "Not assessed",
         "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (20/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "173937674": {
     "ref": "173937674",
-    "overall_pct": 29,
+    "overall_pct": 44,
     "scores": [
       {
         "cat": "Energy",
@@ -11759,34 +12590,6 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£6,500 = ~£15,500 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 3,
-        "note": "Low (4/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 5/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 1)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 0,
-        "note": "No GP/health centres found within 3km",
         "resolved": true
       },
       {
@@ -11886,12 +12689,57 @@
         "score": 1,
         "note": "Not assessed",
         "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "Reception layout not stated — a 5-bed house normally has a second room; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 3,
+        "note": "Low (4/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
+    ],
+    "questions": [
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ]
   },
   "90403557": {
     "ref": "90403557",
-    "overall_pct": 47,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Energy",
@@ -11919,34 +12767,6 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£4,500 = ~£13,500 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (1090/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 1,
-        "note": "IMD decile 4/10 — below average",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "1 GP/health centre within 3km",
         "resolved": true
       },
       {
@@ -12046,12 +12866,57 @@
         "score": 1,
         "note": "Not assessed",
         "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1282/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 4/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "166698845": {
     "ref": "166698845",
-    "overall_pct": 71,
+    "overall_pct": 62,
     "scores": [
       {
         "cat": "Energy",
@@ -12079,34 +12944,6 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£9,000 + ASHP net ~£5,000 = ~£14,000 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (926/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 3,
-        "note": "IMD decile 10/10 — least deprived areas",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 10)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "2 GP/health centres within 3km",
         "resolved": true
       },
       {
@@ -12157,12 +12994,57 @@
         "score": 3,
         "note": "No onward chain (agent, 11 Dec)",
         "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1142/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 3,
+        "note": "IMD decile 10/10 — least deprived areas",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "90124704": {
     "ref": "90124704",
-    "overall_pct": 52,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Energy",
@@ -12190,34 +13072,6 @@
         "label": "Net upgrade cost (solar + heat pump)",
         "score": 1,
         "note": "Solar ~£8,000 + ASHP net ~£5,000 = ~£13,000 combined",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Crime rate",
-        "score": 0,
-        "note": "Very high (5058/yr est.)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Deprivation index",
-        "score": 2,
-        "note": "IMD decile 7/10 — average area",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 21)",
-        "resolved": true
-      },
-      {
-        "cat": "Neighbourhood",
-        "label": "GP / healthcare access (3km)",
-        "score": 3,
-        "note": "6 GP/health centres within 3km",
         "resolved": true
       },
       {
@@ -12317,12 +13171,57 @@
         "score": 2,
         "note": "5 beds; layout from two flats — check reception space",
         "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (6376/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "95157612": {
     "ref": "95157612",
-    "overall_pct": 42,
+    "overall_pct": 49,
     "scores": [
       {
         "cat": "Energy",
@@ -12353,6 +13252,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -12380,11 +13293,14 @@
         "note": "1 GP/health centre within 3km",
         "resolved": true
       }
+    ],
+    "questions": [
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ]
   },
   "94082046": {
     "ref": "94082046",
-    "overall_pct": 53,
+    "overall_pct": 71,
     "scores": [
       {
         "cat": "Annexe",
@@ -12513,6 +13429,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -12529,16 +13459,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 17)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -12556,7 +13486,7 @@
   },
   "89760711": {
     "ref": "89760711",
-    "overall_pct": 33,
+    "overall_pct": 46,
     "scores": [
       {
         "cat": "Annexe",
@@ -12685,6 +13615,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "A second living space appears to exist — confirm it is separate from the bedrooms",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 2,
@@ -12701,16 +13645,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 6)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -12718,7 +13662,8 @@
       "EPC rating, heating fuel, drainage type?",
       "Will vendor accept below £475k?",
       "Confirm broadband for SA18 2TL",
-      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)"
+      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
     ],
     "red_flags": [
       "At the very top of budget — no headroom",
@@ -12728,7 +13673,7 @@
   },
   "172469471": {
     "ref": "172469471",
-    "overall_pct": 45,
+    "overall_pct": 63,
     "scores": [
       {
         "cat": "Annexe",
@@ -12857,6 +13802,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Single-storey — toilet on the ground floor (presumed; confirm)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -12873,16 +13832,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 0,
-        "note": "Very limited amenities — rural (weighted score 1)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "1 GP/health centre within 3km",
-        "resolved": true
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -12900,7 +13859,7 @@
   },
   "92086398": {
     "ref": "92086398",
-    "overall_pct": 50,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -13029,6 +13988,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -13045,16 +14018,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 17)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 3,
-        "note": "4 GP/health centres within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -13072,7 +14045,7 @@
   },
   "94729737": {
     "ref": "94729737",
-    "overall_pct": 44,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -13201,6 +14174,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -13244,7 +14231,7 @@
   },
   "92528316": {
     "ref": "92528316",
-    "overall_pct": 41,
+    "overall_pct": 49,
     "scores": [
       {
         "cat": "Annexe",
@@ -13373,6 +14360,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 2,
@@ -13406,7 +14407,8 @@
       "Heating system and age?",
       "Broadband — listing says unknown, check Ofcom",
       "How many floors / any steps to the garden?",
-      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)"
+      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "END-TERRACE — the only non-detached property in this batch; shared wall",
@@ -13416,7 +14418,7 @@
   },
   "92461308": {
     "ref": "92461308",
-    "overall_pct": 53,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -13545,6 +14547,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "Downstairs toilet not stated — ASK the agent (must-have)",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
@@ -13577,7 +14593,8 @@
       "Confirm mains gas and drainage",
       "Is there any scope to accept below £450k?",
       "Confirm broadband for SA4 9DR",
-      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)"
+      "Order a Coal Authority mining search — South Wales mining legacy (check for entrances, shafts, hazard call-outs)",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "Three floors — four of the bedrooms are on the top floor; stairs for mum",
@@ -13587,7 +14604,7 @@
   },
   "93437145": {
     "ref": "93437145",
-    "overall_pct": 64,
+    "overall_pct": 78,
     "scores": [
       {
         "cat": "Annexe",
@@ -13716,6 +14733,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -13763,7 +14794,7 @@
   },
   "92724852": {
     "ref": "92724852",
-    "overall_pct": 62,
+    "overall_pct": 78,
     "scores": [
       {
         "cat": "Annexe",
@@ -13892,6 +14923,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 1,
@@ -13908,8 +14953,8 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 2,
-        "note": "Reasonable amenities nearby (weighted score 11)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 12)",
         "resolved": true
       },
       {
@@ -13939,7 +14984,7 @@
   },
   "95726256": {
     "ref": "95726256",
-    "overall_pct": 47,
+    "overall_pct": 63,
     "scores": [
       {
         "cat": "Annexe",
@@ -14068,6 +15113,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 3,
@@ -14118,7 +15177,7 @@
   },
   "92673819": {
     "ref": "92673819",
-    "overall_pct": 62,
+    "overall_pct": 71,
     "scores": [
       {
         "cat": "Annexe",
@@ -14247,6 +15306,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe living space (or a main-house reception) can serve as Mum's smoking room — check smoke separation",
+        "resolved": false
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -14294,7 +15367,7 @@
   },
   "91829835": {
     "ref": "91829835",
-    "overall_pct": 55,
+    "overall_pct": 66,
     "scores": [
       {
         "cat": "Annexe",
@@ -14423,6 +15496,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC/cloakroom/ground-floor shower room indicated in listing text",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two or more living/reception spaces indicated — one can be designated for smoking",
+        "resolved": true
+      },
+      {
         "cat": "Neighbourhood",
         "label": "Crime rate",
         "score": 0,
@@ -14439,16 +15526,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 3,
-        "note": "Good local amenities (weighted score 16)",
-        "resolved": true
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 2,
-        "note": "3 GP/health centres within 3km",
-        "resolved": true
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
       }
     ],
     "questions": [
@@ -14470,7 +15557,7 @@
   },
   "168742082": {
     "ref": "168742082",
-    "overall_pct": 33,
+    "overall_pct": 51,
     "scores": [
       {
         "cat": "Annexe",
@@ -14571,6 +15658,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two receptions + large utility + integral garage",
+        "resolved": true
+      },
+      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -14642,7 +15743,7 @@
   },
   "92608863": {
     "ref": "92608863",
-    "overall_pct": 42,
+    "overall_pct": 59,
     "scores": [
       {
         "cat": "Annexe",
@@ -14743,6 +15844,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Cloakroom (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Lounge + open-plan family room",
+        "resolved": true
+      },
+      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -14814,7 +15929,7 @@
   },
   "165393242": {
     "ref": "165393242",
-    "overall_pct": 39,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Annexe",
@@ -14915,6 +16030,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 1,
+        "note": "All bedrooms upstairs; downstairs toilet not stated — utility/porch may have one — ask",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Living room + large kitchen/dining + conservatory",
+        "resolved": true
+      },
+      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -14976,7 +16105,8 @@
       "Could a ground-floor room (e.g. conservatory/utility) become a bedroom + shower?",
       "EPC E: any recent improvements or cost estimates? Council tax band D or E?",
       "Why reduced 16 Sep 2026? Room below £400k?",
-      "Flooding history? Broadband speed?"
+      "Flooding history? Broadband speed?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
     ],
     "red_flags": [
       "3-storey layout with all bedrooms upstairs — stairs for mum",
@@ -14986,7 +16116,7 @@
   },
   "93331203": {
     "ref": "93331203",
-    "overall_pct": 42,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -15087,6 +16217,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Ground-floor shower room (WC presumed) — confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Three reception rooms + garden office/games outbuilding",
+        "resolved": true
+      },
+      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -15124,9 +16268,9 @@
       {
         "cat": "Neighbourhood",
         "label": "Deprivation index",
-        "score": 1,
-        "note": "Could not fetch deprivation data",
-        "resolved": false
+        "score": 2,
+        "note": "IMD decile 6/10 — average area",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
@@ -15157,7 +16301,7 @@
   },
   "93258531": {
     "ref": "93258531",
-    "overall_pct": 56,
+    "overall_pct": 67,
     "scores": [
       {
         "cat": "Annexe",
@@ -15258,6 +16402,20 @@
         "resolved": true
       },
       {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Bungalow with bathrooms/en-suites on the one floor",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Annexe lounge with French doors + main house rooms",
+        "resolved": true
+      },
+      {
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
@@ -15295,9 +16453,9 @@
       {
         "cat": "Neighbourhood",
         "label": "Deprivation index",
-        "score": 1,
-        "note": "Could not fetch deprivation data",
-        "resolved": false
+        "score": 3,
+        "note": "IMD decile 8/10 — least deprived areas",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
@@ -15324,6 +16482,932 @@
     "red_flags": [
       "Offers over £475k = at the very top of budget",
       "EPC, heating, chain unstated; annexe smoke separation unknown (mum smokes)"
+    ]
+  },
+  "94186755": {
+    "ref": "94186755",
+    "overall_pct": 60,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Ground-floor 'Bedroom Three / Office' (chalet)",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 2,
+        "note": "Ground-floor bathroom has a step-in shower cubicle — not a level wet room",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Wall-mounted boiler + radiators; fuel not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Worthing — mains drainage likely",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — check EA map for BN13",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "Lounge + open-plan dining; no dedicated playroom",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Push-button WC in ground-floor bathroom + first-floor cloakroom (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Two receptions (lounge + dining) — one can be the smoking room",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 2,
+        "note": "EPC D — average — adequate for heat pump",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (2368/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      }
+    ],
+    "questions": [
+      "Any chain? Heating fuel and boiler age?",
+      "Ground-floor bathroom: could the shower be made level-access? Door widths?",
+      "Chalet roof/dormer works: building regs certificates?",
+      "Is the price flexible (guide £450k)?"
+    ],
+    "red_flags": [
+      "No annexe",
+      "Chalet: first-floor bedrooms reached by stairs",
+      "Fuel, chain, flood unstated; Sussex is far from the other clusters"
+    ]
+  },
+  "94190244": {
+    "ref": "94190244",
+    "overall_pct": 52,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe; double garage",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "No ground-floor bedroom — downstairs WC only",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "No ground-floor shower",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Lancing — mains drainage likely",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — Lancing is low-lying near the Adur; check EA map",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "Chain free (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 0,
+        "note": "£5k under £480k budget — no headroom",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Lounge/dining 29ft + separate dining room + double garage",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs WC (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Lounge/dining 29ft + separate dining room",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC UNKNOWN — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1726/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 3/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      }
+    ],
+    "questions": [
+      "Heating fuel, boiler age, EPC?",
+      "Could the dining room become a ground-floor bedroom with a shower room? Is there space for a wet room?",
+      "Why reduced 3 Nov? Room below £475k?",
+      "Flood history (Adur valley)?"
+    ],
+    "red_flags": [
+      "No ground-floor bedroom or shower",
+      "At the very top of budget",
+      "EPC and heating not stated"
+    ]
+  },
+  "94722246": {
+    "ref": "94722246",
+    "overall_pct": 58,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 3,
+        "note": "Annexe has a separate entrance (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 2,
+        "note": "Annexe shower room — level access not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "Annexe described as bedroom + shower room only — no kitchen",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 1,
+        "note": "Not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Ground-floor bedroom four + bathroom, plus annexe bedroom",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 2,
+        "note": "Ground-floor bathroom and annexe shower room — type not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Peacehaven — mains drainage likely; check (some coastal areas septic)",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — coastal cliff-top; check landslip/erosion",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Living room, kitchen/dining, playroom/study, laundry room",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 2,
+        "note": "Ground-floor bathroom (WC presumed) — confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Playroom/study reception + living room + kitchen/dining",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Solar viability — detached/suitable roof assumed; confirm at survey",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC UNKNOWN — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1272/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "IMD decile 3/10 — below average",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      }
+    ],
+    "questions": [
+      "Does the annexe have a kitchenette or could it take one? Is it attached to the house (smoke separation)?",
+      "Heating fuel, boiler age, EPC?",
+      "Annexe planning/building regs?",
+      "Any chain? Drainage mains? Cliff erosion/subsidence history?",
+      "Is there a downstairs toilet (WC/cloakroom)? Where is it, and could a ground-floor shower be added?"
+    ],
+    "red_flags": [
+      "Annexe has no kitchen",
+      "Coastal Peacehaven — check cliff erosion/landslip",
+      "Heating, EPC, chain unstated"
+    ]
+  },
+  "171155804": {
+    "ref": "171155804",
+    "overall_pct": 60,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe; extended house",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "All five bedrooms upstairs",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 3,
+        "note": "Ground-floor wet room with WC, shower and sink confirmed",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Boiler in the wet room + gas hob; main heating not specified (gas likely)",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Seaford — mains drainage likely",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — check EA map for BN25",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 3,
+        "note": "Chain free (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 0,
+        "note": "£5k under budget",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Lounge, family room, kitchen/diner with conservatory",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Ground-floor wet room with WC (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Lounge, family room, conservatory off kitchen/diner",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Solar viability — detached/suitable roof assumed; confirm at survey",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC UNKNOWN — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (952/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 7/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 3,
+        "note": "Good local amenities (weighted score 13)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "EPC, heating fuel, boiler age? (boiler in the wet room)",
+      "Could the family room become a ground-floor bedroom beside the wet room?",
+      "Is it semi-detached or detached (listing inconsistent)?",
+      "Why reduced 23 Nov? Room below £475k?"
+    ],
+    "red_flags": [
+      "No ground-floor bedroom",
+      "At top of budget",
+      "Listing inconsistent: semi vs 'extended detached'"
+    ]
+  },
+  "91948023": {
+    "ref": "91948023",
+    "overall_pct": 57,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe; bungalow with six bedrooms (rooms could be reconfigured)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 3,
+        "note": "Single-storey: all six bedrooms on the ground floor",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 3,
+        "note": "Wet room listed in the room schedule",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Urban Peacehaven — mains drainage likely; check",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 2,
+        "note": "Flood risk not stated — coastal; check erosion/landslip",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget at offers over £450k",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 2,
+        "note": "One large lounge/diner; a spare bedroom could be a second living room",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Separate WC listed in the room schedule (bungalow)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 2,
+        "note": "One lounge/diner; spare bedroom could become a second room",
+        "resolved": false
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 1,
+        "note": "EPC UNKNOWN — rating uncertain; check register",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£8,000 + ASHP net ~£4,500 = ~£12,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (1148/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 2,
+        "note": "IMD decile 5/10 — average area",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      }
+    ],
+    "questions": [
+      "Heating fuel, boiler age, EPC?",
+      "Any chain? Why reduced 7 Sep?",
+      "Can internal walls be reconfigured to create a second sitting room?",
+      "Drainage and any cliff erosion/subsidence?",
+      "Besides the bedrooms, is there a separate room (second reception, conservatory, outbuilding) where a smoker could smoke indoors?"
+    ],
+    "red_flags": [
+      "One reception room",
+      "EPC, heating, chain unstated"
     ]
   }
 }

@@ -13,6 +13,8 @@ Options:
 
 import csv, re, io, json, sys, urllib.request, zipfile
 from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from priorities import wpct, req_penalty
 
 DRY_RUN = "--dry-run" in sys.argv
 FORCE   = "--force"   in sys.argv
@@ -298,8 +300,7 @@ def main():
             })
 
         mx = len(sc["scores"]) * 3
-        sc["overall_pct"] = round(
-            sum(s["score"] for s in sc["scores"]) / mx * 100) if mx else 0
+        sc["overall_pct"] = wpct(sc["scores"]) if mx else 0
         sc_all[ref] = sc
 
         if score != old_score:
@@ -309,6 +310,7 @@ def main():
     scored = sorted(
         [(sc_all.get(p["ref"], {}).get("overall_pct", 0)
           + PENALTIES.get(p.get("caveat"), 0)
+          + req_penalty(sc_all.get(p["ref"], {}).get("scores", []))
           + CHAIN_BONUS.get(chain_status.get(p["ref"], "unknown"), 0),
           p["ref"]) for p in props],
         reverse=True

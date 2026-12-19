@@ -1292,6 +1292,7 @@ async function init() {
     return;
   }
   await loadNotes();
+  { const rv = await loadRemoteVotes(); if (rv) votes = rv; }
   // Restore scorecard overrides into notes if present
   if (!notes.scorecardOverrides) notes.scorecardOverrides = {};
 
@@ -2166,6 +2167,16 @@ function resetToFit() {
   if (btn) setSort(btn);
 }
 
+// ── PRIORITY WEIGHTS (keep in sync with scripts/priorities.py) ────────────────
+const PRI = {annexe:0.35, wc:3, smoking:2, noWcPenalty:-25};
+function itemWeight(s){ return s.label==='Downstairs toilet'?PRI.wc : s.label==='Indoor smoking space'?PRI.smoking : (s.cat==='Annexe'||s.cat==='Smoke separation')?PRI.annexe : 1; }
+function weightedPct(scores, eff){   // eff: optional array of effective (override-applied) scores
+  let num=0, den=0;
+  scores.forEach((s,i)=>{ const w=itemWeight(s); num+=w*(eff?eff[i]:s.score); den+=w*3; });
+  return den? (num/den*100) : 0;
+}
+function reqPenalty(scores, eff){ return scores.some((s,i)=>s.label==='Downstairs toilet' && (eff?eff[i]:s.score)===0) ? PRI.noWcPenalty : 0; }
+
 function getFitScore(p) {
   const sc = scorecards[p.ref];
   if (!sc) return 0;
@@ -2178,7 +2189,7 @@ function getFitScore(p) {
     const k=cat+'__'+idx;
     return overrides[k]!==undefined?overrides[k]:s.score;
   });
-  const raw=Math.round(eff.reduce((a,b)=>a+b,0)/(sc.scores.length*3)*100);
+  const raw=Math.round(weightedPct(sc.scores,eff))+reqPenalty(sc.scores,eff);
   // Apply caveat penalties (same as rerank logic)
   const penalties={flood:-15,'flood-check':-8,ferry:-20,prc:-12,logistics:-10,duplicate:-50,bungalow:-5};
   return raw+(penalties[p.caveat]||0);
@@ -3179,14 +3190,36 @@ function promptVoterName() {
   return name;
 }
 
-async function pushVotesFile(message) {
-  const token = getToken();
-  if (!token) {
-    localStorage.setItem('house_votes', JSON.stringify(votes));
-    return;
-  }
-  localStorage.setItem('house_votes', JSON.stringify(votes));
+function mergeVotes(remote, local, me) {
+  // Remote is the base (other people's votes); this voter's entries come from local memory.
+  const out = {};
+  new Set([...Object.keys(remote||{}), ...Object.keys(local||{})]).forEach(ref => {
+    const theirs = ((remote||{})[ref]||[]).filter(v => v.voter !== me);
+    const mine = ((local||{})[ref]||[]).filter(v => v.voter === me);
+    const all = [...theirs, ...mine];
+    if (all.length) out[ref] = all;
+  });
+  return out;
+}
+
+async function loadRemoteVotes() {
+  if (!getToken()) return null;
   try {
+    const r = await ghGet('data/votes.json');
+    if (!r.ok) return null;
+    const d = await r.json();
+    return JSON.parse(new TextDecoder('utf-8').decode(Uint8Array.from(atob(d.content),c=>c.charCodeAt(0))));
+  } catch(e) { return null; }
+}
+
+async function pushVotesFile(message) {
+  localStorage.setItem('house_votes', JSON.stringify(votes));
+  if (!getToken()) return;
+  try {
+    const me = localStorage.getItem('voter_name') || 'Anonymous';
+    const remote = await loadRemoteVotes();
+    if (remote) votes = mergeVotes(remote, votes, me);   // never overwrite other people's votes
+    localStorage.setItem('house_votes', JSON.stringify(votes));
     const content = btoa(unescape(encodeURIComponent(JSON.stringify(votes, null, 2))));
     await ghPut('data/votes.json', content, message);
     showToast('✓ Vote saved', 'success');
@@ -3827,11 +3860,13 @@ async function loadNotes() {
   if(token) {
     try {
       const r=await ghGet(NOTES_PATH);
-      if(r.ok){const d=await r.json();notes=JSON.parse(new TextDecoder('utf-8').decode(Uint8Array.from(atob(d.content),c=>c.charCodeAt(0))));githubOk=true;checkUnsavedChanges();return;}
-    } catch(e){}
+      if(r.ok){const d=await r.json();notes=JSON.parse(new TextDecoder('utf-8').decode(Uint8Array.from(atob(d.content),c=>c.charCodeAt(0))));githubOk=true;}
+      else { showToast('⚠ GitHub token problem — '+(await ghErrorDetail(r))+'. Changes will NOT be saved.', 'error'); }
+    } catch(e){ showToast('⚠ Could not reach GitHub: '+e.message, 'error'); }
   }
   const local=localStorage.getItem('house_notes');
-  if(local){try{notes=JSON.parse(local);localOk=true;}catch(e){}}
+  if(!githubOk && local){try{notes=JSON.parse(local);localOk=true;}catch(e){}}
+  if (!githubOk && staticOk && !localOk) notes = JSON.parse(JSON.stringify(staticNotesSnapshot));
   if (!staticOk && !githubOk && !localOk) showToast('⚠ Could not load latest data', 'error');
   // Ensure all expected keys exist to avoid undefined errors
   ['agentStatus','agentStatusDate','agentEmail','agentPhone','chainStatus',
@@ -3904,24 +3939,42 @@ const getToken=()=>localStorage.getItem('gh_token');
 const ghHdrs=()=>({'Authorization':`Bearer ${getToken()}`,'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'});
 const ghGet=path=>fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`,{headers:ghHdrs()});
 
+async function ghErrorDetail(r){
+  let m=''; try{ m=(await r.json()).message||''; }catch(e){}
+  const hint = r.status===401 ? 'token invalid or expired'
+    : r.status===403 ? 'token lacks write permission (needs Contents: Read and write on the house repo)'
+    : r.status===404 ? 'token cannot see the repo (fine-grained tokens must select the "house" repository)'
+    : r.status===409||r.status===422 ? 'file changed on GitHub while saving' : '';
+  return `GitHub ${r.status}${hint?' — '+hint:''}${m?' ('+m+')':''}`;
+}
+
 async function ghPut(path,b64,message){
   syncState = 'pushing'; renderSyncState();
   try {
-    let sha=null;
-    const ex=await ghGet(path);
-    if(ex.ok){const d=await ex.json();sha=d.sha;}
-    const body={message,content:b64};
-    if(sha) body.sha=sha;
-    const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`,
-      {method:'PUT',headers:{...ghHdrs(),'Content-Type':'application/json'},body:JSON.stringify(body)});
-    if(!r.ok) throw new Error(`GitHub API ${r.status}: ${r.statusText}`);
+    let r, lastErr='';
+    for (let attempt=0; attempt<3; attempt++) {
+      let sha=null;
+      const ex=await ghGet(path);
+      if(ex.ok){const d=await ex.json();sha=d.sha;}
+      else if(ex.status!==404){ throw new Error(await ghErrorDetail(ex)); }
+      const body={message,content:b64};
+      if(sha) body.sha=sha;
+      r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`,
+        {method:'PUT',headers:{...ghHdrs(),'Content-Type':'application/json'},body:JSON.stringify(body)});
+      if(r.ok) break;
+      lastErr = await ghErrorDetail(r);
+      if(r.status!==409 && r.status!==422) throw new Error(lastErr);
+      await new Promise(res=>setTimeout(res,400*(attempt+1)));   // sha race — refetch and retry
+      r=null;
+    }
+    if(!r) throw new Error(lastErr);
     syncState = 'success'; lastFailedPush = null; renderSyncState();
     clearTimeout(syncSuccessTimer);
     syncSuccessTimer = setTimeout(()=>{ syncState='idle'; renderSyncState(); }, 3000);
     return r;
   } catch(e) {
     syncState = 'error'; lastFailedPush = {path,b64,message}; renderSyncState();
-    showToast('⚠ Save failed — changes stored locally', 'error');
+    showToast('⚠ Save failed: '+e.message, 'error');
     throw e;
   }
 }
@@ -3967,11 +4020,18 @@ async function pushNotesFile(message) {
 // ── TOKEN ─────────────────────────────────────────────────────────────────────
 function showTokenModal(){trackFocusTrigger();document.getElementById('token-modal').classList.add('show');}
 function hideTokenModal(){document.getElementById('token-modal').classList.remove('show');restoreFocusTrigger();}
-function saveToken(){
+async function saveToken(){
   const t=document.getElementById('token-input').value.trim();
   if(!t) return;
   localStorage.setItem('gh_token',t);
+  try {
+    const r=await fetch(`https://api.github.com/repos/${OWNER}/${REPO}`,{headers:ghHdrs()});
+    if(!r.ok){ localStorage.removeItem('gh_token'); showToast('⚠ Token rejected: '+(await ghErrorDetail(r)),'error'); return; }
+    const d=await r.json();
+    if(d.permissions && !d.permissions.push){ localStorage.removeItem('gh_token'); showToast('⚠ Token can read but not write — needs Contents: Read and write','error'); return; }
+  } catch(e){ showToast('⚠ Could not verify token: '+e.message,'error'); }
   updateTokenBtn(); hideTokenModal();
+  showToast('✓ Token verified — reloading','success'); setTimeout(()=>location.reload(),800);
 }
 function clearToken(){
   localStorage.removeItem('gh_token');
@@ -4153,7 +4213,7 @@ function renderScorecard(ref) {
     const key = cat+'__'+catIdx;
     return overrides[key] !== undefined ? overrides[key] : s.score;
   });
-  const effectivePct = Math.round(effectiveScores.reduce((a,b)=>a+b,0) / (sc.scores.length*3) * 100);
+  const effectivePct = Math.round(weightedPct(sc.scores, effectiveScores));
   const hasOverrides = Object.keys(overrides).length > 0;
 
   const flagsHtml = (sc.red_flags||[]).length ? `
@@ -4287,7 +4347,7 @@ function updateScorecard(ref, key, newScore, selectEl) {
     const k = cat+'__'+catIdx;
     return overrides[k]!==undefined?overrides[k]:s.score;
   });
-  const pct = Math.round(effectiveScores.reduce((a,b)=>a+b,0)/(sc.scores.length*3)*100);
+  const pct = Math.round(weightedPct(sc.scores, effectiveScores));
   const pctEl = document.getElementById('sc-pct-text-'+ref);
   if (pctEl) pctEl.textContent = pct+'% fit ✎ edited';
   // Push to notes
@@ -4310,7 +4370,7 @@ function rerank(ref) {
       const k = cat+'__'+idx;
       return overrides[k]!==undefined?overrides[k]:s.score;
     });
-    return eff.reduce((a,b)=>a+b,0) / (sc.scores.length*3) * 100;
+    return weightedPct(sc.scores, eff) + reqPenalty(sc.scores, eff);
   };
 
   // Sort by effective score descending
@@ -4975,7 +5035,7 @@ function autoUpdateScorecard(ref, qi, answer) {
   if (changed) {
     // Recalculate score
     const mx = sc.scores.length * 3;
-    sc.overall_pct = Math.round(sc.scores.reduce((t,s)=>t+s.score,0) / mx * 100);
+    sc.overall_pct = Math.round(weightedPct(sc.scores));
     // Re-sort the sidebar list
     applyFilters();
     showToast('📊 Scorecard updated from answer', 'success');

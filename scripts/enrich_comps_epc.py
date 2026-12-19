@@ -200,7 +200,7 @@ def main():
     print(f"Loading EPC data from {len(csv_paths)} file(s):")
     epc_index = load_epc_index(csv_paths)
 
-    with open(COMPS_PATH) as f:
+    with open(COMPS_PATH, encoding="utf-8") as f:
         data = json.load(f)
 
     total_comps   = 0
@@ -246,7 +246,7 @@ def main():
 
     print(f"\nDone: {total_enriched}/{total_comps} comps enriched across {total_props} properties")
 
-    with open(OUT_PATH, "w") as f:
+    with open(OUT_PATH, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2)
     print(f"Saved → {OUT_PATH}")
 
