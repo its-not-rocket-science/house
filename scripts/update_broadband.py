@@ -236,7 +236,7 @@ def main():
 
     chain_status = notes.get("chainStatus", {})
     PENALTIES = {"flood":-15,"flood-check":-8,"ferry":-20,"prc":-12,
-                 "logistics":-10,"duplicate":-50,"bungalow":-5,
+                 "logistics":0,"duplicate":-50,"bungalow":-5,
                  "knotweed":-10,"project":-15}
     CHAIN_BONUS = {"no_chain":10,"chain_breaker":8,"park_home":8,
                    "new_build":3,"chain":0,"unknown":0}

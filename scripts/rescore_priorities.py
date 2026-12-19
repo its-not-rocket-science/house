@@ -31,6 +31,7 @@ EXPLICIT = {
  "165393242":(1,"All bedrooms upstairs; downstairs toilet not stated — utility/porch may have one — ask",False, 3,"Living room + large kitchen/dining + conservatory",True),
  "93331203": (3,"Ground-floor shower room (WC presumed) — confirm",False, 3,"Three reception rooms + garden office/games outbuilding",True),
  "93258531": (3,"Bungalow with bathrooms/en-suites on the one floor",True, 3,"Annexe lounge with French doors + main house rooms",True),
+ "95640741": (3,"Downstairs toilet on the ground floor (listing)",True, 3,"Living room, dining room and separate study",True),
  "145880918":(3,"Ground-floor bath (WC presumed) — confirm",False, None,None,None),
 }
 WC = re.compile(r"downstairs (wc|w\.c|toilet|cloak|shower|bathroom)|cloakroom|ground[- ]floor (wc|w\.c|toilet|shower|bathroom|wet|cloak)|(wc|toilet|cloakroom) (on the )?(ground|downstairs)|guest (wc|cloak)|wet[- ]?room|(shower|bath)room.{0,25}ground|ground.{0,25}(shower|bath)room|separate wc|\bwc\b.{0,10}(utility|hall|porch)", re.I)
@@ -89,7 +90,7 @@ for ref, sc in S.items():
     sc["overall_pct"] = wpct(sc["scores"]); PM[ref]["overall_pct"] = sc["overall_pct"]
     stats["wc3" if ts == 3 else "wc1" if ts else "wc0"] += 1; stats["sm3" if ss == 3 else "sm2"] += 1
 
-PEN = {"flood":-15,"flood-check":-8,"ferry":-20,"prc":-12,"logistics":-10,"duplicate":-50,"bungalow":-5,"knotweed":-10,"project":-15}
+PEN = {"flood":-15,"flood-check":-8,"ferry":-20,"prc":-12,"logistics":0,"duplicate":-50,"bungalow":-5,"knotweed":-10,"project":-15}
 BON = {"no_chain":10,"chain_breaker":8,"park_home":8,"new_build":3,"chain":0,"unknown":0}
 cs = N.get("chainStatus", {})
 old = {p["ref"]: p["rank"] for p in P}

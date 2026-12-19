@@ -8599,5 +8599,47 @@
       "data/images/91948023/floorplan_01.jpeg",
       "data/images/91948023/floorplan_02.jpeg"
     ]
+  },
+  "95640741": {
+    "name": "Robinson Close, Selsey — 5-bed Det, Downstairs WC, Double Garage, EPC C",
+    "photos": [
+      "data/images/95640741/photo_01.jpeg",
+      "data/images/95640741/photo_02.jpeg",
+      "data/images/95640741/photo_03.jpeg",
+      "data/images/95640741/photo_04.jpeg",
+      "data/images/95640741/photo_05.jpeg",
+      "data/images/95640741/photo_06.jpeg",
+      "data/images/95640741/photo_07.jpeg",
+      "data/images/95640741/photo_08.jpeg",
+      "data/images/95640741/photo_09.jpeg",
+      "data/images/95640741/photo_10.jpeg",
+      "data/images/95640741/photo_11.jpeg",
+      "data/images/95640741/photo_12.jpeg",
+      "data/images/95640741/photo_13.jpeg",
+      "data/images/95640741/photo_14.jpeg",
+      "data/images/95640741/photo_15.jpeg",
+      "data/images/95640741/photo_16.jpeg",
+      "data/images/95640741/photo_17.jpeg",
+      "data/images/95640741/photo_18.jpeg",
+      "data/images/95640741/photo_19.jpeg",
+      "data/images/95640741/photo_20.jpeg",
+      "data/images/95640741/photo_21.jpeg",
+      "data/images/95640741/photo_22.jpeg",
+      "data/images/95640741/photo_23.jpeg",
+      "data/images/95640741/photo_24.jpeg",
+      "data/images/95640741/photo_25.jpeg",
+      "data/images/95640741/photo_26.jpeg",
+      "data/images/95640741/photo_27.jpeg",
+      "data/images/95640741/photo_28.jpeg",
+      "data/images/95640741/photo_29.jpeg",
+      "data/images/95640741/photo_30.jpeg",
+      "data/images/95640741/photo_31.jpeg",
+      "data/images/95640741/photo_32.jpeg",
+      "data/images/95640741/photo_33.png"
+    ],
+    "floorplans": [
+      "data/images/95640741/floorplan_01.jpeg",
+      "data/images/95640741/floorplan_02.jpeg"
+    ]
   }
 }

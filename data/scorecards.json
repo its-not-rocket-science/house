@@ -891,7 +891,7 @@
   },
   "173348153": {
     "ref": "173348153",
-    "overall_pct": 74,
+    "overall_pct": 72,
     "scores": [
       {
         "cat": "Annexe",
@@ -1071,16 +1071,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -8894,7 +8894,7 @@
     ]
   },
   "89401392": {
-    "overall_pct": 75,
+    "overall_pct": 74,
     "scores": [
       {
         "cat": "Annexe",
@@ -9036,15 +9036,15 @@
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
         "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "Limited amenities — rural/suburban (weighted score 3)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "red_flags": [
@@ -10399,16 +10399,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -11147,16 +11147,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -12116,7 +12116,7 @@
   },
   "171625592": {
     "ref": "171625592",
-    "overall_pct": 72,
+    "overall_pct": 75,
     "scores": [
       {
         "cat": "Annexe",
@@ -12275,16 +12275,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 17)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -12739,7 +12739,7 @@
   },
   "90403557": {
     "ref": "90403557",
-    "overall_pct": 48,
+    "overall_pct": 49,
     "scores": [
       {
         "cat": "Energy",
@@ -12898,16 +12898,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -12916,7 +12916,7 @@
   },
   "166698845": {
     "ref": "166698845",
-    "overall_pct": 62,
+    "overall_pct": 66,
     "scores": [
       {
         "cat": "Energy",
@@ -13026,16 +13026,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 10)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -13486,7 +13486,7 @@
   },
   "89760711": {
     "ref": "89760711",
-    "overall_pct": 46,
+    "overall_pct": 48,
     "scores": [
       {
         "cat": "Annexe",
@@ -13645,16 +13645,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "Reasonable amenities nearby (weighted score 6)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -13673,7 +13673,7 @@
   },
   "172469471": {
     "ref": "172469471",
-    "overall_pct": 63,
+    "overall_pct": 61,
     "scores": [
       {
         "cat": "Annexe",
@@ -13832,16 +13832,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 1)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
         "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "note": "1 GP/health centre within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -13859,7 +13859,7 @@
   },
   "92086398": {
     "ref": "92086398",
-    "overall_pct": 60,
+    "overall_pct": 66,
     "scores": [
       {
         "cat": "Annexe",
@@ -14018,16 +14018,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 17)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "4 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -14984,7 +14984,7 @@
   },
   "95726256": {
     "ref": "95726256",
-    "overall_pct": 63,
+    "overall_pct": 60,
     "scores": [
       {
         "cat": "Annexe",
@@ -15143,16 +15143,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "Very limited amenities — rural (weighted score 0)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -15367,7 +15367,7 @@
   },
   "91829835": {
     "ref": "91829835",
-    "overall_pct": 66,
+    "overall_pct": 70,
     "scores": [
       {
         "cat": "Annexe",
@@ -15526,16 +15526,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 16)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "3 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -16116,7 +16116,7 @@
   },
   "93331203": {
     "ref": "93331203",
-    "overall_pct": 60,
+    "overall_pct": 64,
     "scores": [
       {
         "cat": "Annexe",
@@ -16275,16 +16275,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 19)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 2,
+        "note": "2 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -16671,7 +16671,7 @@
   },
   "94190244": {
     "ref": "94190244",
-    "overall_pct": 52,
+    "overall_pct": 53,
     "scores": [
       {
         "cat": "Annexe",
@@ -16830,16 +16830,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 14)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 0,
+        "note": "No GP/health centres found within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -17227,7 +17227,7 @@
   },
   "91948023": {
     "ref": "91948023",
-    "overall_pct": 57,
+    "overall_pct": 63,
     "scores": [
       {
         "cat": "Annexe",
@@ -17386,16 +17386,16 @@
       {
         "cat": "Neighbourhood",
         "label": "Local amenities (1km)",
-        "score": 1,
-        "note": "Amenity data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "Good local amenities (weighted score 20)",
+        "resolved": true
       },
       {
         "cat": "Neighbourhood",
         "label": "GP / healthcare access (3km)",
-        "score": 1,
-        "note": "GP data unavailable (Overpass API down)",
-        "resolved": false
+        "score": 3,
+        "note": "4 GP/health centres within 3km",
+        "resolved": true
       }
     ],
     "questions": [
@@ -17408,6 +17408,191 @@
     "red_flags": [
       "One reception room",
       "EPC, heating, chain unstated"
+    ]
+  },
+  "95640741": {
+    "ref": "95640741",
+    "overall_pct": 53,
+    "scores": [
+      {
+        "cat": "Annexe",
+        "label": "Independent entrance",
+        "score": 0,
+        "note": "No annexe; double garage could be converted (planning)",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Shower / wetroom",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Kitchen/kitchenette",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": true
+      },
+      {
+        "cat": "Annexe",
+        "label": "Planning / building control",
+        "score": 0,
+        "note": "No annexe",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Ground floor bedroom",
+        "score": 0,
+        "note": "No ground-floor bedroom listed — study (1.9x2.3m) is too small; bedrooms on upper floors of a three-level house",
+        "resolved": true
+      },
+      {
+        "cat": "Mobility",
+        "label": "Walk-in shower / wetroom",
+        "score": 0,
+        "note": "No ground-floor shower — downstairs toilet only",
+        "resolved": true
+      },
+      {
+        "cat": "Heating",
+        "label": "Fuel type",
+        "score": 1,
+        "note": "Heating not stated — mains gas likely; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Drainage",
+        "label": "Drainage type",
+        "score": 2,
+        "note": "Selsey — mains drainage likely; confirm",
+        "resolved": false
+      },
+      {
+        "cat": "Connectivity",
+        "label": "Broadband",
+        "score": 2,
+        "note": "Not yet checked — update_broadband.py scores this from Ofcom data",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Flood risk",
+        "score": 1,
+        "note": "Flood risk not stated — Selsey is low-lying coastal; check EA flood map and surface-water risk",
+        "resolved": false
+      },
+      {
+        "cat": "Risk",
+        "label": "Listed building",
+        "score": 3,
+        "note": "No mention of listed status in listing",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Chain",
+        "score": 1,
+        "note": "Chain not stated",
+        "resolved": false
+      },
+      {
+        "cat": "Transaction",
+        "label": "Budget headroom",
+        "score": 2,
+        "note": "£30k under budget",
+        "resolved": true
+      },
+      {
+        "cat": "Space",
+        "label": "Play room",
+        "score": 3,
+        "note": "Living room, dining room and separate study plus utility",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Heating fuel / system",
+        "score": 0,
+        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Solar viability",
+        "score": 2,
+        "note": "Good solar viability — detached/suitable roof",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "EPC insulation rating",
+        "score": 3,
+        "note": "EPC C — good insulation ✓",
+        "resolved": true
+      },
+      {
+        "cat": "Energy",
+        "label": "Net upgrade cost (solar + heat pump)",
+        "score": 1,
+        "note": "Solar ~£10,000 + ASHP net ~£4,500 = ~£14,500 combined",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Crime rate",
+        "score": 0,
+        "note": "Very high (974/yr est.)",
+        "resolved": true
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Deprivation index",
+        "score": 1,
+        "note": "Could not fetch deprivation data",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "Local amenities (1km)",
+        "score": 1,
+        "note": "Amenity data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Neighbourhood",
+        "label": "GP / healthcare access (3km)",
+        "score": 1,
+        "note": "GP data unavailable (Overpass API down)",
+        "resolved": false
+      },
+      {
+        "cat": "Mobility",
+        "label": "Downstairs toilet",
+        "score": 3,
+        "note": "Downstairs toilet on the ground floor (listing)",
+        "resolved": true
+      },
+      {
+        "cat": "Smoking",
+        "label": "Indoor smoking space",
+        "score": 3,
+        "note": "Living room, dining room and separate study",
+        "resolved": true
+      }
+    ],
+    "questions": [
+      "Any chain? Heating fuel and boiler age?",
+      "Could the dining room or garage become a ground-floor bedroom with a shower room? Planning?",
+      "Flood zone / surface-water history for Selsey (EA flood map)?",
+      "Why reduced 30 Nov? Room below £450k?"
+    ],
+    "red_flags": [
+      "No ground-floor bedroom/shower",
+      "Coastal flood risk to check",
+      "Heating, chain unstated"
     ]
   }
 }

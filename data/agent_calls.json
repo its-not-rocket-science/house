@@ -2,7 +2,7 @@
   {
     "ref": "169862942",
     "name": "Tithill, Bishops Lydeard",
-    "rank": 12,
+    "rank": 13,
     "agent": "Wilkie May & Tuckwood, Taunton",
     "email": "Emmajayne.Briggs@wilkie.co.uk",
     "phone": "",
@@ -53,7 +53,7 @@
   {
     "ref": "apex27_885144",
     "name": "60 Gwyn Street, Alltwen, Pontardawe",
-    "rank": 21,
+    "rank": 20,
     "agent": "Moving You (Andy O'Neill)",
     "email": "andy.oneill@moving-you.co.uk",
     "phone": "",
@@ -77,7 +77,7 @@
   {
     "ref": "90443352",
     "name": "Manor Road, Taunton",
-    "rank": 5,
+    "rank": 4,
     "agent": "Wilkie May & Tuckwood, Taunton",
     "email": "Emmajayne.Briggs@wilkie.co.uk",
     "phone": "",
@@ -211,7 +211,7 @@
   {
     "ref": "173348153",
     "name": "Winterborne Stickland — 5-Bed Semi",
-    "rank": 4,
+    "rank": 7,
     "agent": "Connells, Blandford Forum",
     "email": "",
     "phone": "01258 452327",
@@ -309,7 +309,7 @@
   {
     "ref": "173985596",
     "name": "5-Bed Semi with 1-Bed Annexe",
-    "rank": 56,
+    "rank": 59,
     "agent": "Gibbins Richards, Bridgwater",
     "email": "",
     "phone": "01278 444488",
@@ -334,7 +334,7 @@
   {
     "ref": "172902734",
     "name": "Halfway Close, Trowbridge",
-    "rank": 29,
+    "rank": 30,
     "agent": "Wrights Residential, Trowbridge",
     "email": "",
     "phone": "01225 755553",
@@ -360,7 +360,7 @@
   {
     "ref": "168243473",
     "name": "Stroud Park Ave, Christchurch — Bungalow",
-    "rank": 23,
+    "rank": 24,
     "agent": "Fox & Sons, Bournemouth",
     "email": "",
     "phone": "01202 512606",
@@ -408,7 +408,7 @@
   {
     "ref": "91892733",
     "name": "Millhams Close, Kinson — 5-Bed Det with Annexe",
-    "rank": 58,
+    "rank": 60,
     "agent": "Avenue Estates, Bournemouth",
     "email": "",
     "phone": "",
@@ -433,7 +433,7 @@
   {
     "ref": "167437883",
     "name": "Panteg Uchaf, Narberth",
-    "rank": 67,
+    "rank": 69,
     "agent": "John Francis, Narberth",
     "email": "",
     "phone": "01834 861812",
@@ -511,7 +511,7 @@
   {
     "ref": "145880918",
     "name": "Southwood Ave, Christchurch — 5-Bed Chalet (Annexe Potential)",
-    "rank": 25,
+    "rank": 26,
     "agent": "Winkworth, Highcliffe",
     "email": "nrogers@winkworth.co.uk",
     "phone": "01425 274444",
@@ -559,7 +559,7 @@
   {
     "ref": "89491017",
     "name": "Cwmbach Farmhouse, Whitland",
-    "rank": 64,
+    "rank": 66,
     "agent": "Morgan & Davies, Carmarthen",
     "email": "carmarthen@morgananddavies.co.uk",
     "phone": "",
@@ -655,7 +655,7 @@
   {
     "ref": "95880693",
     "name": "Ringwood Road, Poole — 5-Bed Chalet Bungalow",
-    "rank": 45,
+    "rank": 44,
     "agent": "Greys Estate Agents, Poole",
     "email": "",
     "phone": "",
@@ -702,7 +702,7 @@
   {
     "ref": "89444523",
     "name": "Linnet Cottage, Chideock — Grade II Thatched",
-    "rank": 77,
+    "rank": 78,
     "agent": "Colmer Tominey, Bridport",
     "email": "",
     "phone": "",
@@ -762,7 +762,7 @@
   {
     "ref": "88156767",
     "name": "Bramble Drive, Chippenham",
-    "rank": 61,
+    "rank": 62,
     "agent": "Strakers, Chippenham",
     "email": "",
     "phone": "",
@@ -789,7 +789,7 @@
   {
     "ref": "168382466",
     "name": "Brook Lane, Catcott ⚠ Flood",
-    "rank": 72,
+    "rank": 74,
     "agent": "Cooper and Tanner, Street",
     "email": "",
     "phone": "",
@@ -849,7 +849,7 @@
   {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 47,
+    "rank": 49,
     "agent": "Roberts, Bournemouth",
     "email": "",
     "phone": "",
@@ -907,7 +907,7 @@
   {
     "ref": "88318344",
     "name": "Thames Close, Cricklade ⚠ PRC",
-    "rank": 78,
+    "rank": 79,
     "agent": "Allen & Harris, Highworth",
     "email": "",
     "phone": "",
@@ -973,7 +973,7 @@
   },
   {
     "ref": "174286715",
-    "rank": 26,
+    "rank": 28,
     "name": "Goosegreen Cottages, Sutton Mallet",
     "agent": "Charles Dickens Estate Agents, Bridgwater",
     "phone": "01278 552711",
@@ -1072,7 +1072,7 @@
   {
     "ref": "94082046",
     "name": "Cook Rees Avenue, Neath — 5-bed Det EPC B",
-    "rank": 7,
+    "rank": 6,
     "agent": "Astleys, Neath",
     "email": "Neath@astleys.net",
     "phone": "01639 645407",
@@ -1088,7 +1088,7 @@
   {
     "ref": "90403557",
     "name": "Canal Hill, Tiverton — Warren Cottage + Annexe",
-    "rank": 44,
+    "rank": 43,
     "agent": "Seddons, Tiverton",
     "email": "tiverton@seddons.com",
     "phone": "01884 253500",
@@ -1104,7 +1104,7 @@
   {
     "ref": "173937674",
     "name": "Cruwys Morchard, Pennymoor — Grade II Listed Sunday School",
-    "rank": 52,
+    "rank": 53,
     "agent": "Seddons, Tiverton",
     "email": "tiverton@seddons.com",
     "phone": "01884 253500",
@@ -1120,7 +1120,7 @@
   {
     "ref": "94640706",
     "name": "St Helier, Bishops Nympton — 4-bed Det EPC C",
-    "rank": 20,
+    "rank": 19,
     "agent": "Stags, South Molton — 01769 612728",
     "email": "southmolton@stags.co.uk",
     "phone": "01769 572263",
@@ -1136,7 +1136,7 @@
   {
     "ref": "95361171",
     "name": "Athelney, Bridgwater — 4-bed Det Ground Floor Bed+Shower",
-    "rank": 15,
+    "rank": 17,
     "agent": "British Homesellers — 01727 222221",
     "email": "renee.hill@britishhomesellers.co.uk",
     "phone": "01727 738357",
@@ -1168,7 +1168,7 @@
   {
     "ref": "92231514",
     "name": "Henstridge, Templecombe — 4-bed Det NO Central Heating",
-    "rank": 51,
+    "rank": 52,
     "agent": "Morton New, Sturminster Newton — 01258 442261",
     "email": "sales@mortonnew.co.uk",
     "phone": "01258 473030",
@@ -1184,7 +1184,7 @@
   {
     "ref": "92528316",
     "name": "Gwydr Place, Loughor — 5-bed End-Terrace, Estuary Views",
-    "rank": 66,
+    "rank": 67,
     "agent": "Number One Real Estate",
     "email": "sales@numberonerealestate.co.uk",
     "phone": "01633 492777",
@@ -1200,7 +1200,7 @@
   {
     "ref": "94861176",
     "name": "Church Cottage, Exton — 4-bed + Annexe Potential",
-    "rank": 53,
+    "rank": 55,
     "agent": "Greenslade Taylor Hunt, Minehead — 01643 802299",
     "email": "katiejo.mccausland@gth.net",
     "phone": "",
@@ -1216,7 +1216,7 @@
   {
     "ref": "89492775",
     "name": "Bryncoed Terrace, Abertridwr — 4-bed Det Period",
-    "rank": 36,
+    "rank": 37,
     "agent": "Aktons, Caerphilly — 02922 717939",
     "email": "yasmin@aktons.co.uk",
     "phone": "02920 881441",
@@ -1248,7 +1248,7 @@
   {
     "ref": "92834193",
     "name": "Merryfield Lane, Ilton — Eco House (Unfinished)",
-    "rank": 62,
+    "rank": 64,
     "agent": "Symonds & Sampson, Ilminster",
     "email": "ilminster@symondsandsampson.co.uk",
     "phone": "01460 200790",
@@ -1264,7 +1264,7 @@
   {
     "ref": "90124704",
     "name": "Richmond Wood Road, Queens Park, Bournemouth",
-    "rank": 33,
+    "rank": 34,
     "agent": "Slades, Winton Banks, 301 Wimborne Road, Bournemouth BH9 2AA",
     "email": "dimitri.rangos@sladesproperty.co.uk",
     "phone": "01202 548855",
@@ -1280,7 +1280,7 @@
   {
     "ref": "166698845",
     "name": "Milton Hill, Weston-super-Mare — Victorian Cottage + Annexe",
-    "rank": 17,
+    "rank": 12,
     "agent": "Robin King, Congresbury",
     "email": "emily@robin-king.com",
     "phone": "01934 876226",
@@ -1295,7 +1295,7 @@
   {
     "ref": "171625592",
     "name": "Merthyr Dyfan Road, Barry — 4-bed Det Ground Floor Shower",
-    "rank": 19,
+    "rank": 15,
     "agent": "Knights, Barry — 01446 508111",
     "email": "georgia@knights.uk.com",
     "phone": "01446 700222",
@@ -1311,7 +1311,7 @@
   {
     "ref": "91146600",
     "name": "Allens Road, Upton, Poole",
-    "rank": 24,
+    "rank": 25,
     "agent": "Greys Estate Agents, Upton",
     "email": "hbanks@greysestateagents.co.uk",
     "phone": "",
@@ -1327,7 +1327,7 @@
   {
     "ref": "173219645",
     "name": "Allens Rd, Upton, Poole",
-    "rank": 81,
+    "rank": 82,
     "agent": "Greys Estate Agents, Upton",
     "email": "hbanks@greysestateagents.co.uk",
     "phone": "",

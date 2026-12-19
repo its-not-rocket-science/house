@@ -891,7 +891,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
         <button class="collapse-toggle collapsed" id="filter-toggle" onclick="toggleSection('filter-section','filter-toggle')" title="Expand">▲</button>
       </div>
       <div id="filter-section" style="display:none">
-      <input id="search-box" type="text" placeholder="Search name, location, agent…" oninput="applyFilters()">
+      <div style="position:relative"><input id="search-box" type="search" autocomplete="off" placeholder="Search name, road, town, postcode, agent, ref…  ( / )" oninput="applyFilters()" onkeydown="if(event.key==='Escape'){this.value='';applyFilters();this.blur();}"><button id="search-clear" type="button" title="Clear search" onclick="const b=document.getElementById('search-box');b.value='';applyFilters();b.focus()" style="display:none;position:absolute;right:26px;top:3px;border:0;background:none;font-size:18px;cursor:pointer;color:var(--color-muted)">×</button></div>
       <div class="filter-row mobile-collapsible-filter" id="cluster-filters"></div>
       <div class="filter-row">
         <button class="filter-btn active" data-f="annexe" data-v="all" onclick="toggleF(this)">All annexe</button>
@@ -2191,7 +2191,7 @@ function getFitScore(p) {
   });
   const raw=Math.round(weightedPct(sc.scores,eff))+reqPenalty(sc.scores,eff);
   // Apply caveat penalties (same as rerank logic)
-  const penalties={flood:-15,'flood-check':-8,ferry:-20,prc:-12,logistics:-10,duplicate:-50,bungalow:-5};
+  const penalties={flood:-15,'flood-check':-8,ferry:-20,prc:-12,logistics:0,duplicate:-50,bungalow:-5};
   return raw+(penalties[p.caveat]||0);
 }
 
@@ -2268,8 +2268,10 @@ function passesStatusFilter(p) {
   return ['active','viewing-booked','offer-made'].includes(p.status);
 }
 
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9£ ]+/g,' ').replace(/\s+/g,' ').trim();}
 function applyFilters() {
-  const q=document.getElementById('search-box').value.toLowerCase();
+  const q=norm(document.getElementById('search-box').value);
+  const sb=document.getElementById('search-clear'); if(sb) sb.style.display=q?'block':'none';
   let res=properties.filter(p=>{
     if(activeF.cluster!=='all'&&p.cluster!==activeF.cluster) return false;
     if(activeF.annexe!=='all'&&p.annexe!==activeF.annexe) return false;
@@ -2292,7 +2294,10 @@ function applyFilters() {
       if (activeF.solar==='viable' && score !== 1) return false;
       if (activeF.solar==='no'     && score >= 1) return false;
     }
-    if(q&&!`${p.name} ${p.location} ${p.agent} ${p.cluster}`.toLowerCase().includes(q)) return false;
+    if(q){
+      const hay=norm(`${p.name} ${p.location} ${p.postcode||''} ${p.agent} ${p.cluster} ${p.ref} ${p.price_display||''} ${p.short_desc||''}`);
+      if(!q.split(/\s+/).filter(Boolean).every(t=>hay.includes(norm(t)))) return false;   // every word must match, any order
+    }
     return true;
   });
   filtered=sortProps(res);
@@ -4138,7 +4143,7 @@ document.addEventListener('keydown', e => {
 
   if (isTypingTarget(e)) return;
 
-  if (e.key === 'f' || e.key === 'F') { e.preventDefault(); document.getElementById('search-box')?.focus(); return; }
+  if (e.key === '/' || e.key === 'f' || e.key === 'F') { e.preventDefault(); document.getElementById('search-box')?.focus(); return; }
   if (e.key === 'ArrowDown') { e.preventDefault(); moveKbdFocus(1); return; }
   if (e.key === 'ArrowUp')   { e.preventDefault(); moveKbdFocus(-1); return; }
   if (e.key === 'Enter') {
