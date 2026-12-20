@@ -48,10 +48,14 @@ def _rm_area(url):
     m = re.search(r'_max_(\d+)x(\d+)', url)
     return int(m.group(1)) * int(m.group(2)) if m else 10**9
 
+JUNK_URL = ("/assets/", "property-marker", "happy-people", "/partner", "branchprofile", "-logo", "/logo")
+
 def pick_largest(urls):
     """One URL per distinct image, largest resolution wins, first-seen order kept."""
     best, order = {}, []
     for u in urls:
+        if any(j in u.lower() for j in JUNK_URL):
+            continue  # Rightmove site furniture, not a listing photo
         k = _rm_key(u)
         if k not in best: best[k] = u; order.append(k)
         elif _rm_area(u) > _rm_area(best[k]): best[k] = u

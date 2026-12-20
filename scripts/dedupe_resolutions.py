@@ -2,6 +2,7 @@
 """dedupe_resolutions.py - remove lower-resolution copies of the same photo/floorplan.
 Run from repo root:  python scripts/dedupe_resolutions.py [--dry-run]
 Needs: pip install pillow
+Also deletes known junk images (scripts/junk_images/*) wherever they appear.
 Images in the same ref folder with (near-)identical content and aspect ratio are
 grouped; the one with the most pixels is kept, others deleted and removed from
 data/images/manifest.json. Then files are NOT renumbered (gaps are fine)."""
@@ -22,6 +23,15 @@ def same(a, b):
     if abs(w1/h1 - w2/h2) > 0.03: return False
     return sum(abs(x-y) for x, y in zip(g1, g2)) / 256 < 6
 
+# Known junk images (Rightmove site furniture) - any file matching one is deleted
+JUNK = []
+for jp in sorted(Path(__file__).resolve().parent.joinpath("junk_images").glob("*")):
+    try: JUNK.append(sig(jp))
+    except Exception: pass
+
+def is_junk(s):
+    return any(same(s, j) for j in JUNK)
+
 removed = 0
 for ref, ent in man.items():
     for key in ("photos", "floorplans"):
@@ -30,8 +40,9 @@ for ref, ent in man.items():
         for p in paths:
             try: sigs[p] = sig(p)
             except Exception: pass
-        drop = set()
-        ps = [p for p in paths if p in sigs]
+        drop = {p for p in paths if p in sigs and is_junk(sigs[p])}
+        for p in drop: print(f"{ref} {key}: drop {Path(p).name} (known Rightmove junk image)")
+        ps = [p for p in paths if p in sigs and p not in drop]
         for i, p in enumerate(ps):
             if p in drop: continue
             for q in ps[i+1:]:
