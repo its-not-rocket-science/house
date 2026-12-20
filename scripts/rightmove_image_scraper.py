@@ -39,6 +39,24 @@ MAX_PHOTOS    = None
 MAX_FLOORPLANS = 3
 
 
+
+def _rm_key(url):
+    m = re.search(r'/([0-9a-f]{32})(?:_max_\d+x\d+)?\.(?:jpe?g|png|webp)', url, re.I)
+    return m.group(1).lower() if m else url
+
+def _rm_area(url):
+    m = re.search(r'_max_(\d+)x(\d+)', url)
+    return int(m.group(1)) * int(m.group(2)) if m else 10**9
+
+def pick_largest(urls):
+    """One URL per distinct image, largest resolution wins, first-seen order kept."""
+    best, order = {}, []
+    for u in urls:
+        k = _rm_key(u)
+        if k not in best: best[k] = u; order.append(k)
+        elif _rm_area(u) > _rm_area(best[k]): best[k] = u
+    return [best[k] for k in order]
+
 def get_image_urls(page, ref):
     """Extract all listing photo and floorplan URLs from a Rightmove property page."""
     photos, floorplans = [], []
@@ -118,8 +136,8 @@ def get_image_urls(page, ref):
                     photos.append(url)
 
         # Final dedup
-        photos     = list(dict.fromkeys(photos))
-        floorplans = list(dict.fromkeys(floorplans))
+        photos     = pick_largest(photos)
+        floorplans = pick_largest(floorplans)
 
     except Exception as e:
         print(f"    Warning: image URL extraction error: {e}")

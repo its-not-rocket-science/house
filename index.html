@@ -125,6 +125,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   padding:2px 3px;margin:0 -3px;transition:background .1s;user-select:none}
 .ov-row:hover{background:rgba(0,0,0,.06)}
 .ov-row input[type=checkbox]{width:13px;height:13px;cursor:pointer;accent-color:#2563eb;flex-shrink:0}
+.ov-emoji-marker{display:flex;align-items:center;justify-content:center;background:#fff;border:2.5px solid #555;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.4);line-height:1;transition:transform .15s,opacity .15s}
+.ov-emoji-marker.ov-big{transform:scale(1.6)} .ov-emoji-marker.ov-dim{opacity:.25}
+.ov-emoji{display:inline-block;width:16px;text-align:center;font-size:13px;flex-shrink:0}
 .ov-swatch{width:11px;height:11px;border-radius:50%;border:1.5px solid rgba(0,0,0,.3);flex-shrink:0}
 .ov-row.ov-loading{opacity:.55}
 .ov-all{padding:4px 13px 4px;margin:0;border-bottom:1px solid #e5e7eb;font-weight:600;color:#333;border-radius:0}
@@ -309,7 +312,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
   cursor:grab}
 #lightbox-img-wrap:active{cursor:grabbing}
 #lightbox-img{max-width:100%;max-height:82vh;object-fit:contain;display:block;
-  outline:none;border:none;user-select:none;-webkit-user-drag:none;pointer-events:none}
+  outline:none;border:none;user-select:none;-webkit-user-drag:none;touch-action:none}
 #lightbox-close{position:absolute;top:14px;right:18px;color:#fff;font-size:var(--text-2xl);
   cursor:pointer;background:none;border:none;line-height:1;z-index:10}
 #lightbox-close:focus{outline:none}
@@ -955,11 +958,11 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 
         <div class="ov-group">
           <div class="ov-group-label">⛏ Mining &amp; Ground Risk</div>
-          <label class="ov-row"><input type="checkbox" id="ov-mining" onchange="toggleOverlay('mining',this.checked)"><div class="ov-swatch" style="background:#dc2626"></div>Mine shafts &amp; adits</label>
+          <label class="ov-row"><input type="checkbox" id="ov-mining" onchange="toggleOverlay('mining',this.checked)"><span class="ov-emoji">🕳️</span>Mine shafts &amp; adits</label>
           <label class="ov-row"><input type="checkbox" id="ov-shallow" onchange="toggleOverlay('shallow',this.checked)"><div class="ov-swatch" style="background:#fbbf24;border-radius:2px"></div>Shallow workings</label>
           <label class="ov-row"><input type="checkbox" id="ov-risk" onchange="toggleOverlay('risk',this.checked)"><div class="ov-swatch" style="background:#fca5a5;border-radius:2px;border-color:#991b1b"></div>Development risk area</label>
-          <label class="ov-row"><input type="checkbox" id="ov-landfill" onchange="toggleOverlay('landfill',this.checked)"><div class="ov-swatch" style="background:#78350f;border-radius:2px"></div>Historic landfill</label>
-          <label class="ov-row"><input type="checkbox" id="ov-landslide" onchange="toggleOverlay('landslide',this.checked)"><div class="ov-swatch" style="background:#92400e;border-radius:0"></div>Recorded landslides</label>
+          <label class="ov-row"><input type="checkbox" id="ov-landfill" onchange="toggleOverlay('landfill',this.checked)"><span class="ov-emoji">🗑️</span>Historic landfill</label>
+          <label class="ov-row"><input type="checkbox" id="ov-landslide" onchange="toggleOverlay('landslide',this.checked)"><span class="ov-emoji">🪨</span>Recorded landslides</label>
         </div>
 
         <div class="ov-group">
@@ -972,15 +975,15 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
           <div class="ov-group-label">🌿 Ecology &amp; Amenity</div>
           <label class="ov-row"><input type="checkbox" id="ov-sssi" onchange="toggleOverlay('sssi',this.checked)"><div class="ov-swatch" style="background:#16a34a;border-radius:2px"></div>SSSI</label>
           <label class="ov-row"><input type="checkbox" id="ov-woodland" onchange="toggleOverlay('woodland',this.checked)"><div class="ov-swatch" style="background:#15803d;border-radius:0"></div>Ancient woodland</label>
-          <label class="ov-row"><input type="checkbox" id="ov-knotweed" onchange="toggleOverlay('knotweed',this.checked)"><div class="ov-swatch" style="background:#ef4444"></div>Japanese knotweed</label>
+          <label class="ov-row"><input type="checkbox" id="ov-knotweed" onchange="toggleOverlay('knotweed',this.checked)"><span class="ov-emoji">🌿</span>Japanese knotweed</label>
         </div>
 
         <div class="ov-group" style="padding-bottom:7px">
           <div class="ov-group-label">🏛 Planning &amp; Heritage</div>
-          <label class="ov-row"><input type="checkbox" id="ov-listed" onchange="toggleOverlay('listed',this.checked)"><div class="ov-swatch" style="background:#7c3aed"></div>Listed buildings</label>
-          <label class="ov-row"><input type="checkbox" id="ov-sam" onchange="toggleOverlay('sam',this.checked)"><div class="ov-swatch" style="background:#5b21b6;border-radius:2px"></div>Scheduled monuments</label>
+          <label class="ov-row"><input type="checkbox" id="ov-listed" onchange="toggleOverlay('listed',this.checked)"><span class="ov-emoji">🏛️</span>Listed buildings</label>
+          <label class="ov-row"><input type="checkbox" id="ov-sam" onchange="toggleOverlay('sam',this.checked)"><span class="ov-emoji">🗿</span>Scheduled monuments</label>
           <label class="ov-row"><input type="checkbox" id="ov-coal-area" onchange="toggleOverlay('coal-area',this.checked)"><div class="ov-swatch" style="background:#d97706;border-radius:0"></div>Coal reporting area</label>
-          <label class="ov-row"><input type="checkbox" id="ov-tips" onchange="toggleOverlay('tips',this.checked)"><div class="ov-swatch" style="background:#7c3aed"></div>Waste tips (EA)</label>
+          <label class="ov-row"><input type="checkbox" id="ov-tips" onchange="toggleOverlay('tips',this.checked)"><span class="ov-emoji">🏭</span>Waste tips (EA)</label>
         </div>
       </div>
     </div>
@@ -1156,7 +1159,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/panzoom/9.4.3/panzoom.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@panzoom/panzoom@4.5.1/dist/panzoom.min.js"></script>
 <script>
 // ── CONFIG ────────────────────────────────────────────────────────────────────
 const OWNER = 'its-not-rocket-science', REPO = 'house';
@@ -1194,7 +1197,7 @@ const OV_DEFS = {
   'coal-area':  { label:'Coal reporting area', live:true, group:'mining' },
   'tips':       { label:'Waste tips (EA)',      live:true, group:'mining' },
   // Ground risk (live)
-  'landfill':   { label:'Historic landfill',   group:'dmw', typename:'inspire-nrw:NRW_Historic_Landfill_Sites',               style:{color:'#78350f',fillColor:'#b45309',fillOpacity:0.35,weight:1.5} },
+  'landfill':   { icon:'🗑️', label:'Historic landfill',   group:'dmw', typename:'inspire-nrw:NRW_Historic_Landfill_Sites',               style:{color:'#78350f',fillColor:'#b45309',fillOpacity:0.35,weight:1.5} },
   'landslide':  { label:'Recorded landslides', live:true, group:'bgs' },
   // Flood (live NRW WFS)
   'flood-rs':   { label:'Flood (rivers & sea)',  group:'dmw', typename:'inspire-nrw:NRW_FLOODZONE_RIVERS_SEAS_MERGED',                          style:{color:'#1d4ed8',fillColor:'#3b82f6',fillOpacity:0.3,weight:1} },
@@ -1204,9 +1207,21 @@ const OV_DEFS = {
   'woodland':   { label:'Ancient woodland', group:'dmw', typename:'inspire-nrw:NRW_ANCIENT_WOODLAND_INVENTORY_2021',   style:{color:'#14532d',fillColor:'#16a34a',fillOpacity:0.4,weight:1} },
   'knotweed':   { label:'Japanese knotweed', live:true, group:'gbif' },
   // Heritage (live Cadw WFS)
-  'listed':     { label:'Listed buildings',    group:'dmw', typename:'inspire-cadw:CADW_LISTED_BUILDINGS',              style:{color:'#5b21b6',fillColor:'#7c3aed',fillOpacity:0.6,weight:2} },
-  'sam':        { label:'Scheduled monuments', group:'dmw', typename:'inspire-cadw:CADW_SCHEDULED_ANCIENT_MONUMENTS',  style:{color:'#4c1d95',fillColor:'#5b21b6',fillOpacity:0.3,weight:1.5} },
+  'listed':     { icon:'🏛️', label:'Listed buildings',    group:'dmw', typename:'inspire-cadw:CADW_LISTED_BUILDINGS',              style:{color:'#5b21b6',fillColor:'#7c3aed',fillOpacity:0.6,weight:2} },
+  'sam':        { icon:'🗿', label:'Scheduled monuments', group:'dmw', typename:'inspire-cadw:CADW_SCHEDULED_ANCIENT_MONUMENTS',  style:{color:'#4c1d95',fillColor:'#5b21b6',fillOpacity:0.3,weight:1.5} },
 };
+
+
+// ── Overlay point symbols: emoji badges so each layer is instantly distinguishable ──
+function emojiMarker(lat, lng, emoji, border, size) {
+  size = size || 26;
+  const icon = L.divIcon({
+    className: '',
+    html: `<div class="ov-emoji-marker" style="width:${size}px;height:${size}px;border-color:${border};font-size:${Math.round(size*0.62)}px">${emoji}</div>`,
+    iconSize: [size, size], iconAnchor: [size/2, size/2]
+  });
+  return L.marker([lat, lng], {icon, riseOnHover: true});
+}
 
 // ── MINING OVERLAY STATE (legacy — still used internally) ─────────────────────
 let miningLayerActive = false;
@@ -1521,7 +1536,7 @@ function initMap() {
   clusterGroup = L.markerClusterGroup({
     iconCreateFunction: cluster => L.divIcon({
       // Real inline style="" attribute (not a raw SVG attribute), so var() resolves fine here
-      html:`<div class="cluster-marker-badge">${cluster.getChildCount()}</div>`,
+      html:`<div class="cluster-marker-badge" title="${cluster.getChildCount()} properties grouped here (this is a property count, not a rank) — click to zoom in">${cluster.getChildCount()}</div>`,
       iconSize:[32,32], className:''
     })
   });
@@ -1555,9 +1570,17 @@ function toggleOverlayPanel() {
   overlayPanelOpen = !overlayPanelOpen;
   document.getElementById('overlay-panel').classList.toggle('show', overlayPanelOpen);
   document.getElementById('overlay-toggle-btn').classList.toggle('active', overlayPanelOpen);
-  if (overlayPanelOpen && !map) {
+  if (overlayPanelOpen) {
     if (document.getElementById('app').classList.contains('map-hidden')) toggleMap();
+    zoomToSelectedForOverlays();
   }
+}
+function zoomToSelectedForOverlays() {
+  if (!selected || !map) return;
+  const p = properties.find(x => x.ref === selected);
+  if (!p || !p.lat || !p.lng) return;
+  map.invalidateSize();
+  map.setView([p.lat, p.lng], Math.max(map.getZoom(), 14), {animate:false});   // immediate, no animation
 }
 
 async function toggleAllOverlays(on) {
@@ -1705,7 +1728,7 @@ function renderDMWFeatures(features, id) {
     let layer;
     if (f.geometry.type === 'Point') {
       const [lng, lat] = f.geometry.coordinates;
-      layer = L.circleMarker([lat, lng], { radius:7, ...def.style, fillOpacity: def.style.fillOpacity ?? 0.7 });
+      layer = emojiMarker(lat, lng, def.icon || '📍', def.style.color || '#555', 24);
     } else {
       layer = L.geoJSON(f, { style: () => def.style });
     }
@@ -1776,7 +1799,7 @@ function renderBGSLandslides(features, id) {
       let layer;
       if (f.geometry.type === 'Point') {
         const [lng, lat] = f.geometry.coordinates;
-        layer = L.circleMarker([lat, lng], { radius: 8, color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.75 });
+        layer = emojiMarker(lat, lng, '🪨', '#92400e', 26);
       } else {
         layer = L.geoJSON(f, { style: () => ({ color: '#78350f', weight: 2, fillColor: '#b45309', fillOpacity: 0.45 }) });
       }
@@ -1814,9 +1837,7 @@ function renderKnotweed(results, id) {
   if (!ovLayers[id]) return;
   results.forEach(occ => {
     if (!occ.decimalLatitude || !occ.decimalLongitude) return;
-    const cm = L.circleMarker([occ.decimalLatitude, occ.decimalLongitude], {
-      radius: 7, color: '#991b1b', weight: 2, fillColor: '#ef4444', fillOpacity: 0.75
-    });
+    const cm = emojiMarker(occ.decimalLatitude, occ.decimalLongitude, '🌿', '#16a34a', 26);
     const year = occ.year ? ` (${occ.year})` : '';
     const recorder = occ.recordedBy ? `<br>Recorded by: ${occ.recordedBy}` : '';
     cm.bindTooltip(`<b>🌿 Japanese Knotweed</b>${year}${recorder}<br><small>GBIF citizen science record</small>`, {sticky:true});
@@ -1888,6 +1909,8 @@ function applyMiningHighlight() {
     lg.eachLayer(layer => {
       const mt = layer.options?._mtype;
       if (!mt) return;
+      const el = layer.getElement?.()?.firstChild;
+      if (el && el.classList) { el.classList.toggle('ov-big', !!h && mt === h); el.classList.toggle('ov-dim', !!h && mt !== h); }
       const baseR = MINING_BASE_R[mt] || 8;
       const bigR  = MINING_BIG_R[mt]  || 14;
       if (!h) {
@@ -2008,10 +2031,7 @@ function renderMiningForProp(p, data) {
     if (!f.geometry) return;
     let layer;
     if (f.geometry.type === 'Point') {
-      layer = L.circleMarker([f.geometry.coordinates[1], f.geometry.coordinates[0]], {
-        radius: 10, color: '#581c87', weight: 2,
-        fillColor: '#7c3aed', fillOpacity: 0.75
-      });
+      layer = emojiMarker(f.geometry.coordinates[1], f.geometry.coordinates[0], '🏭', '#7c3aed', 28);
       layer.options._mtype = 'tip';
     } else {
       // Polygon tip extent
@@ -2036,9 +2056,8 @@ function renderMiningForProp(p, data) {
     const col = isShaft ? '#dc2626' : '#ea580c';
     const opacity = isTreated ? 0.55 : 0.9;
     const r = isShaft ? 10 : 7;
-    const shape = isShaft
-      ? L.circleMarker([lat, lng], { radius: r, color: '#7f1d1d', weight: 2, fillColor: col, fillOpacity: opacity })
-      : L.circleMarker([lat, lng], { radius: r, color: '#7c2d12', weight: 2, fillColor: col, fillOpacity: opacity });
+    const shape = emojiMarker(lat, lng, isShaft ? '🕳️' : '🚪', col, isShaft ? 28 : 24);
+    if (isTreated) shape.setOpacity(0.6);
     shape.options._mtype = isShaft ? 'shaft' : 'adit';
 
     const treatLabel = isTreated ? ' (treated/capped)' : ' ⚠ untreated';
@@ -2394,7 +2413,7 @@ function renderList() {
           ${(()=>{const pv=votes[p.ref]||[];const net=pv.reduce((s,v)=>s+(v.type==='like'?1:-1),0);
             return pv.length?`<span style="font-size:10px;font-weight:700;color:${net>0?'var(--color-success)':net<0?'var(--color-danger)':'var(--color-muted)'}">
             ${net>0?'👍':''}${net<0?'👎':''}${Math.abs(net)>0?Math.abs(net):''}</span>`:'';})()}
-          <span class="pill ${p.annexe}">${p.annexe==='confirmed'?'✓ Annexe':'~ Potential'}</span>
+          <span class="pill ${p.annexe}">${p.annexe==='confirmed'?'✓ Annexe':p.annexe==='none'?'✗ None':'~ Potential'}</span>
           ${(()=>{const sc=scorecards[p.ref];const pr=sc?.scores?.find(s=>s.label==='Play room');if(!pr||pr.score<0)return '';if(pr.score>=2)return '<span class="pill confirmed" style="font-size:9px">🧸</span>';if(pr.score===1)return '<span class="pill potential" style="font-size:9px">🧸?</span>';return '';})()}
           ${(()=>{const sc=scorecards[p.ref];const nb=sc?.scores?.filter(s=>s.cat==='Neighbourhood');if(!nb||!nb.length)return '';const tot=nb.reduce((t,s)=>t+s.score,0);const max=nb.length*3;const pct=Math.round(tot/max*100);const col=pct>=67?'var(--color-success)':pct>=33?'var(--color-warning)':'var(--color-danger)';return `<span class="pill" style="font-size:9px;background:none;border-color:${col};color:${col}">🏘 ${pct}%</span>`;})()}
           ${p.caveat?`<span class="pill caveat">⚠ ${p.caveat}</span>`:''}
@@ -2600,7 +2619,7 @@ function renderDetail(p) {
       <div class="detail-pills">
         <span class="dpill cluster">${p.cluster}</span>
         <span class="dpill ${p.annexe==='confirmed'?'ac':'ap'}">
-          ${p.annexe==='confirmed'?'✓ Confirmed annexe':'~ Annexe potential'}</span>
+          ${p.annexe==='confirmed'?'✓ Confirmed annexe':p.annexe==='none'?'✗ No annexe':'~ Annexe potential'}</span>
         ${p.caveat?`<span class="dpill cav">⚠ ${p.caveat}</span>`:''}
         ${(()=>{const cs=(notes.chainStatus||{})[p.ref]||'unknown';if(cs==='no_chain')return '<span class="dpill ac">⛓️‍💥 No chain</span>';if(cs==='chain_breaker')return '<span class="dpill" style="background:#FFF3CD;color:#7F4F00;border-color:#ffc107">⛓ Flexible chain</span>';if(cs==='park_home')return '<span class="dpill" style="background:#FFF3CD;color:#7F4F00;border-color:#ffc107">⛓ Park home</span>';return '';})()}
       </div>
@@ -2775,7 +2794,7 @@ function renderDetail(p) {
       <div class="detail-price">${p.price_display}</div>
       <div class="detail-pills">
         <span class="dpill cluster">${p.cluster}</span>
-        <span class="dpill ${p.annexe==='confirmed'?'ac':'ap'}">${p.annexe==='confirmed'?'✓ Confirmed annexe':'~ Annexe potential'}</span>
+        <span class="dpill ${p.annexe==='confirmed'?'ac':'ap'}">${p.annexe==='confirmed'?'✓ Confirmed annexe':p.annexe==='none'?'✗ No annexe':'~ Annexe potential'}</span>
         ${p.caveat?`<span class="dpill cav">⚠ ${p.caveat}</span>`:''}
       </div>
       <div class="detail-links">
@@ -2948,20 +2967,9 @@ function openFloorWindow() {
   const idx  = imgs.indexOf(img.src);
   lbImages = imgs.length ? imgs : [img.src];
   lbIndex  = idx >= 0 ? idx : 0;
-  lbSetImage(lbIndex);
   document.getElementById('lightbox').classList.add('show');
   document.getElementById('lightbox-nav').style.display = lbImages.length > 1 ? 'flex' : 'none';
-  const wrap = document.getElementById('lightbox-img-wrap');
-  const lbImg = document.getElementById('lightbox-img');
-  if (typeof Panzoom !== 'undefined') {
-    if (lbPz) { try { lbPz.destroy(); } catch(e){} lbPz = null; }
-    const initPz = () => {
-      lbPz = Panzoom(lbImg, {maxScale:8, minScale:0.5, contain:'outside', cursor:'grab'});
-      wrap.addEventListener('wheel', lbWheelHandler, {passive:false});
-    };
-    if (lbImg.complete && lbImg.naturalWidth) initPz();
-    else lbImg.onload = initPz;
-  }
+  lbSetImage(lbIndex);
 }
 
 // ── AGENT STATUS ──────────────────────────────────────────────────────────────
@@ -4054,32 +4062,33 @@ function updateTokenBtn(){
 // ── LIGHTBOX ──────────────────────────────────────────────────────────────────
 let lbPz = null;
 
+function lbInitPz() {
+  const wrap = document.getElementById('lightbox-img-wrap');
+  const img  = document.getElementById('lightbox-img');
+  wrap.removeEventListener('wheel', lbWheelHandler);
+  if (lbPz) { try { lbPz.destroy(); } catch(e){} lbPz = null; }
+  img.style.transform = '';
+  if (typeof Panzoom === 'undefined') { console.warn('Panzoom library not loaded — zoom unavailable'); return; }
+  lbPz = Panzoom(img, {maxScale:8, minScale:1, step:0.4, cursor:'grab'});
+  wrap.addEventListener('wheel', lbWheelHandler, {passive:false});
+}
+
 function openLb(srcs, startIndex) {
   trackFocusTrigger();
   lbImages = (srcs||[]).filter(Boolean);
   lbIndex  = (typeof startIndex === 'number' && startIndex >= 0) ? startIndex : 0;
   if (!lbImages.length) return;
-  lbSetImage(lbIndex);
   document.getElementById('lightbox').classList.add('show');
   document.getElementById('lightbox-nav').style.display = lbImages.length > 1 ? 'flex' : 'none';
-  const wrap = document.getElementById('lightbox-img-wrap');
-  const img  = document.getElementById('lightbox-img');
-  if (lbPz) { try { lbPz.destroy(); } catch(e){} lbPz = null; }
-  img.onload = () => {
-    if (typeof Panzoom !== 'undefined') {
-      lbPz = Panzoom(img, {maxScale:8,minScale:1,contain:'outside',cursor:'grab'});
-      wrap.addEventListener('wheel', lbWheelHandler, {passive:false});
-    }
-  };
+  lbSetImage(lbIndex);
 }
 function lbWheelHandler(e) { e.preventDefault(); if(lbPz) lbPz.zoomWithWheel(e); }
 function lbSetImage(idx) {
   const img = document.getElementById('lightbox-img');
   img.src = lbImages[idx];
-  img.removeAttribute('style');
   const counter = document.getElementById('lightbox-counter');
   if (counter) counter.textContent = lbImages.length>1 ? (idx+1)+' / '+lbImages.length : '';
-  if (lbPz) { try { lbPz.reset({animate:false}); } catch(e){} }
+  lbInitPz();     // fresh zoom state for every image
 }
 function closeLightbox() {
   document.getElementById('lightbox').classList.remove('show');

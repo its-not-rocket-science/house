@@ -99,7 +99,7 @@ def download(page, url, dest):
         print(f"      ✗ {dest.name}: {e}")
     return False
 
-def extract_rm_images(page):
+def _extract_rm_images_raw(page):
     """Extract photo and floorplan URLs from Rightmove page JSON data."""
     photos, floors = [], []
     try:
@@ -122,7 +122,6 @@ def extract_rm_images(page):
                 u = u.rstrip(".,;)\"'")
                 # Normalise: strip crop paths to get full-size image
                 u_clean = re.sub(r'/dir/crop/[^/]+/', '/dir/', u)
-                u_clean = re.sub(r'_max_\d+x\d+', '', u_clean)
                 # Classify
                 lower = u_clean.lower()
                 if any(x in lower for x in ["flp", "floorplan", "_floor", "floor_"]):
@@ -143,7 +142,6 @@ def extract_rm_images(page):
         }""")
         for u in imgs:
             u_clean = re.sub(r'/dir/crop/[^/]+/', '/dir/', u)
-            u_clean = re.sub(r'_max_\d+x\d+', '', u_clean)
             lower   = u_clean.lower()
             if any(x in lower for x in ["flp", "floorplan", "_floor"]):
                 if u_clean not in floors:
@@ -156,6 +154,35 @@ def extract_rm_images(page):
 
     return photos, floors
 
+
+
+def _rm_key(url):
+    """Identity of a Rightmove image regardless of size variant (32-hex id)."""
+    m = re.search(r'/([0-9a-f]{32})(?:_max_\d+x\d+)?\.(?:jpe?g|png|webp)', url, re.I)
+    return m.group(1).lower() if m else url
+
+def _rm_area(url):
+    """Pixel area implied by URL; unsuffixed original = largest."""
+    m = re.search(r'_max_(\d+)x(\d+)', url)
+    return int(m.group(1)) * int(m.group(2)) if m else 10**9
+
+def pick_largest(urls):
+    """One URL per distinct image, keeping the largest resolution, in first-seen order."""
+    best, order = {}, []
+    for u in urls:
+        k = _rm_key(u)
+        if k not in best:
+            best[k] = u; order.append(k)
+        elif _rm_area(u) > _rm_area(best[k]):
+            best[k] = u
+    return [best[k] for k in order]
+
+def extract_rm_images(page):
+    photos, floors = _extract_rm_images_raw(page)
+    p2, f2 = pick_largest(photos), pick_largest(floors)
+    if len(p2) != len(photos) or len(f2) != len(floors):
+        print(f"      (dropped {len(photos)-len(p2)} duplicate-resolution photos, {len(floors)-len(f2)} floorplans)")
+    return p2, f2
 
 def extract_apex27_images(page, ref_num):
     """Extract images from Apex27 property portal."""

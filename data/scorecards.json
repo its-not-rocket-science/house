@@ -14800,29 +14800,29 @@
         "cat": "Annexe",
         "label": "Independent entrance",
         "score": 0,
-        "note": "No annexe. Porch store/outhouse, utility/store and sitting-room store room are the only extra spaces — none self-contained.",
+        "note": "No annexe - floorplan shows none (house only; porch store/utility/store room are not self-contained).",
         "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Shower / wetroom",
         "score": 0,
-        "note": "No annexe",
+        "note": "No annexe - floorplan shows none (house only; porch store/utility/store room are not self-contained).",
         "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Kitchen/kitchenette",
         "score": 0,
-        "note": "No annexe",
+        "note": "No annexe - floorplan shows none (house only; porch store/utility/store room are not self-contained).",
         "resolved": true
       },
       {
         "cat": "Annexe",
         "label": "Planning / building control",
         "score": 0,
-        "note": "No annexe; any conversion would need planning/building control",
-        "resolved": false
+        "note": "No annexe - floorplan shows none (house only; porch store/utility/store room are not self-contained).",
+        "resolved": true
       },
       {
         "cat": "Mobility",
