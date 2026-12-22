@@ -10614,14 +10614,14 @@
   },
   "94600977": {
     "ref": "94600977",
-    "overall_pct": 55,
+    "overall_pct": 56,
     "scores": [
       {
         "cat": "Annexe",
         "label": "Independent entrance",
-        "score": 1,
-        "note": "Stone barns on site available separately with 2 acres — potential annexe but separate purchase required. No annexe in main house.",
-        "resolved": false
+        "score": 0,
+        "note": "Barns are a separate £250k purchase (whole £675k) - not available as an annexe within budget.",
+        "resolved": true
       },
       {
         "cat": "Annexe",
@@ -10641,8 +10641,8 @@
         "cat": "Annexe",
         "label": "Planning / building control",
         "score": 0,
-        "note": "Barn conversion subject to planning; additional cost on top of farmhouse purchase and renovation",
-        "resolved": false
+        "note": "Barn conversion subject to planning; agent gave no history. Only relevant if barns bought separately (£250k).",
+        "resolved": true
       },
       {
         "cat": "Mobility",
@@ -10662,15 +10662,15 @@
         "cat": "Heating",
         "label": "Fuel type",
         "score": 0,
-        "note": "Not stated — farmhouse, likely oil or LPG",
-        "resolved": false
+        "note": "Coal Rayburn + night storage heaters; no oil or gas (agent 22/12). Solid-fuel/electric - replace cost.",
+        "resolved": true
       },
       {
         "cat": "Drainage",
         "label": "Drainage type",
-        "score": 0,
-        "note": "Not stated — rural farmhouse",
-        "resolved": false
+        "score": 1,
+        "note": "Septic tank (agent 22/12) - check compliance with binding rules / age / soakaway.",
+        "resolved": true
       },
       {
         "cat": "Connectivity",
@@ -10683,8 +10683,8 @@
         "cat": "Risk",
         "label": "Flood risk",
         "score": 2,
-        "note": "Chew Valley — Chew Magna can flood; check EA map for BS41 postcode",
-        "resolved": false
+        "note": "Agent not aware of any flooding (22/12). Chew Valley can flood - still check EA map for BS41 postcode.",
+        "resolved": true
       },
       {
         "cat": "Risk",
@@ -10704,7 +10704,7 @@
         "cat": "Transaction",
         "label": "Budget headroom",
         "score": 2,
-        "note": "£55k under guide at £425k — but auction with £2k buyer contribution; barns/land add further cost",
+        "note": "House £425k guide (£55k under budget); now not at auction. Barns/land extra £250k.",
         "resolved": true
       },
       {
@@ -10718,7 +10718,7 @@
         "cat": "Energy",
         "label": "Heating fuel / system",
         "score": 0,
-        "note": "Fuel type unknown (unknown) — confirm with agent",
+        "note": "Coal Rayburn + night storage heaters (agent 22/12). Heat-pump/solar upgrade needed.",
         "resolved": true
       },
       {
@@ -10786,18 +10786,20 @@
       }
     ],
     "questions": [
-      "Confirm sale method — auction or private treaty?",
-      "Confirm heating and drainage",
-      "Are the stone barns and 2 acres being sold with the house or separately?",
       "Clarify rights of way and BOAT access implications",
-      "Can the barns be converted to residential? Any planning history?"
+      "Can the barns be converted to residential? Any planning history?",
+      "Since it failed to reach reserve, is the £425k guide negotiable and has any offer been made?",
+      "Is the £2k buyer contribution still payable now it is a private sale?",
+      "Septic tank: age, last emptying, compliant with 2020 binding rules? Is it shared or does it discharge to a watercourse?",
+      "Coal Rayburn + night storage: annual running costs and condition of the Rayburn and flue? Is the 5th (second-floor) bedroom heated?",
+      "Barns/2 acres: any planning history or pre-app? Would the vendor sell house first with an option on the barns?"
     ],
     "red_flags": [
-      "Auction sale — £2k buyer contribution; confirm method and terms",
       "Needs considerable modernisation — budget carefully",
       "No ground floor bedroom or shower",
-      "Farmhouse likely oil/LPG — energy upgrade budget needed",
-      "Rights of way granted for adjoining farm; BOAT access route — clarify implications"
+      "Rights of way granted for adjoining farm; BOAT access route — clarify implications",
+      "Barns + 2 acres sold separately (£250k) - whole £675k is over budget",
+      "Heating: coal Rayburn + night storage heaters only - full heating replacement likely"
     ]
   },
   "89696274": {

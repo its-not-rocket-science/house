@@ -3197,7 +3197,7 @@
   {
     "ref": "89696274",
     "name": "Combe Street Lane, Yeovil — 4-bed Det w/ Solar",
-    "rank": 48,
+    "rank": 49,
     "price": 465000,
     "price_display": "£465,000",
     "location": "Yeovil, Somerset, BA21",
@@ -3268,7 +3268,7 @@
   {
     "ref": "95593278",
     "name": "Rushton Crescent, Meyrick Park — 9-Bed (Two Flats)",
-    "rank": 49,
+    "rank": 50,
     "price": 475000,
     "price_display": "£475,000",
     "location": "Meyrick Park, Bournemouth",
@@ -4775,15 +4775,15 @@
   {
     "ref": "94600977",
     "name": "Waterloo Farmhouse, Chew Magna — 5-bed + Barns",
-    "rank": 50,
+    "rank": 48,
     "price": 425000,
-    "price_display": "Guide £425,000 (auction)",
+    "price_display": "Guide £425,000 (house only; barns + 2 acres separate £250k = £675k whole)",
     "location": "Chew Magna, Bristol, BS41",
     "cluster": "Somerset West",
     "agent": "Nancekivell & Partners, Wrington — 01769 610377",
     "annexe": "potential",
-    "caveat": "auction (£2k buyer contribution); stone barns + 2 acres available separately; needs modernisation; rights of way",
-    "short_desc": "Period 5-bed farmhouse (~2,823 sq ft over 3 floors) in Chew Magna, BS41. 2 principal receptions, kitchen, conservatory, utility/boot room, store, toilet (ground); 4 beds + family bathroom (first); substantial 5th bedroom (second). Exposed beams, stonework, traditional fireplaces. Additional stone barns and 2 acres of agricultural land available to buy alongside. 0.55 acres established gardens. For sale at auction (£2k buyer contribution on completion). Needs modernisation.",
+    "caveat": "barns + 2 acres NOT included (separate £250k; whole £675k); coal Rayburn + night storage heaters (no gas/oil); septic tank; needs modernisation; rights of way",
+    "short_desc": "Period 5-bed farmhouse (~2,823 sq ft over 3 floors) in Chew Magna, BS41. 2 principal receptions, kitchen, conservatory, utility/boot room, store, toilet (ground); 4 beds + family bathroom (first); substantial 5th bedroom (second). Exposed beams, stonework, traditional fireplaces. Additional stone barns and 2 acres of agricultural land available separately (guide £250,000). 0.55 acres established gardens. Failed to reach reserve at auction; now offered for sale (legal pack/contract available to sign). Needs modernisation.",
     "rightmove_url": "https://www.rightmove.co.uk/properties/94600977",
     "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F94600977&propertyId=94600977",
     "lat": 51.368,
@@ -4804,7 +4804,7 @@
       "ashp_net_cost_est": 6500,
       "energy_notes": "Fuel and EPC unknown — farmhouse likely oil or LPG. Full upgrade budget needed alongside modernisation."
     },
-    "overall_pct": 55,
+    "overall_pct": 56,
     "allotments": [
       {
         "name": "(unnamed allotment)",
@@ -5026,7 +5026,7 @@
     "contact_url": "https://www.rightmove.co.uk/property-for-sale/contactBranch.html?backToPropertyURL=%2Fproperties%2F166782104&propertyId=166782104",
     "lat": 50.953,
     "lng": -2.479,
-    "status": "active",
+    "status": "not-proceeding",
     "duplicate_refs": [],
     "postcode": "DT9 5AQ",
     "energy": {

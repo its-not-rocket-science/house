@@ -254,6 +254,18 @@
     "unknown_rose_dean": {
       "date": "20/07/2026",
       "text": "VOICEMAIL Charlie, Express Estate Agency (20/07/2026)\nPhone: +44 161 711 2081 / 0161 711 2081\nCalled regarding a property called 'Rose Dean'.\nACTION: Call Charlie back on 0161 711 2081 to identify which property this is and get the Rightmove link. Express Estate Agency is a national online agent  Rose Dean is likely a property name. Could be a new listing or a property we enquired about via their website."
+    },
+    "94600977": {
+      "date": "22/12/2026",
+      "text": "AGENT REPLY (22/12/2026)\nChloe Brown BSc(Hons), Nancekivell & Partners Ltd, Rural Chartered Surveyors (07475 031835 | chloe@nancekivellandpartners.co.uk)\n- Sale method: did NOT reach reserve at auction; now offered for sale. Legal pack and contract available to view and sign.\n- Stone barns + 2 acres available SEPARATELY, guide £250,000 -> whole £675,000 (over budget). House alone £425,000.\n- Barns: potential, subject to planning permission (no detail on planning history given).\n- Heating: coal Rayburn + night storage heaters. No oil or gas at the property.\n- Drainage: septic tank.\n- Flooding: agent not aware of any.\nNot answered: viewing/video, boiler age & running costs, planning history, whether the £2k auction contribution still applies."
+    },
+    "166782104": {
+      "date": "22/12/2026",
+      "text": "AGENT REPLY (22/12/2026)\nMica Scholan, Sherborne Office: after speaking with the vendor, the property has been taken OFF THE MARKET. Offered to arrange viewings of other properties."
+    },
+    "92086398": {
+      "date": "22/12/2026",
+      "text": "AGENT DETAILS (16/12/2026)\nYopa passed on the agent's details (Julie Huskisson, Yopa): Callum Davies, 07796 635718 | callum.davies@yopa.co.uk. Julie says to ask him any questions about the property. ACTION: send questions to Callum."
     }
   },
   "visits": {},
@@ -315,7 +327,10 @@
     "174415073": "replied",
     "174938813": "replied",
     "apex27_885144": "viewing-requested",
-    "unknown_rose_dean": "not-contacted"
+    "unknown_rose_dean": "not-contacted",
+    "94600977": "replied",
+    "166782104": "not-proceeding",
+    "92086398": "contacted"
   },
   "agentStatusDate": {
     "87130665": "14/12/2026",
@@ -372,7 +387,10 @@
     "174472451": "17/07/2026",
     "174938813": "06/07/2026",
     "apex27_885144": "17/07/2026",
-    "unknown_rose_dean": "20/07/2026"
+    "unknown_rose_dean": "20/07/2026",
+    "94600977": "22/12/2026",
+    "166782104": "22/12/2026",
+    "92086398": "22/12/2026"
   },
   "agentEmail": {
     "87130665": "tom.lawrence@nestassociates.co.uk",
@@ -417,7 +435,9 @@
     "174415073": "rebecca.d@meyersestates.com",
     "174938813": "martindurber@tamarestates.co.uk",
     "arthur_wheeler_iow": "sales@arthur-wheeler.co.uk",
-    "apex27_885144": "andy.oneill@moving-you.co.uk"
+    "apex27_885144": "andy.oneill@moving-you.co.uk",
+    "94600977": "chloe@nancekivellandpartners.co.uk",
+    "92086398": "callum.davies@yopa.co.uk"
   },
   "agentPhone": {
     "88055244": "01983 566244",
@@ -461,7 +481,9 @@
     "173985596": "01278 444488",
     "174286715": "01278 552711",
     "174376790": "01443 435599",
-    "unknown_rose_dean": "0161 711 2081"
+    "unknown_rose_dean": "0161 711 2081",
+    "94600977": "07475 031835",
+    "92086398": "07796 635718"
   },
   "statusOverrides": {
     "87890067": "not-proceeding",
@@ -481,7 +503,8 @@
     "173219645": "rejected",
     "173985596": "rejected",
     "174415073": "rejected",
-    "174938813": "rejected"
+    "174938813": "rejected",
+    "166782104": "not-proceeding"
   },
   "chainStatus": {
     "90124704": "no_chain",
