@@ -3103,5 +3103,76 @@
     "floorplans": [
       "data/images/95640741/floorplan_01.jpeg"
     ]
+  },
+  "93561978": {
+    "name": "Sunnyside Road, Wyke Regis — 5-bed Semi, Sea Views, No Chain, Workshop + Garden Room",
+    "photos": [
+      "data/images/93561978/photo_01.png",
+      "data/images/93561978/photo_02.png",
+      "data/images/93561978/photo_03.png",
+      "data/images/93561978/photo_04.png",
+      "data/images/93561978/photo_05.png",
+      "data/images/93561978/photo_06.png",
+      "data/images/93561978/photo_07.png",
+      "data/images/93561978/photo_08.png",
+      "data/images/93561978/photo_09.png",
+      "data/images/93561978/photo_10.jpeg",
+      "data/images/93561978/photo_11.png",
+      "data/images/93561978/photo_12.png",
+      "data/images/93561978/photo_13.png",
+      "data/images/93561978/photo_14.png",
+      "data/images/93561978/photo_15.png",
+      "data/images/93561978/photo_16.png",
+      "data/images/93561978/photo_17.png",
+      "data/images/93561978/photo_18.png",
+      "data/images/93561978/photo_19.png",
+      "data/images/93561978/photo_20.jpeg",
+      "data/images/93561978/photo_21.jpeg",
+      "data/images/93561978/photo_22.png",
+      "data/images/93561978/photo_23.png"
+    ],
+    "floorplans": [
+      "data/images/93561978/floorplan_01.jpeg"
+    ]
+  },
+  "92079228": {
+    "name": "Cartier Close, Yeovil — 5-bed Det (2019), 4 Baths, Double Garage, EV Charger",
+    "photos": [
+      "data/images/92079228/photo_01.png",
+      "data/images/92079228/photo_02.png",
+      "data/images/92079228/photo_03.png",
+      "data/images/92079228/photo_04.png",
+      "data/images/92079228/photo_05.png",
+      "data/images/92079228/photo_06.png",
+      "data/images/92079228/photo_07.png",
+      "data/images/92079228/photo_08.png",
+      "data/images/92079228/photo_09.png",
+      "data/images/92079228/photo_10.png",
+      "data/images/92079228/photo_11.png",
+      "data/images/92079228/photo_12.png",
+      "data/images/92079228/photo_13.png",
+      "data/images/92079228/photo_14.png",
+      "data/images/92079228/photo_15.png",
+      "data/images/92079228/photo_16.png",
+      "data/images/92079228/photo_17.png",
+      "data/images/92079228/photo_18.png",
+      "data/images/92079228/photo_19.png",
+      "data/images/92079228/photo_20.png",
+      "data/images/92079228/photo_21.png",
+      "data/images/92079228/photo_22.png",
+      "data/images/92079228/photo_23.png",
+      "data/images/92079228/photo_24.png",
+      "data/images/92079228/photo_25.png",
+      "data/images/92079228/photo_26.png",
+      "data/images/92079228/photo_27.png",
+      "data/images/92079228/photo_28.png",
+      "data/images/92079228/photo_29.png",
+      "data/images/92079228/photo_30.png",
+      "data/images/92079228/photo_31.png",
+      "data/images/92079228/photo_32.png"
+    ],
+    "floorplans": [
+      "data/images/92079228/floorplan_01.jpeg"
+    ]
   }
 }

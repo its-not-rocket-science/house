@@ -4,11 +4,17 @@ a downstairs toilet is a MUST."""
 ANNEXE_WEIGHT = 0.35        # all 'Annexe' items and 'Smoke separation' items
 WC_WEIGHT = 3.0             # Downstairs toilet
 SMOKING_WEIGHT = 2.0        # Indoor smoking space (non-bedroom)
+GARDEN_WEIGHT = 1.5        # "Garden size" (bigger preferred)
+LONDON_WEIGHT = 2.0        # "London move (2 households)" - ease of moving two households from London
+GARDEN_LABEL = "Garden size"
+LONDON_LABEL = "London move (2 households)"
 NO_WC_PENALTY = -25         # applied in ranking when a downstairs toilet is confirmed absent
 
 def weight(s):
     if s.get("label") == "Downstairs toilet": return WC_WEIGHT
     if s.get("label") == "Indoor smoking space": return SMOKING_WEIGHT
+    if s.get("label") == GARDEN_LABEL: return GARDEN_WEIGHT
+    if s.get("label") == LONDON_LABEL: return LONDON_WEIGHT
     if s.get("cat") in ("Annexe", "Smoke separation"): return ANNEXE_WEIGHT
     return 1.0
 
